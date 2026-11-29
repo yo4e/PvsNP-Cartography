@@ -1,0 +1,240 @@
+{
+  "actual_recursive_fixture": {
+    "actual_word_predicate_comparisons": 3328,
+    "anchor_subspace_dimension": 3,
+    "anchor_values_relative_to_slot_zero": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "audited_target_relative_offset": 32,
+    "field": "GF(2^16)=GF(256)[theta]/(theta^2+theta+0x20)",
+    "field_weight_entries_compared": 114688,
+    "fixed_RR_tape_fresh_labels": [
+      3,
+      5
+    ],
+    "honest_gate_audits": [
+      {
+        "coefficient_gate_peak": 3,
+        "gate_count": 40453,
+        "gates_by_kind": {
+          "AND": 8208,
+          "XOR": 32245
+        },
+        "honest_gate_degree_histogram": {
+          "-1": 9392,
+          "0": 3304,
+          "1": 7430,
+          "2": 9095,
+          "3": 7888,
+          "4": 3344
+        },
+        "honest_gate_peak": 4,
+        "maximum_actual_raw_read_degree": 1,
+        "ordinary_clause_count_for_this_block": 153605,
+        "phase_degree_histograms": {
+          "proof_products_and_residual": {
+            "-1": 1552,
+            "1": 8,
+            "2": 216,
+            "3": 3952,
+            "4": 3344
+          },
+          "public": {
+            "-1": 7840,
+            "0": 3272,
+            "1": 7422,
+            "2": 8879,
+            "3": 3936
+          },
+          "zero_comparison": {
+            "0": 32
+          }
+        },
+        "proved_bound": 4,
+        "root_degree": 1,
+        "root_monomial_exponent": 1,
+        "scope": "one target residual, not the whole leaf or source verifier",
+        "seed_pin_clause_occurrences_for_this_block": 16
+      },
+      {
+        "coefficient_gate_peak": 3,
+        "gate_count": 40453,
+        "gates_by_kind": {
+          "AND": 8208,
+          "XOR": 32245
+        },
+        "honest_gate_degree_histogram": {
+          "-1": 7856,
+          "0": 3304,
+          "1": 7422,
+          "2": 8887,
+          "3": 4728,
+          "4": 4752,
+          "5": 3504
+        },
+        "honest_gate_peak": 5,
+        "maximum_actual_raw_read_degree": 2,
+        "ordinary_clause_count_for_this_block": 153605,
+        "phase_degree_histograms": {
+          "proof_products_and_residual": {
+            "-1": 16,
+            "2": 8,
+            "3": 792,
+            "4": 4752,
+            "5": 3504
+          },
+          "public": {
+            "-1": 7840,
+            "0": 3272,
+            "1": 7422,
+            "2": 8879,
+            "3": 3936
+          },
+          "zero_comparison": {
+            "0": 32
+          }
+        },
+        "proved_bound": 5,
+        "root_degree": 2,
+        "root_monomial_exponent": 3,
+        "scope": "one target residual, not the whole leaf or source verifier",
+        "seed_pin_clause_occurrences_for_this_block": 16
+      },
+      {
+        "coefficient_gate_peak": 3,
+        "gate_count": 40453,
+        "gates_by_kind": {
+          "AND": 8208,
+          "XOR": 32245
+        },
+        "honest_gate_degree_histogram": {
+          "-1": 8272,
+          "0": 3304,
+          "1": 7430,
+          "2": 9223,
+          "3": 8408,
+          "4": 3816
+        },
+        "honest_gate_peak": 4,
+        "maximum_actual_raw_read_degree": 1,
+        "ordinary_clause_count_for_this_block": 153605,
+        "phase_degree_histograms": {
+          "proof_products_and_residual": {
+            "-1": 432,
+            "1": 8,
+            "2": 344,
+            "3": 4472,
+            "4": 3816
+          },
+          "public": {
+            "-1": 7840,
+            "0": 3272,
+            "1": 7422,
+            "2": 8879,
+            "3": 3936
+          },
+          "zero_comparison": {
+            "0": 32
+          }
+        },
+        "proved_bound": 4,
+        "root_degree": 1,
+        "root_monomial_exponent": 8,
+        "scope": "one target residual, not the whole leaf or source verifier",
+        "seed_pin_clause_occurrences_for_this_block": 16
+      },
+      {
+        "coefficient_gate_peak": 3,
+        "gate_count": 40453,
+        "gates_by_kind": {
+          "AND": 8208,
+          "XOR": 32245
+        },
+        "honest_gate_degree_histogram": {
+          "-1": 7856,
+          "0": 3304,
+          "1": 7422,
+          "2": 8879,
+          "3": 3936,
+          "5": 8,
+          "6": 577,
+          "7": 6387,
+          "8": 2084
+        },
+        "honest_gate_peak": 8,
+        "maximum_actual_raw_read_degree": 5,
+        "ordinary_clause_count_for_this_block": 153605,
+        "phase_degree_histograms": {
+          "proof_products_and_residual": {
+            "-1": 16,
+            "5": 8,
+            "6": 577,
+            "7": 6387,
+            "8": 2084
+          },
+          "public": {
+            "-1": 7840,
+            "0": 3272,
+            "1": 7422,
+            "2": 8879,
+            "3": 3936
+          },
+          "zero_comparison": {
+            "0": 32
+          }
+        },
+        "proved_bound": 8,
+        "root_degree": 5,
+        "root_monomial_exponent": 31,
+        "scope": "one target residual, not the whole leaf or source verifier",
+        "seed_pin_clause_occurrences_for_this_block": 16
+      }
+    ],
+    "leaf_size": 64,
+    "linearized_coefficients_in_ascending_Frobenius_order": [
+      49,
+      86,
+      102,
+      1
+    ],
+    "point_map_maximum_degree": 1,
+    "public_derivative_inverse": 69,
+    "rejected_single_cell_controls": 2048,
+    "seed_count": 256,
+    "source_fixture": "Expedition 041, actual shared-cell k=8,a=3 oracle",
+    "strict_univariate_cutoff": 8
+  },
+  "evidence_class": "finite exact controls, not the general proof",
+  "independent_arbitrary_word_semantics": {
+    "accepted_words_counting_orderings": 384,
+    "arbitrary_word_comparisons": 6144,
+    "distinct_point_orderings": 24,
+    "duplicate_abscissa_counterexample": {
+      "degree_less_than_2_word": false,
+      "determinant_accepts": true,
+      "points": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "values": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "field": "GF(4), modulus x^2+x+1",
+    "linearized_weight_rows_compared": 48,
+    "supplied_words_per_ordering": 256
+  },
+  "status": "pass"
+}

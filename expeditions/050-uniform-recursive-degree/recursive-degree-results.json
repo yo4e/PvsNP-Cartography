@@ -1,0 +1,300 @@
+{
+  "ambient_binary_dimension": 12,
+  "evidence_boundary": "Finite controls accompany a written induction; not a complexity lower bound or proof-assistant acceptance.",
+  "maximum_depth": 3,
+  "monomial_results": [
+    {
+      "exponent": 0,
+      "maximum_raw_row_degree": 0,
+      "root_binary_weight": 0,
+      "row_degree_histogram": {
+        "0": 76
+      }
+    },
+    {
+      "exponent": 1,
+      "maximum_raw_row_degree": 1,
+      "root_binary_weight": 1,
+      "row_degree_histogram": {
+        "1": 76
+      }
+    },
+    {
+      "exponent": 2,
+      "maximum_raw_row_degree": 1,
+      "root_binary_weight": 1,
+      "row_degree_histogram": {
+        "1": 76
+      }
+    },
+    {
+      "exponent": 3,
+      "maximum_raw_row_degree": 2,
+      "root_binary_weight": 2,
+      "row_degree_histogram": {
+        "2": 76
+      }
+    },
+    {
+      "exponent": 4,
+      "maximum_raw_row_degree": 1,
+      "root_binary_weight": 1,
+      "row_degree_histogram": {
+        "1": 76
+      }
+    },
+    {
+      "exponent": 5,
+      "maximum_raw_row_degree": 2,
+      "root_binary_weight": 2,
+      "row_degree_histogram": {
+        "2": 76
+      }
+    },
+    {
+      "exponent": 6,
+      "maximum_raw_row_degree": 2,
+      "root_binary_weight": 2,
+      "row_degree_histogram": {
+        "2": 76
+      }
+    },
+    {
+      "exponent": 7,
+      "maximum_raw_row_degree": 3,
+      "root_binary_weight": 3,
+      "row_degree_histogram": {
+        "3": 76
+      }
+    },
+    {
+      "exponent": 8,
+      "maximum_raw_row_degree": 1,
+      "root_binary_weight": 1,
+      "row_degree_histogram": {
+        "1": 76
+      }
+    },
+    {
+      "exponent": 9,
+      "maximum_raw_row_degree": 2,
+      "root_binary_weight": 2,
+      "row_degree_histogram": {
+        "2": 76
+      }
+    },
+    {
+      "exponent": 10,
+      "maximum_raw_row_degree": 2,
+      "root_binary_weight": 2,
+      "row_degree_histogram": {
+        "2": 76
+      }
+    },
+    {
+      "exponent": 11,
+      "maximum_raw_row_degree": 3,
+      "root_binary_weight": 3,
+      "row_degree_histogram": {
+        "3": 76
+      }
+    },
+    {
+      "exponent": 12,
+      "maximum_raw_row_degree": 2,
+      "root_binary_weight": 2,
+      "row_degree_histogram": {
+        "2": 76
+      }
+    },
+    {
+      "exponent": 13,
+      "maximum_raw_row_degree": 3,
+      "root_binary_weight": 3,
+      "row_degree_histogram": {
+        "3": 76
+      }
+    },
+    {
+      "exponent": 14,
+      "maximum_raw_row_degree": 3,
+      "root_binary_weight": 3,
+      "row_degree_histogram": {
+        "3": 76
+      }
+    },
+    {
+      "exponent": 15,
+      "maximum_raw_row_degree": 4,
+      "root_binary_weight": 4,
+      "row_degree_histogram": {
+        "4": 76
+      }
+    },
+    {
+      "exponent": 16,
+      "maximum_raw_row_degree": 1,
+      "root_binary_weight": 1,
+      "row_degree_histogram": {
+        "1": 76
+      }
+    },
+    {
+      "exponent": 17,
+      "maximum_raw_row_degree": 2,
+      "root_binary_weight": 2,
+      "row_degree_histogram": {
+        "2": 76
+      }
+    },
+    {
+      "exponent": 18,
+      "maximum_raw_row_degree": 2,
+      "root_binary_weight": 2,
+      "row_degree_histogram": {
+        "2": 76
+      }
+    },
+    {
+      "exponent": 19,
+      "maximum_raw_row_degree": 3,
+      "root_binary_weight": 3,
+      "row_degree_histogram": {
+        "3": 76
+      }
+    },
+    {
+      "exponent": 20,
+      "maximum_raw_row_degree": 2,
+      "root_binary_weight": 2,
+      "row_degree_histogram": {
+        "2": 76
+      }
+    },
+    {
+      "exponent": 21,
+      "maximum_raw_row_degree": 3,
+      "root_binary_weight": 3,
+      "row_degree_histogram": {
+        "3": 76
+      }
+    },
+    {
+      "exponent": 22,
+      "maximum_raw_row_degree": 3,
+      "root_binary_weight": 3,
+      "row_degree_histogram": {
+        "3": 76
+      }
+    },
+    {
+      "exponent": 23,
+      "maximum_raw_row_degree": 4,
+      "root_binary_weight": 4,
+      "row_degree_histogram": {
+        "4": 76
+      }
+    },
+    {
+      "exponent": 24,
+      "maximum_raw_row_degree": 2,
+      "root_binary_weight": 2,
+      "row_degree_histogram": {
+        "2": 76
+      }
+    },
+    {
+      "exponent": 25,
+      "maximum_raw_row_degree": 3,
+      "root_binary_weight": 3,
+      "row_degree_histogram": {
+        "3": 76
+      }
+    },
+    {
+      "exponent": 26,
+      "maximum_raw_row_degree": 3,
+      "root_binary_weight": 3,
+      "row_degree_histogram": {
+        "3": 76
+      }
+    },
+    {
+      "exponent": 27,
+      "maximum_raw_row_degree": 4,
+      "root_binary_weight": 4,
+      "row_degree_histogram": {
+        "4": 76
+      }
+    },
+    {
+      "exponent": 28,
+      "maximum_raw_row_degree": 3,
+      "root_binary_weight": 3,
+      "row_degree_histogram": {
+        "3": 76
+      }
+    },
+    {
+      "exponent": 29,
+      "maximum_raw_row_degree": 4,
+      "root_binary_weight": 4,
+      "row_degree_histogram": {
+        "4": 76
+      }
+    },
+    {
+      "exponent": 30,
+      "maximum_raw_row_degree": 4,
+      "root_binary_weight": 4,
+      "row_degree_histogram": {
+        "4": 76
+      }
+    },
+    {
+      "exponent": 31,
+      "maximum_raw_row_degree": 5,
+      "root_binary_weight": 5,
+      "row_degree_histogram": {
+        "5": 76
+      }
+    }
+  ],
+  "numeric_joint_scalar_equalities": 155648,
+  "numeric_ordinary_cutoff_checks": 51200,
+  "rate_parameter": 1,
+  "root_dimension": 6,
+  "root_monomials": 32,
+  "root_strict_ordinary_degree_cutoff": 32,
+  "scope": "complete k6,a1 algebra-only cube; no a1 source soundness assertion",
+  "shape_fresh_tapes": 25,
+  "shapes": [
+    "",
+    "C",
+    "CC",
+    "CR",
+    "R",
+    "RC",
+    "RR",
+    "RRC",
+    "RRR"
+  ],
+  "source_legal_varying_auxiliary_control": {
+    "a": 3,
+    "c0_at_first_R_node": "4096 XOR product(z4,z5,z6,z7)",
+    "distinct_first_R_parent_nodes": 16,
+    "fixed_auxiliary_row_degree": 1,
+    "fresh_row_chunks": [
+      0,
+      4
+    ],
+    "k": 8,
+    "legal_seed_cases_checked": 256,
+    "low_vanisher_changes": false,
+    "root_degree": 1,
+    "root_polynomial": "T(X)=X+theta",
+    "shape": "RR",
+    "variable_auxiliary_row_degree": 4
+  },
+  "vector_ANF_rows_checked": 2432
+}

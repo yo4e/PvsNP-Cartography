@@ -1,0 +1,151 @@
+{
+  "base_commit": "d56c9f3147b220afb4f5999b7e149c966d2017e2",
+  "scope": "final repository programs before implementation commit",
+  "successful_processes": 6,
+  "suites": [
+    {
+      "completed_utc": "2026-11-29T15:06:01.595085+00:00",
+      "executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "executions": [
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "check_leaf_predicate.py"
+          ],
+          "elapsed_seconds": 5.94345,
+          "exit_code": 0,
+          "stderr": "",
+          "stdout_bytes": 6108,
+          "stdout_sha256": "94d942342af989c549377d7e9b2d950759736f507f425c7b7041c3ef030838fc",
+          "stored_output_byte_equal": true,
+          "valid_json": true
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-O",
+            "check_leaf_predicate.py"
+          ],
+          "elapsed_seconds": 5.933306,
+          "exit_code": 0,
+          "stderr": "",
+          "stdout_bytes": 6108,
+          "stdout_sha256": "94d942342af989c549377d7e9b2d950759736f507f425c7b7041c3ef030838fc",
+          "stored_output_byte_equal": true,
+          "valid_json": true
+        }
+      ],
+      "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "result_file": "leaf-predicate-results.json",
+      "script": "check_leaf_predicate.py",
+      "source_sha256": {
+        "expeditions/041-two-level-distance/two_level_oracle.py": "1e647bfd80265b92de20da9b730af35478059c106f15a580a11934b7f20ab3bf",
+        "expeditions/050-uniform-recursive-degree/check_leaf_predicate.py": "080ae53a2161d28fd9812a002528b61f90125a9fa035f81ed5973e8783abe294",
+        "expeditions/050-uniform-recursive-degree/check_recursive_degree.py": "2faf33baddd9db8d077ead32d1eacb6f7b9c8be1c69692d781a8c5ff3dd0679a",
+        "expeditions/050-uniform-recursive-degree/check_recursive_geometry.py": "f4e6cfcc1d9ef58a2ff131c349b5ef8a35043f5d31c6f2e53fd0a48302740685",
+        "expeditions/050-uniform-recursive-degree/recursive_geometry.py": "39d140440babe0ad1632b27a4522c38f51be078e569bf0fc71dce40e8e840ead"
+      },
+      "started_utc": "2026-11-29T15:05:49.717584+00:00",
+      "stored_result_sha256": "94d942342af989c549377d7e9b2d950759736f507f425c7b7041c3ef030838fc",
+      "success": true,
+      "working_directory": "/workspace/scratch/6f9932f9433c/PvsNP-Cartography/expeditions/050-uniform-recursive-degree"
+    },
+    {
+      "completed_utc": "2026-11-29T15:06:28.178005+00:00",
+      "executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "executions": [
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "check_recursive_degree.py"
+          ],
+          "elapsed_seconds": 19.256623,
+          "exit_code": 0,
+          "stderr": "",
+          "stdout_bytes": 6138,
+          "stdout_sha256": "33c93d597d105710099ea2ece9bc87344f4f27c457fd0134d7046b195e3ff7d7",
+          "stored_output_byte_equal": true,
+          "valid_json": true
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-O",
+            "check_recursive_degree.py"
+          ],
+          "elapsed_seconds": 19.189253,
+          "exit_code": 0,
+          "stderr": "",
+          "stdout_bytes": 6138,
+          "stdout_sha256": "33c93d597d105710099ea2ece9bc87344f4f27c457fd0134d7046b195e3ff7d7",
+          "stored_output_byte_equal": true,
+          "valid_json": true
+        }
+      ],
+      "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "result_file": "recursive-degree-results.json",
+      "script": "check_recursive_degree.py",
+      "source_sha256": {
+        "expeditions/041-two-level-distance/two_level_oracle.py": "1e647bfd80265b92de20da9b730af35478059c106f15a580a11934b7f20ab3bf",
+        "expeditions/050-uniform-recursive-degree/check_leaf_predicate.py": "080ae53a2161d28fd9812a002528b61f90125a9fa035f81ed5973e8783abe294",
+        "expeditions/050-uniform-recursive-degree/check_recursive_degree.py": "2faf33baddd9db8d077ead32d1eacb6f7b9c8be1c69692d781a8c5ff3dd0679a",
+        "expeditions/050-uniform-recursive-degree/check_recursive_geometry.py": "f4e6cfcc1d9ef58a2ff131c349b5ef8a35043f5d31c6f2e53fd0a48302740685",
+        "expeditions/050-uniform-recursive-degree/recursive_geometry.py": "39d140440babe0ad1632b27a4522c38f51be078e569bf0fc71dce40e8e840ead"
+      },
+      "started_utc": "2026-11-29T15:05:49.731813+00:00",
+      "stored_result_sha256": "33c93d597d105710099ea2ece9bc87344f4f27c457fd0134d7046b195e3ff7d7",
+      "success": true,
+      "working_directory": "/workspace/scratch/6f9932f9433c/PvsNP-Cartography/expeditions/050-uniform-recursive-degree"
+    },
+    {
+      "completed_utc": "2026-11-29T15:06:38.321022+00:00",
+      "executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "executions": [
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "check_recursive_geometry.py"
+          ],
+          "elapsed_seconds": 23.890699,
+          "exit_code": 0,
+          "stderr": "",
+          "stdout_bytes": 26364,
+          "stdout_sha256": "84b93cc06a0b25d79091ce4367dbcc2f46d7c09edd0d90578912c5bec3d5b905",
+          "stored_output_byte_equal": true,
+          "valid_json": true
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-O",
+            "check_recursive_geometry.py"
+          ],
+          "elapsed_seconds": 24.700123,
+          "exit_code": 0,
+          "stderr": "",
+          "stdout_bytes": 26364,
+          "stdout_sha256": "84b93cc06a0b25d79091ce4367dbcc2f46d7c09edd0d90578912c5bec3d5b905",
+          "stored_output_byte_equal": true,
+          "valid_json": true
+        }
+      ],
+      "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "result_file": "recursive-geometry-results.json",
+      "script": "check_recursive_geometry.py",
+      "source_sha256": {
+        "expeditions/041-two-level-distance/two_level_oracle.py": "1e647bfd80265b92de20da9b730af35478059c106f15a580a11934b7f20ab3bf",
+        "expeditions/050-uniform-recursive-degree/check_leaf_predicate.py": "080ae53a2161d28fd9812a002528b61f90125a9fa035f81ed5973e8783abe294",
+        "expeditions/050-uniform-recursive-degree/check_recursive_degree.py": "2faf33baddd9db8d077ead32d1eacb6f7b9c8be1c69692d781a8c5ff3dd0679a",
+        "expeditions/050-uniform-recursive-degree/check_recursive_geometry.py": "f4e6cfcc1d9ef58a2ff131c349b5ef8a35043f5d31c6f2e53fd0a48302740685",
+        "expeditions/050-uniform-recursive-degree/recursive_geometry.py": "39d140440babe0ad1632b27a4522c38f51be078e569bf0fc71dce40e8e840ead"
+      },
+      "started_utc": "2026-11-29T15:05:49.729870+00:00",
+      "stored_result_sha256": "84b93cc06a0b25d79091ce4367dbcc2f46d7c09edd0d90578912c5bec3d5b905",
+      "success": true,
+      "working_directory": "/workspace/scratch/6f9932f9433c/PvsNP-Cartography/expeditions/050-uniform-recursive-degree"
+    }
+  ]
+}

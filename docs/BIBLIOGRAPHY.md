@@ -196,6 +196,24 @@ residual, not the repository's newly written degree-transfer deductions.
 The unnormalized selector has a nonzero selected value, not necessarily one;
 see the [targeted audit](../expeditions/049-accepting-seed-degree/source-audit.md).
 
+For Expedition 050, reopened Section 6, Definition 6.2 and equations
+(6)–(9), printed pp. 16–21, for the actual affine bases, recursive
+interpolation and shared query semantics. Theorem 2.2, pp. 6–7, and the
+Theorem 1.5 proof, pp. 8–9, supply the direct structured-CSP comparison.
+These passages do not state the new common-envelope or all-gate degree
+bounds; those are scoped repository deductions, with novelty unknown.
+
+### Eli Ben-Sasson and Madhu Sudan — Short PCPs with Polylog Query Complexity
+
+[Author-hosted full paper](https://people.csail.mit.edu/madhu/papers/2005/rspcpp-full.pdf),
+SIAM Journal on Computing 38 (2008). Lemma 6.13, printed p. 591, gives
+the bivariate agreement bound for arbitrary product sets with degree
+conditions d1<=|A|/4 and d2<=|B|/8, using a universal field-independent
+constant. Reopened for Expedition 050 to check that the source038
+distance argument survives an O_a(k)-bit ambient extension. The new
+Boolean circuit's actual clause count must still be charged separately.
+See [source audit](../expeditions/050-uniform-recursive-degree/source-audit.md).
+
 ## Meta-rule
 
 No citation should be included merely because an AI remembered it.

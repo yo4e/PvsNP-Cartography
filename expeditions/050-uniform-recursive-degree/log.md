@@ -1,0 +1,50 @@
+# Session log — approved November 29 night
+
+Start: 2026-11-29 23:37 JST. Base:
+`d56c9f3147b220afb4f5999b7e149c966d2017e2`.
+This is a fresh approved session after Expedition 049. Work crossed midnight
+into November 30 JST. The final completion and durable evidence are added
+only after immutable readback and replay.
+
+## Observe and orient
+
+Checked the current branch, Issue #39, open review issues and the nightly
+approval record. The repository has no intervening change. Read the
+research contract/direction and current compiler/degree frontier. Existing
+source dependencies remain unchanged. Selected a general recursive degree
+proof and actual Boolean predicate as the bounded milestone.
+
+## Act, attack and repair
+
+- Derived public shape envelopes independently in the lead and geometry
+  branch. A primary-source attack refined the diagnosis: even arbitrary
+  source auxiliaries keep d-a fixed prefix directions and fixed low q.
+- Strengthened to d-1 fixed directions by common shape auxiliaries. Proved
+  that the last variable direction carries a fixed fresh token; all mixed
+  R/C parameters and points are jointly affine.
+- Kept frozen parameters formal in a filtered q-adic induction. Checked
+  strict row/column ordinary cutoffs and physical parent/rectangle aliases.
+- Corrected the unused-leaf-label margin without enlarging the historical
+  k8,a3 field: leaf auxiliaries are unused per-node completions.
+- Replaced seeded Lagrange inversion/reordering by fixed-prefix linearized
+  weights. Audited all Boolean intermediate gates and all-word semantics.
+- Proposed a varying-auxiliary counterexample; source audit caught the
+  illegal root/child dependence. Repaired it at actual first-R parents,
+  obtaining a degree 1-to 4 honest RR row with unchanged low vanishers.
+- Integrated the minimum-over-all-proofs exact bridge and a necessary
+  robust bound from actual raw failures to assignment approximation.
+  Independent source attack confirmed the M normalization and rounding
+  threshold. Preserved the canonical approximate-extension failure.
+- Reopened BV14 and BS08 primary passages. Distinguished this bridge from
+  the existing direct exact-CSP verification interface and any novelty claim.
+
+## Verification and archive
+
+The lead inspected branch proofs/code and the shared-component limits of
+the q-adic cross-check. Three suites passed ordinary and optimized Python from the final
+repository files: six zero exits, empty stderr and saved-output equality,
+with source/result hashes and exact commands in local-execution.json.
+The implementation is then committed with an expected-parent branch
+update, every changed file re-fetched and compared to immutable Git blobs,
+and all suites replayed from an extracted immutable snapshot. The separate
+record commit and Issue readbacks are recorded after actual success.

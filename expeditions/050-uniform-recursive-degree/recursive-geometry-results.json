@@ -1,0 +1,1144 @@
+{
+  "arithmetic": "actual binary fields and certified quadratic towers",
+  "cases": [
+    {
+      "a": 1,
+      "ambient_bits": 12,
+      "ambient_degree_over_base": 2,
+      "base_modulus": "0x43",
+      "counts": {
+        "anchor_difference_comparisons": 2176,
+        "leaf_offset_comparisons": 4352,
+        "numeric_nodes": 1600,
+        "parameter_comparisons": 3648,
+        "parent_aliases": 512,
+        "point_comparisons": 7232,
+        "rectangle_aliases": 512,
+        "shape_tapes": 25,
+        "unused_leaf_label_completions": 1088
+      },
+      "k": 6,
+      "max_depth": 3,
+      "seed_count": 64,
+      "seed_scope": "complete root cube",
+      "shapes": [
+        {
+          "auxiliary": [
+            128
+          ],
+          "dimension": 6,
+          "envelope_dimension": 7,
+          "leaf": false,
+          "shape": "root"
+        },
+        {
+          "auxiliary": [
+            1
+          ],
+          "dimension": 3,
+          "envelope_dimension": 4,
+          "leaf": false,
+          "shape": "C"
+        },
+        {
+          "auxiliary": [
+            256
+          ],
+          "dimension": 4,
+          "envelope_dimension": 8,
+          "leaf": false,
+          "shape": "R"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 2,
+          "envelope_dimension": 3,
+          "leaf": true,
+          "shape": "CC"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 2,
+          "envelope_dimension": 5,
+          "leaf": true,
+          "shape": "CR"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 2,
+          "envelope_dimension": 6,
+          "leaf": true,
+          "shape": "RC"
+        },
+        {
+          "auxiliary": [
+            512
+          ],
+          "dimension": 3,
+          "envelope_dimension": 9,
+          "leaf": false,
+          "shape": "RR"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 2,
+          "envelope_dimension": 8,
+          "leaf": true,
+          "shape": "RRC"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 2,
+          "envelope_dimension": 10,
+          "leaf": true,
+          "shape": "RRR"
+        }
+      ],
+      "source_gap_scope": "algebra-only",
+      "tape_scope": "zero/full, unit/complement-unit, alternating packed chunks",
+      "target_bits": 10,
+      "tower": [
+        {
+          "base_bits": 6,
+          "trace_one": 32
+        }
+      ]
+    },
+    {
+      "a": 3,
+      "ambient_bits": 16,
+      "ambient_degree_over_base": 2,
+      "base_modulus": "0x11b",
+      "counts": {
+        "anchor_difference_comparisons": 41984,
+        "leaf_offset_comparisons": 335872,
+        "numeric_nodes": 11008,
+        "parameter_comparisons": 18432,
+        "parent_aliases": 2304,
+        "point_comparisons": 356864,
+        "rectangle_aliases": 9216,
+        "shape_tapes": 43,
+        "unused_leaf_label_completions": 8704
+      },
+      "k": 8,
+      "max_depth": 2,
+      "seed_count": 256,
+      "seed_scope": "complete root cube",
+      "shapes": [
+        {
+          "auxiliary": [
+            512,
+            1024,
+            2048
+          ],
+          "dimension": 8,
+          "envelope_dimension": 9,
+          "leaf": false,
+          "shape": "root"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 4,
+          "envelope_dimension": 5,
+          "leaf": true,
+          "shape": "C"
+        },
+        {
+          "auxiliary": [
+            4096,
+            8192,
+            16384
+          ],
+          "dimension": 7,
+          "envelope_dimension": 12,
+          "leaf": false,
+          "shape": "R"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 4,
+          "envelope_dimension": 9,
+          "leaf": true,
+          "shape": "RC"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 6,
+          "envelope_dimension": 15,
+          "leaf": true,
+          "shape": "RR"
+        }
+      ],
+      "source_gap_scope": "fixed-a geometry",
+      "tape_scope": "zero/full, unit/complement-unit, alternating packed chunks",
+      "target_bits": 15,
+      "tower": [
+        {
+          "base_bits": 8,
+          "trace_one": 32
+        }
+      ]
+    },
+    {
+      "a": 3,
+      "ambient_bits": 20,
+      "ambient_degree_over_base": 2,
+      "base_modulus": "0x409",
+      "counts": {
+        "anchor_difference_comparisons": 7280,
+        "leaf_offset_comparisons": 58240,
+        "numeric_nodes": 2380,
+        "parameter_comparisons": 5544,
+        "parent_aliases": 700,
+        "point_comparisons": 64848,
+        "rectangle_aliases": 2800,
+        "shape_tapes": 85,
+        "unused_leaf_label_completions": 1680
+      },
+      "k": 10,
+      "max_depth": 3,
+      "seed_count": 28,
+      "seed_scope": "specified deterministic sample",
+      "shapes": [
+        {
+          "auxiliary": [
+            2048,
+            4096,
+            8192
+          ],
+          "dimension": 10,
+          "envelope_dimension": 11,
+          "leaf": false,
+          "shape": "root"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 5,
+          "envelope_dimension": 6,
+          "leaf": true,
+          "shape": "C"
+        },
+        {
+          "auxiliary": [
+            16384,
+            32768,
+            65536
+          ],
+          "dimension": 8,
+          "envelope_dimension": 14,
+          "leaf": false,
+          "shape": "R"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 4,
+          "envelope_dimension": 10,
+          "leaf": true,
+          "shape": "RC"
+        },
+        {
+          "auxiliary": [
+            131072,
+            262144,
+            524288
+          ],
+          "dimension": 7,
+          "envelope_dimension": 17,
+          "leaf": false,
+          "shape": "RR"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 4,
+          "envelope_dimension": 14,
+          "leaf": true,
+          "shape": "RRC"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 6,
+          "envelope_dimension": 20,
+          "leaf": true,
+          "shape": "RRR"
+        }
+      ],
+      "source_gap_scope": "fixed-a geometry",
+      "tape_scope": "zero/full, unit/complement-unit, alternating packed chunks",
+      "target_bits": 20,
+      "tower": [
+        {
+          "base_bits": 10,
+          "trace_one": 128
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "ambient_bits": 48,
+      "ambient_degree_over_base": 4,
+      "base_modulus": "0x1009",
+      "counts": {
+        "anchor_difference_comparisons": 18176,
+        "leaf_offset_comparisons": 290816,
+        "numeric_nodes": 3616,
+        "parameter_comparisons": 8256,
+        "parent_aliases": 1056,
+        "point_comparisons": 302912,
+        "rectangle_aliases": 8448,
+        "shape_tapes": 113,
+        "unused_leaf_label_completions": 2560
+      },
+      "k": 12,
+      "max_depth": 3,
+      "seed_count": 32,
+      "seed_scope": "specified deterministic sample",
+      "shapes": [
+        {
+          "auxiliary": [
+            8192,
+            16384,
+            32768,
+            65536
+          ],
+          "dimension": 12,
+          "envelope_dimension": 13,
+          "leaf": false,
+          "shape": "root"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 6,
+          "envelope_dimension": 7,
+          "leaf": true,
+          "shape": "C"
+        },
+        {
+          "auxiliary": [
+            131072,
+            262144,
+            524288,
+            1048576
+          ],
+          "dimension": 10,
+          "envelope_dimension": 17,
+          "leaf": false,
+          "shape": "R"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 5,
+          "envelope_dimension": 12,
+          "leaf": true,
+          "shape": "RC"
+        },
+        {
+          "auxiliary": [
+            2097152,
+            4194304,
+            8388608,
+            16777216
+          ],
+          "dimension": 9,
+          "envelope_dimension": 21,
+          "leaf": false,
+          "shape": "RR"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 5,
+          "envelope_dimension": 17,
+          "leaf": true,
+          "shape": "RRC"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 8,
+          "envelope_dimension": 25,
+          "leaf": true,
+          "shape": "RRR"
+        }
+      ],
+      "source_gap_scope": "fixed-a geometry",
+      "tape_scope": "zero/full, unit/complement-unit, alternating packed chunks",
+      "target_bits": 25,
+      "tower": [
+        {
+          "base_bits": 12,
+          "trace_one": 512
+        },
+        {
+          "base_bits": 24,
+          "trace_one": 2097152
+        }
+      ]
+    },
+    {
+      "a": 3,
+      "ambient_bits": 30,
+      "ambient_degree_over_base": 2,
+      "base_modulus": "0x8003",
+      "counts": {
+        "anchor_difference_comparisons": 22496,
+        "leaf_offset_comparisons": 179968,
+        "numeric_nodes": 7714,
+        "parameter_comparisons": 22040,
+        "parent_aliases": 2470,
+        "point_comparisons": 204174,
+        "rectangle_aliases": 9880,
+        "shape_tapes": 203,
+        "unused_leaf_label_completions": 5244
+      },
+      "k": 15,
+      "max_depth": 4,
+      "seed_count": 38,
+      "seed_scope": "specified deterministic sample",
+      "shapes": [
+        {
+          "auxiliary": [
+            65536,
+            131072,
+            262144
+          ],
+          "dimension": 15,
+          "envelope_dimension": 16,
+          "leaf": false,
+          "shape": "root"
+        },
+        {
+          "auxiliary": [
+            1,
+            2,
+            4
+          ],
+          "dimension": 8,
+          "envelope_dimension": 9,
+          "leaf": false,
+          "shape": "C"
+        },
+        {
+          "auxiliary": [
+            524288,
+            1048576,
+            2097152
+          ],
+          "dimension": 10,
+          "envelope_dimension": 19,
+          "leaf": false,
+          "shape": "R"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 4,
+          "envelope_dimension": 5,
+          "leaf": true,
+          "shape": "CC"
+        },
+        {
+          "auxiliary": [
+            8,
+            32,
+            64
+          ],
+          "dimension": 7,
+          "envelope_dimension": 12,
+          "leaf": false,
+          "shape": "CR"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 5,
+          "envelope_dimension": 14,
+          "leaf": true,
+          "shape": "RC"
+        },
+        {
+          "auxiliary": [
+            4194304,
+            8388608,
+            16777216
+          ],
+          "dimension": 8,
+          "envelope_dimension": 22,
+          "leaf": false,
+          "shape": "RR"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 4,
+          "envelope_dimension": 9,
+          "leaf": true,
+          "shape": "CRC"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 6,
+          "envelope_dimension": 15,
+          "leaf": true,
+          "shape": "CRR"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 4,
+          "envelope_dimension": 18,
+          "leaf": true,
+          "shape": "RRC"
+        },
+        {
+          "auxiliary": [
+            33554432,
+            67108864,
+            134217728
+          ],
+          "dimension": 7,
+          "envelope_dimension": 25,
+          "leaf": false,
+          "shape": "RRR"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 4,
+          "envelope_dimension": 22,
+          "leaf": true,
+          "shape": "RRRC"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 6,
+          "envelope_dimension": 28,
+          "leaf": true,
+          "shape": "RRRR"
+        }
+      ],
+      "source_gap_scope": "fixed-a geometry",
+      "tape_scope": "zero/full, unit/complement-unit, alternating packed chunks",
+      "target_bits": 28,
+      "tower": [
+        {
+          "base_bits": 15,
+          "trace_one": 1
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "ambient_bits": 34,
+      "ambient_degree_over_base": 2,
+      "base_modulus": "0x20009",
+      "counts": {
+        "anchor_difference_comparisons": 45696,
+        "leaf_offset_comparisons": 731136,
+        "numeric_nodes": 9114,
+        "parameter_comparisons": 25452,
+        "parent_aliases": 2898,
+        "point_comparisons": 765702,
+        "rectangle_aliases": 23184,
+        "shape_tapes": 217,
+        "unused_leaf_label_completions": 6216
+      },
+      "k": 17,
+      "max_depth": 4,
+      "seed_count": 42,
+      "seed_scope": "specified deterministic sample",
+      "shapes": [
+        {
+          "auxiliary": [
+            262144,
+            524288,
+            1048576,
+            2097152
+          ],
+          "dimension": 17,
+          "envelope_dimension": 18,
+          "leaf": false,
+          "shape": "root"
+        },
+        {
+          "auxiliary": [
+            1,
+            2,
+            4,
+            8
+          ],
+          "dimension": 9,
+          "envelope_dimension": 10,
+          "leaf": false,
+          "shape": "C"
+        },
+        {
+          "auxiliary": [
+            4194304,
+            8388608,
+            16777216,
+            33554432
+          ],
+          "dimension": 12,
+          "envelope_dimension": 22,
+          "leaf": false,
+          "shape": "R"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 5,
+          "envelope_dimension": 6,
+          "leaf": true,
+          "shape": "CC"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 8,
+          "envelope_dimension": 14,
+          "leaf": true,
+          "shape": "CR"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 6,
+          "envelope_dimension": 16,
+          "leaf": true,
+          "shape": "RC"
+        },
+        {
+          "auxiliary": [
+            67108864,
+            134217728,
+            268435456,
+            536870912
+          ],
+          "dimension": 10,
+          "envelope_dimension": 26,
+          "leaf": false,
+          "shape": "RR"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 5,
+          "envelope_dimension": 21,
+          "leaf": true,
+          "shape": "RRC"
+        },
+        {
+          "auxiliary": [
+            1073741824,
+            2147483648,
+            4294967296,
+            8589934592
+          ],
+          "dimension": 9,
+          "envelope_dimension": 30,
+          "leaf": false,
+          "shape": "RRR"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 5,
+          "envelope_dimension": 26,
+          "leaf": true,
+          "shape": "RRRC"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 8,
+          "envelope_dimension": 34,
+          "leaf": true,
+          "shape": "RRRR"
+        }
+      ],
+      "source_gap_scope": "fixed-a geometry",
+      "tape_scope": "zero/full, unit/complement-unit, alternating packed chunks",
+      "target_bits": 34,
+      "tower": [
+        {
+          "base_bits": 17,
+          "trace_one": 1
+        }
+      ]
+    },
+    {
+      "a": 3,
+      "ambient_bits": 42,
+      "ambient_degree_over_base": 2,
+      "base_modulus": "0x200005",
+      "counts": {
+        "anchor_difference_comparisons": 47000,
+        "leaf_offset_comparisons": 376000,
+        "numeric_nodes": 14550,
+        "parameter_comparisons": 44700,
+        "parent_aliases": 4950,
+        "point_comparisons": 426750,
+        "rectangle_aliases": 19800,
+        "shape_tapes": 291,
+        "unused_leaf_label_completions": 9600
+      },
+      "k": 21,
+      "max_depth": 4,
+      "seed_count": 50,
+      "seed_scope": "specified deterministic sample",
+      "shapes": [
+        {
+          "auxiliary": [
+            4194304,
+            8388608,
+            16777216
+          ],
+          "dimension": 21,
+          "envelope_dimension": 22,
+          "leaf": false,
+          "shape": "root"
+        },
+        {
+          "auxiliary": [
+            1,
+            2,
+            4
+          ],
+          "dimension": 11,
+          "envelope_dimension": 12,
+          "leaf": false,
+          "shape": "C"
+        },
+        {
+          "auxiliary": [
+            33554432,
+            67108864,
+            134217728
+          ],
+          "dimension": 13,
+          "envelope_dimension": 25,
+          "leaf": false,
+          "shape": "R"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 6,
+          "envelope_dimension": 7,
+          "leaf": true,
+          "shape": "CC"
+        },
+        {
+          "auxiliary": [
+            8,
+            16,
+            64
+          ],
+          "dimension": 8,
+          "envelope_dimension": 15,
+          "leaf": false,
+          "shape": "CR"
+        },
+        {
+          "auxiliary": [
+            2,
+            8,
+            2097152
+          ],
+          "dimension": 7,
+          "envelope_dimension": 19,
+          "leaf": false,
+          "shape": "RC"
+        },
+        {
+          "auxiliary": [
+            268435456,
+            536870912,
+            1073741824
+          ],
+          "dimension": 9,
+          "envelope_dimension": 28,
+          "leaf": false,
+          "shape": "RR"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 4,
+          "envelope_dimension": 11,
+          "leaf": true,
+          "shape": "CRC"
+        },
+        {
+          "auxiliary": [
+            128,
+            256,
+            512
+          ],
+          "dimension": 7,
+          "envelope_dimension": 18,
+          "leaf": false,
+          "shape": "CRR"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 4,
+          "envelope_dimension": 16,
+          "leaf": true,
+          "shape": "RCC"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 6,
+          "envelope_dimension": 22,
+          "leaf": true,
+          "shape": "RCR"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 5,
+          "envelope_dimension": 24,
+          "leaf": true,
+          "shape": "RRC"
+        },
+        {
+          "auxiliary": [
+            2147483648,
+            4294967296,
+            8589934592
+          ],
+          "dimension": 7,
+          "envelope_dimension": 31,
+          "leaf": false,
+          "shape": "RRR"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 4,
+          "envelope_dimension": 15,
+          "leaf": true,
+          "shape": "CRRC"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 6,
+          "envelope_dimension": 21,
+          "leaf": true,
+          "shape": "CRRR"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 4,
+          "envelope_dimension": 28,
+          "leaf": true,
+          "shape": "RRRC"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 6,
+          "envelope_dimension": 34,
+          "leaf": true,
+          "shape": "RRRR"
+        }
+      ],
+      "source_gap_scope": "fixed-a geometry",
+      "tape_scope": "zero/full, unit/complement-unit, alternating packed chunks",
+      "target_bits": 34,
+      "tower": [
+        {
+          "base_bits": 21,
+          "trace_one": 1
+        }
+      ]
+    },
+    {
+      "a": 3,
+      "ambient_bits": 66,
+      "ambient_degree_over_base": 2,
+      "base_modulus": "0x20000004b",
+      "counts": {
+        "anchor_difference_comparisons": 136456,
+        "leaf_offset_comparisons": 1091648,
+        "numeric_nodes": 45214,
+        "parameter_comparisons": 172420,
+        "parent_aliases": 16946,
+        "point_comparisons": 1277314,
+        "rectangle_aliases": 67784,
+        "shape_tapes": 611,
+        "unused_leaf_label_completions": 28268
+      },
+      "k": 33,
+      "max_depth": 5,
+      "seed_count": 74,
+      "seed_scope": "specified deterministic sample",
+      "shapes": [
+        {
+          "auxiliary": [
+            17179869184,
+            34359738368,
+            68719476736
+          ],
+          "dimension": 33,
+          "envelope_dimension": 34,
+          "leaf": false,
+          "shape": "root"
+        },
+        {
+          "auxiliary": [
+            1,
+            2,
+            4
+          ],
+          "dimension": 17,
+          "envelope_dimension": 18,
+          "leaf": false,
+          "shape": "C"
+        },
+        {
+          "auxiliary": [
+            137438953472,
+            274877906944,
+            549755813888
+          ],
+          "dimension": 19,
+          "envelope_dimension": 37,
+          "leaf": false,
+          "shape": "R"
+        },
+        {
+          "auxiliary": [
+            1,
+            2,
+            4
+          ],
+          "dimension": 9,
+          "envelope_dimension": 10,
+          "leaf": false,
+          "shape": "CC"
+        },
+        {
+          "auxiliary": [
+            8,
+            16,
+            32
+          ],
+          "dimension": 11,
+          "envelope_dimension": 21,
+          "leaf": false,
+          "shape": "CR"
+        },
+        {
+          "auxiliary": [
+            1,
+            2,
+            4
+          ],
+          "dimension": 10,
+          "envelope_dimension": 28,
+          "leaf": false,
+          "shape": "RC"
+        },
+        {
+          "auxiliary": [
+            1099511627776,
+            2199023255552,
+            4398046511104
+          ],
+          "dimension": 12,
+          "envelope_dimension": 40,
+          "leaf": false,
+          "shape": "RR"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 5,
+          "envelope_dimension": 6,
+          "leaf": true,
+          "shape": "CCC"
+        },
+        {
+          "auxiliary": [
+            8,
+            16,
+            32
+          ],
+          "dimension": 7,
+          "envelope_dimension": 13,
+          "leaf": false,
+          "shape": "CCR"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 6,
+          "envelope_dimension": 16,
+          "leaf": true,
+          "shape": "CRC"
+        },
+        {
+          "auxiliary": [
+            64,
+            128,
+            256
+          ],
+          "dimension": 8,
+          "envelope_dimension": 24,
+          "leaf": false,
+          "shape": "CRR"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 5,
+          "envelope_dimension": 23,
+          "leaf": true,
+          "shape": "RCC"
+        },
+        {
+          "auxiliary": [
+            16,
+            32,
+            8589934592
+          ],
+          "dimension": 8,
+          "envelope_dimension": 31,
+          "leaf": false,
+          "shape": "RCR"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 6,
+          "envelope_dimension": 34,
+          "leaf": true,
+          "shape": "RRC"
+        },
+        {
+          "auxiliary": [
+            8796093022208,
+            17592186044416,
+            35184372088832
+          ],
+          "dimension": 9,
+          "envelope_dimension": 43,
+          "leaf": false,
+          "shape": "RRR"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 4,
+          "envelope_dimension": 10,
+          "leaf": true,
+          "shape": "CCRC"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 6,
+          "envelope_dimension": 16,
+          "leaf": true,
+          "shape": "CCRR"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 4,
+          "envelope_dimension": 20,
+          "leaf": true,
+          "shape": "CRRC"
+        },
+        {
+          "auxiliary": [
+            512,
+            1024,
+            2048
+          ],
+          "dimension": 7,
+          "envelope_dimension": 27,
+          "leaf": false,
+          "shape": "CRRR"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 4,
+          "envelope_dimension": 27,
+          "leaf": true,
+          "shape": "RCRC"
+        },
+        {
+          "auxiliary": [
+            17179869184,
+            34359738368,
+            68719476736
+          ],
+          "dimension": 7,
+          "envelope_dimension": 34,
+          "leaf": false,
+          "shape": "RCRR"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 5,
+          "envelope_dimension": 39,
+          "leaf": true,
+          "shape": "RRRC"
+        },
+        {
+          "auxiliary": [
+            70368744177664,
+            140737488355328,
+            281474976710656
+          ],
+          "dimension": 7,
+          "envelope_dimension": 46,
+          "leaf": false,
+          "shape": "RRRR"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 4,
+          "envelope_dimension": 24,
+          "leaf": true,
+          "shape": "CRRRC"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 6,
+          "envelope_dimension": 30,
+          "leaf": true,
+          "shape": "CRRRR"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 4,
+          "envelope_dimension": 31,
+          "leaf": true,
+          "shape": "RCRRC"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 6,
+          "envelope_dimension": 37,
+          "leaf": true,
+          "shape": "RCRRR"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 4,
+          "envelope_dimension": 43,
+          "leaf": true,
+          "shape": "RRRRC"
+        },
+        {
+          "auxiliary": [],
+          "dimension": 6,
+          "envelope_dimension": 49,
+          "leaf": true,
+          "shape": "RRRRR"
+        }
+      ],
+      "source_gap_scope": "fixed-a geometry",
+      "tape_scope": "zero/full, unit/complement-unit, alternating packed chunks",
+      "target_bits": 49,
+      "tower": [
+        {
+          "base_bits": 33,
+          "trace_one": 1
+        }
+      ]
+    }
+  ],
+  "evidence_scope": "bounded implementation controls; no general proof or soundness inference",
+  "status": "pass",
+  "totals": {
+    "anchor_difference_comparisons": 321264,
+    "leaf_offset_comparisons": 3068032,
+    "numeric_nodes": 95196,
+    "parameter_comparisons": 300492,
+    "parent_aliases": 31836,
+    "point_comparisons": 3405796,
+    "rectangle_aliases": 141624,
+    "shape_tapes": 1588,
+    "unused_leaf_label_completions": 63360
+  }
+}
