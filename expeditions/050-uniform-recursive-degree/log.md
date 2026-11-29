@@ -3,8 +3,8 @@
 Start: 2026-11-29 23:37 JST. Base:
 `d56c9f3147b220afb4f5999b7e149c966d2017e2`.
 This is a fresh approved session after Expedition 049. Work crossed midnight
-into November 30 JST. The final completion and durable evidence are added
-only after immutable readback and replay.
+into November 30 JST. Implementation and immutable replay completed November 30 JST; the
+record commit and final issue/file readbacks conclude the same session.
 
 ## Observe and orient
 
@@ -44,7 +44,13 @@ The lead inspected branch proofs/code and the shared-component limits of
 the q-adic cross-check. Three suites passed ordinary and optimized Python from the final
 repository files: six zero exits, empty stderr and saved-output equality,
 with source/result hashes and exact commands in local-execution.json.
-The implementation is then committed with an expected-parent branch
-update, every changed file re-fetched and compared to immutable Git blobs,
-and all suites replayed from an extracted immutable snapshot. The separate
-record commit and Issue readbacks are recorded after actual success.
+The implementation commit is `4d8bb3c519be37d1c1956aa22acb2cefe9ee5d24`.
+All 23 changed files matched immutable API content and actual Git blob
+bytes/hashes; parent and tree matched. Three suites then passed normal and
+optimized Python from an extracted immutable archive, for 12 recorded
+executions across both phases. No program/result changed for the record
+commit. Full commands, hashes, timings and scopes are in the execution
+reports. Issue #39 was closed as completed with comment 7257954749; Issue #40
+was created for the robust converse. Both states and the new bodies were
+re-fetched and matched before preparing the evidence record. Final record
+files are re-fetched before reporting completion.

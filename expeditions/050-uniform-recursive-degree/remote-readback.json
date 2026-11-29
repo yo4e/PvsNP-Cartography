@@ -1,0 +1,481 @@
+{
+  "api_file_readback": [
+    {
+      "characters": 3510,
+      "git_blob_sha": "af1c591c4bc2e5d72c0c221ba238819a6f589cd9",
+      "path": "claims/050-uniform-recursive-degree.md",
+      "utf8_content_equal": true
+    },
+    {
+      "characters": 9843,
+      "git_blob_sha": "39b057b8211876b872994626d95218326625ff77",
+      "path": "docs/BIBLIOGRAPHY.md",
+      "utf8_content_equal": true
+    },
+    {
+      "characters": 2939,
+      "git_blob_sha": "2f5631d10a8eebcf1e61cce2338792bf24d7485b",
+      "path": "expeditions/050-uniform-recursive-degree/barrier-audit.md",
+      "utf8_content_equal": true
+    },
+    {
+      "characters": 17858,
+      "git_blob_sha": "c0ade5c0254af94745db4e91c1e07d57a5884c89",
+      "path": "expeditions/050-uniform-recursive-degree/check_leaf_predicate.py",
+      "utf8_content_equal": true
+    },
+    {
+      "characters": 11497,
+      "git_blob_sha": "9025b69e3078f1b811950f6b9bcd8084eefa1496",
+      "path": "expeditions/050-uniform-recursive-degree/check_recursive_degree.py",
+      "utf8_content_equal": true
+    },
+    {
+      "characters": 9125,
+      "git_blob_sha": "698ffd81ab0d94adacab141357c82dfddc2ef18d",
+      "path": "expeditions/050-uniform-recursive-degree/check_recursive_geometry.py",
+      "utf8_content_equal": true
+    },
+    {
+      "characters": 4705,
+      "git_blob_sha": "efc363fd7b904d5ff0f41110518fc5f33a2fb4b8",
+      "path": "expeditions/050-uniform-recursive-degree/conclusion.md",
+      "utf8_content_equal": true
+    },
+    {
+      "characters": 2356,
+      "git_blob_sha": "72eea5975e6538576f44ea8431e0e9a9438bad1e",
+      "path": "expeditions/050-uniform-recursive-degree/execution-evidence.md",
+      "utf8_content_equal": true
+    },
+    {
+      "characters": 4355,
+      "git_blob_sha": "ec9994518fd57f23a9f9015007b864b210fafb68",
+      "path": "expeditions/050-uniform-recursive-degree/finite-controls.md",
+      "utf8_content_equal": true
+    },
+    {
+      "characters": 12280,
+      "git_blob_sha": "6e4bf1070f896a3d0cd6667408f477aee78e644b",
+      "path": "expeditions/050-uniform-recursive-degree/full-degree-bridge.md",
+      "utf8_content_equal": true
+    },
+    {
+      "characters": 10188,
+      "git_blob_sha": "2c2c40b50ad573755da76be068029f57392df293",
+      "path": "expeditions/050-uniform-recursive-degree/internal-review.md",
+      "utf8_content_equal": true
+    },
+    {
+      "characters": 6108,
+      "git_blob_sha": "9f460f9abad469b54d1fba94179ca0a5475d8cef",
+      "path": "expeditions/050-uniform-recursive-degree/leaf-predicate-results.json",
+      "utf8_content_equal": true
+    },
+    {
+      "characters": 19174,
+      "git_blob_sha": "02a1fae68d87022044bc818fd1c49c0939ccff89",
+      "path": "expeditions/050-uniform-recursive-degree/leaf-predicate.md",
+      "utf8_content_equal": true
+    },
+    {
+      "characters": 7508,
+      "git_blob_sha": "bba63a820807f631eda784581f7d15863f665bb4",
+      "path": "expeditions/050-uniform-recursive-degree/local-execution.json",
+      "utf8_content_equal": true
+    },
+    {
+      "characters": 2836,
+      "git_blob_sha": "e5a84a2c46642c945b55810f2f1c9114f14320b2",
+      "path": "expeditions/050-uniform-recursive-degree/log.md",
+      "utf8_content_equal": true
+    },
+    {
+      "characters": 3668,
+      "git_blob_sha": "cbfc9eaaac25fbe51f77484d941df98b421aba37",
+      "path": "expeditions/050-uniform-recursive-degree/orientation.md",
+      "utf8_content_equal": true
+    },
+    {
+      "characters": 15535,
+      "git_blob_sha": "4654466bc883c194e6b2a08dd9f440f5700c416d",
+      "path": "expeditions/050-uniform-recursive-degree/recursive_geometry.py",
+      "utf8_content_equal": true
+    },
+    {
+      "characters": 6138,
+      "git_blob_sha": "be7316e513146b3751a7b25a408c773a55bfbfcf",
+      "path": "expeditions/050-uniform-recursive-degree/recursive-degree-results.json",
+      "utf8_content_equal": true
+    },
+    {
+      "characters": 26364,
+      "git_blob_sha": "bccf859c5014992a4a5d563aa5b8434d2f25c87b",
+      "path": "expeditions/050-uniform-recursive-degree/recursive-geometry-results.json",
+      "utf8_content_equal": true
+    },
+    {
+      "characters": 18426,
+      "git_blob_sha": "3e3c019a45307283855c0a23b3ecc65113f22512",
+      "path": "expeditions/050-uniform-recursive-degree/recursive-geometry.md",
+      "utf8_content_equal": true
+    },
+    {
+      "characters": 24743,
+      "git_blob_sha": "a91aa106ef2ea870fdaf35aec539c08f0b53fa2b",
+      "path": "expeditions/050-uniform-recursive-degree/source-audit.md",
+      "utf8_content_equal": true
+    },
+    {
+      "characters": 4301,
+      "git_blob_sha": "d7082599b77e5eaeca6ac98b5bd00642225392bb",
+      "path": "graveyard/2026-11-29-night-recursive-degree-shortcuts.md",
+      "utf8_content_equal": true
+    },
+    {
+      "characters": 2114,
+      "git_blob_sha": "568e0a6d1cf2920c93e44cb5dda02b9550b2db72",
+      "path": "logs/2026-11-29-night-uniform-recursive-degree.md",
+      "utf8_content_equal": true
+    }
+  ],
+  "git_blob_readback": [
+    {
+      "bytes": 3514,
+      "git_blob_sha": "af1c591c4bc2e5d72c0c221ba238819a6f589cd9",
+      "immutable_bytes_equal": true,
+      "path": "claims/050-uniform-recursive-degree.md",
+      "sha256": "65de25bd57b3890544a4528c91d884ec8446604f2dfa46065991791994930b52"
+    },
+    {
+      "bytes": 9946,
+      "git_blob_sha": "39b057b8211876b872994626d95218326625ff77",
+      "immutable_bytes_equal": true,
+      "path": "docs/BIBLIOGRAPHY.md",
+      "sha256": "72285c2bd2083cbaa21ed9cf42eb90c9da9b59a0d7fac1f3f1454db293c452f0"
+    },
+    {
+      "bytes": 2939,
+      "git_blob_sha": "2f5631d10a8eebcf1e61cce2338792bf24d7485b",
+      "immutable_bytes_equal": true,
+      "path": "expeditions/050-uniform-recursive-degree/barrier-audit.md",
+      "sha256": "f4fe7390b66613165b4acbc36ecd1688a1e9471b440452cd578fdba83144c6ee"
+    },
+    {
+      "bytes": 17858,
+      "git_blob_sha": "c0ade5c0254af94745db4e91c1e07d57a5884c89",
+      "immutable_bytes_equal": true,
+      "path": "expeditions/050-uniform-recursive-degree/check_leaf_predicate.py",
+      "sha256": "080ae53a2161d28fd9812a002528b61f90125a9fa035f81ed5973e8783abe294"
+    },
+    {
+      "bytes": 11497,
+      "git_blob_sha": "9025b69e3078f1b811950f6b9bcd8084eefa1496",
+      "immutable_bytes_equal": true,
+      "path": "expeditions/050-uniform-recursive-degree/check_recursive_degree.py",
+      "sha256": "2faf33baddd9db8d077ead32d1eacb6f7b9c8be1c69692d781a8c5ff3dd0679a"
+    },
+    {
+      "bytes": 9125,
+      "git_blob_sha": "698ffd81ab0d94adacab141357c82dfddc2ef18d",
+      "immutable_bytes_equal": true,
+      "path": "expeditions/050-uniform-recursive-degree/check_recursive_geometry.py",
+      "sha256": "f4e6cfcc1d9ef58a2ff131c349b5ef8a35043f5d31c6f2e53fd0a48302740685"
+    },
+    {
+      "bytes": 4707,
+      "git_blob_sha": "efc363fd7b904d5ff0f41110518fc5f33a2fb4b8",
+      "immutable_bytes_equal": true,
+      "path": "expeditions/050-uniform-recursive-degree/conclusion.md",
+      "sha256": "b563c09344b06d8cf4f7532a745ad418a9c00aeb90e58420b854fcb9fd69240c"
+    },
+    {
+      "bytes": 2358,
+      "git_blob_sha": "72eea5975e6538576f44ea8431e0e9a9438bad1e",
+      "immutable_bytes_equal": true,
+      "path": "expeditions/050-uniform-recursive-degree/execution-evidence.md",
+      "sha256": "671bf944d547a3629ea42aed4ed7114595248650238c5d5b41a5fdb0a15087f5"
+    },
+    {
+      "bytes": 4356,
+      "git_blob_sha": "ec9994518fd57f23a9f9015007b864b210fafb68",
+      "immutable_bytes_equal": true,
+      "path": "expeditions/050-uniform-recursive-degree/finite-controls.md",
+      "sha256": "ad12e8f3cc1e29244911fa2aa2c9ccc87c784d129ce16e27a5fcc89ac2aef3f3"
+    },
+    {
+      "bytes": 12280,
+      "git_blob_sha": "6e4bf1070f896a3d0cd6667408f477aee78e644b",
+      "immutable_bytes_equal": true,
+      "path": "expeditions/050-uniform-recursive-degree/full-degree-bridge.md",
+      "sha256": "13070cb56a62127ef143e09849bf982f0bdf0e2d3d656bd8ecfa726f8696ed89"
+    },
+    {
+      "bytes": 10188,
+      "git_blob_sha": "2c2c40b50ad573755da76be068029f57392df293",
+      "immutable_bytes_equal": true,
+      "path": "expeditions/050-uniform-recursive-degree/internal-review.md",
+      "sha256": "d0b0b6b652bb0e7237348804bbeef3f055859cf683f428e6355560f78e4c5867"
+    },
+    {
+      "bytes": 6108,
+      "git_blob_sha": "9f460f9abad469b54d1fba94179ca0a5475d8cef",
+      "immutable_bytes_equal": true,
+      "path": "expeditions/050-uniform-recursive-degree/leaf-predicate-results.json",
+      "sha256": "94d942342af989c549377d7e9b2d950759736f507f425c7b7041c3ef030838fc"
+    },
+    {
+      "bytes": 19174,
+      "git_blob_sha": "02a1fae68d87022044bc818fd1c49c0939ccff89",
+      "immutable_bytes_equal": true,
+      "path": "expeditions/050-uniform-recursive-degree/leaf-predicate.md",
+      "sha256": "b28c62b090148c13fc85c8e0c4d8fd212e9921ea2d49a494a888438a12180d8b"
+    },
+    {
+      "bytes": 7508,
+      "git_blob_sha": "bba63a820807f631eda784581f7d15863f665bb4",
+      "immutable_bytes_equal": true,
+      "path": "expeditions/050-uniform-recursive-degree/local-execution.json",
+      "sha256": "58a3be52fb8177e97e205f4fcdd5cf980cd5e050ea0b30f43e30d0ecbc9259e5"
+    },
+    {
+      "bytes": 2838,
+      "git_blob_sha": "e5a84a2c46642c945b55810f2f1c9114f14320b2",
+      "immutable_bytes_equal": true,
+      "path": "expeditions/050-uniform-recursive-degree/log.md",
+      "sha256": "1d933b9db3ba34df121aada6f3fa954aae1c9f8318977bd30c69a45d2839aa61"
+    },
+    {
+      "bytes": 3686,
+      "git_blob_sha": "cbfc9eaaac25fbe51f77484d941df98b421aba37",
+      "immutable_bytes_equal": true,
+      "path": "expeditions/050-uniform-recursive-degree/orientation.md",
+      "sha256": "bda1fda75e91a0b28633639109626c9941fd6492f52389966b143fd1ce8d2646"
+    },
+    {
+      "bytes": 15535,
+      "git_blob_sha": "4654466bc883c194e6b2a08dd9f440f5700c416d",
+      "immutable_bytes_equal": true,
+      "path": "expeditions/050-uniform-recursive-degree/recursive_geometry.py",
+      "sha256": "39d140440babe0ad1632b27a4522c38f51be078e569bf0fc71dce40e8e840ead"
+    },
+    {
+      "bytes": 6138,
+      "git_blob_sha": "be7316e513146b3751a7b25a408c773a55bfbfcf",
+      "immutable_bytes_equal": true,
+      "path": "expeditions/050-uniform-recursive-degree/recursive-degree-results.json",
+      "sha256": "33c93d597d105710099ea2ece9bc87344f4f27c457fd0134d7046b195e3ff7d7"
+    },
+    {
+      "bytes": 26364,
+      "git_blob_sha": "bccf859c5014992a4a5d563aa5b8434d2f25c87b",
+      "immutable_bytes_equal": true,
+      "path": "expeditions/050-uniform-recursive-degree/recursive-geometry-results.json",
+      "sha256": "84b93cc06a0b25d79091ce4367dbcc2f46d7c09edd0d90578912c5bec3d5b905"
+    },
+    {
+      "bytes": 18426,
+      "git_blob_sha": "3e3c019a45307283855c0a23b3ecc65113f22512",
+      "immutable_bytes_equal": true,
+      "path": "expeditions/050-uniform-recursive-degree/recursive-geometry.md",
+      "sha256": "a42cc86a0ad9c1a80b391e2d6325c07f8817e0cd0cf67114d8e16e7703dcfefd"
+    },
+    {
+      "bytes": 24899,
+      "git_blob_sha": "a91aa106ef2ea870fdaf35aec539c08f0b53fa2b",
+      "immutable_bytes_equal": true,
+      "path": "expeditions/050-uniform-recursive-degree/source-audit.md",
+      "sha256": "82bc6b63f8d324fe3795c9a472d5b1f3a7298e7a24dd95506a57eaacfdcecf4d"
+    },
+    {
+      "bytes": 4303,
+      "git_blob_sha": "d7082599b77e5eaeca6ac98b5bd00642225392bb",
+      "immutable_bytes_equal": true,
+      "path": "graveyard/2026-11-29-night-recursive-degree-shortcuts.md",
+      "sha256": "b1a40f8a8789178323cd68506584e6be2cdf16a7476b5fbfe1a27ed1c7a3fcf6"
+    },
+    {
+      "bytes": 2132,
+      "git_blob_sha": "568e0a6d1cf2920c93e44cb5dda02b9550b2db72",
+      "immutable_bytes_equal": true,
+      "path": "logs/2026-11-29-night-uniform-recursive-degree.md",
+      "sha256": "a6c4b77246cdfa116a9516e42dc025e10c1aa3173249b895df81f14588433657"
+    }
+  ],
+  "immutable_executions": [
+    {
+      "completed_utc": "2026-11-29T15:13:54.255527+00:00",
+      "executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "executions": [
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "check_leaf_predicate.py"
+          ],
+          "elapsed_seconds": 6.089776,
+          "exit_code": 0,
+          "stderr": "",
+          "stdout_bytes": 6108,
+          "stdout_sha256": "94d942342af989c549377d7e9b2d950759736f507f425c7b7041c3ef030838fc",
+          "stored_output_byte_equal": true,
+          "valid_json": true
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-O",
+            "check_leaf_predicate.py"
+          ],
+          "elapsed_seconds": 5.983435,
+          "exit_code": 0,
+          "stderr": "",
+          "stdout_bytes": 6108,
+          "stdout_sha256": "94d942342af989c549377d7e9b2d950759736f507f425c7b7041c3ef030838fc",
+          "stored_output_byte_equal": true,
+          "valid_json": true
+        }
+      ],
+      "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "result_file": "leaf-predicate-results.json",
+      "script": "check_leaf_predicate.py",
+      "source_sha256": {
+        "expeditions/041-two-level-distance/two_level_oracle.py": "1e647bfd80265b92de20da9b730af35478059c106f15a580a11934b7f20ab3bf",
+        "expeditions/050-uniform-recursive-degree/check_leaf_predicate.py": "080ae53a2161d28fd9812a002528b61f90125a9fa035f81ed5973e8783abe294",
+        "expeditions/050-uniform-recursive-degree/check_recursive_degree.py": "2faf33baddd9db8d077ead32d1eacb6f7b9c8be1c69692d781a8c5ff3dd0679a",
+        "expeditions/050-uniform-recursive-degree/check_recursive_geometry.py": "f4e6cfcc1d9ef58a2ff131c349b5ef8a35043f5d31c6f2e53fd0a48302740685",
+        "expeditions/050-uniform-recursive-degree/recursive_geometry.py": "39d140440babe0ad1632b27a4522c38f51be078e569bf0fc71dce40e8e840ead"
+      },
+      "started_utc": "2026-11-29T15:13:42.181957+00:00",
+      "stored_result_sha256": "94d942342af989c549377d7e9b2d950759736f507f425c7b7041c3ef030838fc",
+      "success": true,
+      "working_directory": "/workspace/scratch/6f9932f9433c/remote-4d8bb3c5/expeditions/050-uniform-recursive-degree"
+    },
+    {
+      "completed_utc": "2026-11-29T15:14:19.764953+00:00",
+      "executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "executions": [
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "check_recursive_degree.py"
+          ],
+          "elapsed_seconds": 18.86323,
+          "exit_code": 0,
+          "stderr": "",
+          "stdout_bytes": 6138,
+          "stdout_sha256": "33c93d597d105710099ea2ece9bc87344f4f27c457fd0134d7046b195e3ff7d7",
+          "stored_output_byte_equal": true,
+          "valid_json": true
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-O",
+            "check_recursive_degree.py"
+          ],
+          "elapsed_seconds": 18.720119,
+          "exit_code": 0,
+          "stderr": "",
+          "stdout_bytes": 6138,
+          "stdout_sha256": "33c93d597d105710099ea2ece9bc87344f4f27c457fd0134d7046b195e3ff7d7",
+          "stored_output_byte_equal": true,
+          "valid_json": true
+        }
+      ],
+      "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "result_file": "recursive-degree-results.json",
+      "script": "check_recursive_degree.py",
+      "source_sha256": {
+        "expeditions/041-two-level-distance/two_level_oracle.py": "1e647bfd80265b92de20da9b730af35478059c106f15a580a11934b7f20ab3bf",
+        "expeditions/050-uniform-recursive-degree/check_leaf_predicate.py": "080ae53a2161d28fd9812a002528b61f90125a9fa035f81ed5973e8783abe294",
+        "expeditions/050-uniform-recursive-degree/check_recursive_degree.py": "2faf33baddd9db8d077ead32d1eacb6f7b9c8be1c69692d781a8c5ff3dd0679a",
+        "expeditions/050-uniform-recursive-degree/check_recursive_geometry.py": "f4e6cfcc1d9ef58a2ff131c349b5ef8a35043f5d31c6f2e53fd0a48302740685",
+        "expeditions/050-uniform-recursive-degree/recursive_geometry.py": "39d140440babe0ad1632b27a4522c38f51be078e569bf0fc71dce40e8e840ead"
+      },
+      "started_utc": "2026-11-29T15:13:42.181256+00:00",
+      "stored_result_sha256": "33c93d597d105710099ea2ece9bc87344f4f27c457fd0134d7046b195e3ff7d7",
+      "success": true,
+      "working_directory": "/workspace/scratch/6f9932f9433c/remote-4d8bb3c5/expeditions/050-uniform-recursive-degree"
+    },
+    {
+      "completed_utc": "2026-11-29T15:14:29.497567+00:00",
+      "executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "executions": [
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "check_recursive_geometry.py"
+          ],
+          "elapsed_seconds": 23.988031,
+          "exit_code": 0,
+          "stderr": "",
+          "stdout_bytes": 26364,
+          "stdout_sha256": "84b93cc06a0b25d79091ce4367dbcc2f46d7c09edd0d90578912c5bec3d5b905",
+          "stored_output_byte_equal": true,
+          "valid_json": true
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-O",
+            "check_recursive_geometry.py"
+          ],
+          "elapsed_seconds": 23.327934,
+          "exit_code": 0,
+          "stderr": "",
+          "stdout_bytes": 26364,
+          "stdout_sha256": "84b93cc06a0b25d79091ce4367dbcc2f46d7c09edd0d90578912c5bec3d5b905",
+          "stored_output_byte_equal": true,
+          "valid_json": true
+        }
+      ],
+      "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "result_file": "recursive-geometry-results.json",
+      "script": "check_recursive_geometry.py",
+      "source_sha256": {
+        "expeditions/041-two-level-distance/two_level_oracle.py": "1e647bfd80265b92de20da9b730af35478059c106f15a580a11934b7f20ab3bf",
+        "expeditions/050-uniform-recursive-degree/check_leaf_predicate.py": "080ae53a2161d28fd9812a002528b61f90125a9fa035f81ed5973e8783abe294",
+        "expeditions/050-uniform-recursive-degree/check_recursive_degree.py": "2faf33baddd9db8d077ead32d1eacb6f7b9c8be1c69692d781a8c5ff3dd0679a",
+        "expeditions/050-uniform-recursive-degree/check_recursive_geometry.py": "f4e6cfcc1d9ef58a2ff131c349b5ef8a35043f5d31c6f2e53fd0a48302740685",
+        "expeditions/050-uniform-recursive-degree/recursive_geometry.py": "39d140440babe0ad1632b27a4522c38f51be078e569bf0fc71dce40e8e840ead"
+      },
+      "started_utc": "2026-11-29T15:13:42.181327+00:00",
+      "stored_result_sha256": "84b93cc06a0b25d79091ce4367dbcc2f46d7c09edd0d90578912c5bec3d5b905",
+      "success": true,
+      "working_directory": "/workspace/scratch/6f9932f9433c/remote-4d8bb3c5/expeditions/050-uniform-recursive-degree"
+    }
+  ],
+  "implementation_commit": "4d8bb3c519be37d1c1956aa22acb2cefe9ee5d24",
+  "implementation_tree": "81fc069ef85aba210c7286c6e06d623a247ba6ca",
+  "issue_state_readback": {
+    "checked_completion_comment": {
+      "body_matches_intended": true,
+      "id": 7257954749,
+      "updated_at": "2026-11-29T15:16:09Z",
+      "url": "https://github.com/yo4e/PvsNP-Cartography/issues/39#issuecomment-7257954749"
+    },
+    "checked_issue39": {
+      "number": 39,
+      "state": "closed",
+      "state_reason": "completed",
+      "updated_at": "2026-11-29T15:16:13Z",
+      "url": "https://github.com/yo4e/PvsNP-Cartography/issues/39"
+    },
+    "checked_issue40": {
+      "body_matches_intended": true,
+      "number": 40,
+      "state": "open",
+      "updated_at": "2026-11-29T15:15:42Z",
+      "url": "https://github.com/yo4e/PvsNP-Cartography/issues/40"
+    }
+  },
+  "parent": "d56c9f3147b220afb4f5999b7e149c966d2017e2",
+  "record_prepared_utc": "2026-11-29T15:17:53.857303+00:00",
+  "snapshot_path": "/workspace/scratch/6f9932f9433c/remote-4d8bb3c5",
+  "successful_immutable_processes": 6,
+  "successful_recorded_processes_local_and_immutable": 12,
+  "verified_utc": "2026-11-29T15:13:42.102713+00:00"
+}

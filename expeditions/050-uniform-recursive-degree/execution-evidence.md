@@ -29,11 +29,44 @@ implements the small GF(4) control and explicitly reuses Expedition041 for
 the actual larger fixture. This is not an independent complete PCP compiler.
 See finite-controls.md and internal-review.md for exact evidence boundaries.
 
-## Immutable readback and replay
+## Immutable implementation readback and replay
 
-Pending the implementation commit at this stage. Commit identities, API
-and Git blob checks, immutable replay and Issue readbacks are recorded in
-the following evidence update only after those operations succeed.
+The implementation commit is
+[`4d8bb3c519be37d1c1956aa22acb2cefe9ee5d24`](https://github.com/yo4e/PvsNP-Cartography/commit/4d8bb3c519be37d1c1956aa22acb2cefe9ee5d24),
+with tree `81fc069ef85aba210c7286c6e06d623a247ba6ca` and parent
+`d56c9f3147b220afb4f5999b7e149c966d2017e2`. The branch update used that
+expected parent and did not force the ref.
+
+All 23 implementation files were fetched again at that exact commit through
+the GitHub file API and matched to the intended UTF-8 content. A Git fetch
+then supplied the actual objects: every blob's bytes matched the local file
+and every computed Git blob SHA matched the API's SHA. Commit parent and
+tree were checked separately.
+
+A Git archive extracted from that immutable commit was executed outside
+the working repository. All three suites again passed normal and optimized
+Python, with empty stderr and byte-for-byte stored-output equality:
+
+| Program | Immutable ordinary / optimized seconds |
+| --- | --- |
+| `check_leaf_predicate.py` | 6.089776 / 5.983435 |
+| `check_recursive_degree.py` | 18.86323 / 18.720119 |
+| `check_recursive_geometry.py` | 23.988031 / 23.327934 |
+
+This gives 12 successful recorded executions across local and immutable
+phases. [remote-readback.json](remote-readback.json) records the API checks,
+Git blob/byte/SHA-256 checks, snapshot, source hashes and all six immutable
+execution records. All recorded source hashes were compared again against
+the current files before preparing this evidence update. The record commit
+changes no program or saved mathematical result from the implementation.
+
+[Issue #39](https://github.com/yo4e/PvsNP-Cartography/issues/39) is closed
+as completed, with
+[completion comment](https://github.com/yo4e/PvsNP-Cartography/issues/39#issuecomment-7257954749).
+[Issue #40](https://github.com/yo4e/PvsNP-Cartography/issues/40) records the
+robust converse/actual-failure frontier. Both issue states and the exact
+new issue/comment bodies were re-fetched and verified. The final record
+commit and its file bytes are re-fetched before the completion report.
 
 ## Mathematical evidence boundary
 

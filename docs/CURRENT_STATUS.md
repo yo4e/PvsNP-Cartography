@@ -1,4 +1,63 @@
-# Current checkpoint — accepting degree and compiler boundaries
+# Current checkpoint — uniform recursive degree and actual failure
+
+November 29, 2026 freshly approved night, begun at 23:37 JST and completed
+November 30 JST. [Expedition 050](../expeditions/050-uniform-recursive-degree/conclusion.md)
+completes [Issue #39](https://github.com/yo4e/PvsNP-Cartography/issues/39).
+
+A public envelope per recursive path shape supplies auxiliary directions
+legal at every node simultaneously, using an O_a(k)-bit ambient extension
+and polynomial preparation. Fixed prefixes and a live-token invariant make
+actual points and frozen parameters affine. A joint formal-parameter
+q-adic induction preserves honest raw seed degree exactly, at arbitrary
+fixed-a depth and through mixed row/column branches, with physical aliases
+and normalized query maps intact.
+
+A fixed-prefix linearized Lagrange leaf circuit computes the exact original
+RS predicate on every supplied word. Its honest intermediate gates have
+degree at most max(1,r+a), with only a public constant inverse and no seeded
+reordering. This specific compiler is essential: a legal node-dependent
+RR auxiliary rule raises a linear root's honest row degree from 1 to 4
+although both low vanishers remain fixed.
+
+For the exact padded source relation, let r_* minimize satisfying assignment
+degree and d_* minimize full perfectly satisfying proof-row degree. The
+written bridge is
+
+    r_* <= d_* <= max(c_sel+3r_*,1+r_*)+max(1,a_A,a_B).
+
+For the actual raw clause-failure objective V_d and assignment approximation
+distance Delta_d, a separate arbitrary-proof rounding argument gives
+
+    V_d/N >= min(tau, Delta_d/L),
+
+with tau=3/[4*(1+t_A*kappa_A+t_B*kappa_B)],
+L=(N/|H0|)*kappa_A, and kappa_i=(2K_ai)^hi. V/N is the sum of clause
+failure probabilities; uniform-clause averaging divides by the actual
+new M. This necessary robust bound does not construct a low-failure proof
+from an approximate assignment. Canonical interpolation/Euclidean quotient
+can reject on almost all field points for a nonsatisfying approximation.
+
+[Implementation 4d8bb3c5](https://github.com/yo4e/PvsNP-Cartography/commit/4d8bb3c519be37d1c1956aa22acb2cefe9ee5d24)
+and all 23 implementation files passed immutable API and Git blob/byte
+readback. Three suites passed ordinary and optimized execution locally and
+from the immutable commit, for 12 recorded stored-output-equal runs.
+[Execution evidence](../expeditions/050-uniform-recursive-degree/execution-evidence.md)
+records actual hashes, timings, scopes and Issue readbacks. The record
+commit changes no programs/results and is itself re-fetched before the
+completion report. No new Lean/CI, external acceptance, novelty claim,
+universal low-degree completeness or P-versus-NP result is claimed.
+
+Next: [Issue #40](https://github.com/yo4e/PvsNP-Cartography/issues/40), prove
+or falsify a quantitative converse connecting approximate source assignments
+to sufficiently few actual low-degree verifier failures. Allow all shared
+raw/gate choices and all satisfying witnesses; pay degree, description,
+counting time and the valid gap together. BV14's direct structured-CSP
+interface already handles exact assignment verification. Further affine
+toys, tag enumeration and compiler-artifact-only obstructions are parked.
+Issues #8/#15 remain separate. No write blocker or unapplied implementation
+patch remains. This checkpoint does not authorize another research session.
+
+# Previous checkpoint — accepting degree and compiler boundaries
 
 November 28, 2026 JST, freshly approved night beginning at 22:22.
 [Expedition 049](../expeditions/049-accepting-seed-degree/conclusion.md)

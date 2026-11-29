@@ -73,11 +73,14 @@ Three finite suites check actual geometry, independently implemented
 q-adic expansions/direct ANFs, and all-word/bit-gate leaf semantics.
 Their scopes and discriminating controls are in finite-controls.md.
 The general results are written proofs with internal adversarial review;
-they are not extrapolated from those finite checks. All three suites passed ordinary and optimized Python locally with stored-
-output equality. Immutable-readback evidence will be recorded after the
-implementation commit is verified.
+they are not extrapolated from those finite checks. All three suites passed normal and optimized Python locally and again
+from the immutable implementation commit: 12 recorded executions with
+stored-output equality. All 23 implementation files matched API content
+and Git blob bytes. See [execution evidence](execution-evidence.md).
 
-The next frontier is a quantitative converse or valid all-proof obstruction
+[Issue #39](https://github.com/yo4e/PvsNP-Cartography/issues/39) is completed.
+The next frontier, [Issue #40](https://github.com/yo4e/PvsNP-Cartography/issues/40),
+is a quantitative converse or valid all-proof obstruction
 for actual low-degree clause failure from approximate source assignments.
 It must retain existential witness freedom and the computational ledger.
 BV14's direct structured-CSP interface already handles exact assignment

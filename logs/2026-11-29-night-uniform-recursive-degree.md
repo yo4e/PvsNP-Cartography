@@ -28,8 +28,14 @@ q-adic expansions with direct ANFs, and exact leaf/Boolean gate semantics.
 The lead inspected code and arguments; same-model branches performed
 internal attacks and one separate root-checker replay. This is not
 external acceptance. General conclusions come from written proofs, not
-finite extrapolation. Immutable commit/readback/replay and Issue records
-are added after actual success.
+finite extrapolation. Implementation `4d8bb3c519be37d1c1956aa22acb2cefe9ee5d24` and all 23
+files passed immutable API and Git blob/byte comparison. The three suites
+passed normal/-O locally and from the immutable archive: 12 recorded
+executions with stored-output equality. Exact evidence is archived in
+Expedition 050. Issue #39 is closed completed (comment 7257954749); Issue #40
+is open for the stated robust frontier. Those states and new bodies were
+re-fetched and verified. The record commit changes no program/results and
+is itself read back before completion.
 
 Scientific next step: a quantitative converse or valid all-proof
 obstruction connecting approximate source assignments to low actual

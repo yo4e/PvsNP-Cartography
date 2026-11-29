@@ -169,6 +169,8 @@ The most valuable file in a research session may be the one explaining why the i
 
 ## Research documents
 
+- [Expedition 050](expeditions/050-uniform-recursive-degree/conclusion.md) controls honest raw and Boolean-gate degree at arbitrary fixed-rate recursion depth, connects minimum full-proof degree to genuine assignments, and proves a necessary bound for actual low-degree clause failure.
+
 - [Expedition 049](expeditions/049-accepting-seed-degree/conclusion.md) links canonical A and the forced B quotient to genuine assignment degree, controls one public outer circuit, and separates compiler-created proof distance from actual low-degree clause failure.
 
 - [Expedition 048](expeditions/048-recursive-row-normalization/conclusion.md) normalizes the fixed-rate recursive proof into polynomially many shared seed rows, transports the actual two-level residual, and shows why direct row polynomials subsume further tag guessing.
@@ -220,7 +222,7 @@ The most valuable file in a research session may be the one explaining why the i
 
 ## Status
 
-The latest [research checkpoint](docs/CURRENT_STATUS.md) is Expedition 048, from the approved November 28 JST session. A public inverse shuffle gives polynomially many complete seed rows in the fixed-rate recursive source, so an explicit shared layout table fits the clock. Direct row polynomials already subsume those layouts at the same query degree. The first two-level geometry has 64 rows and 16,384 symbols; exhaustive queries and the actual field residual preserve all aliases and verdicts. [Results and limits](expeditions/048-recursive-row-normalization/conclusion.md) · [Verified immutable replay](expeditions/048-recursive-row-normalization/execution-evidence.md) · [Next Issue #38](https://github.com/yo4e/PvsNP-Cartography/issues/38). No new Lean, external review, novelty or P-versus-NP result.
+The latest [research checkpoint](docs/CURRENT_STATUS.md) is Expedition 050, from the approved November 29 night completed November 30 JST. A public recursive geometry preserves honest raw degree at every depth; an exact leaf circuit adds only a fixed rate-dependent gate cost. The full-proof minimum lies between the genuine assignment minimum r_* and 3r_*+O(log k). A separate necessary bound links low actual clause failure to assignment approximation. The quantitative converse remains open. [Results and limits](expeditions/050-uniform-recursive-degree/conclusion.md) · [Verified immutable replay](expeditions/050-uniform-recursive-degree/execution-evidence.md) · [Next Issue #40](https://github.com/yo4e/PvsNP-Cartography/issues/40). No new Lean, external review, novelty or P-versus-NP result.
 
 ### Previous compiler checkpoint
 
