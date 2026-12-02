@@ -1,0 +1,184 @@
+{
+  "phase": "immutable GitHub implementation readback",
+  "repository": "yo4e/PvsNP-Cartography",
+  "commit": "d6d5f21e493cb5c15367ded9cb663a55c6cf2852",
+  "tree": "ca8a0960ebab3b6d3a4679c3bfea03836d5c1a71",
+  "parents": [
+    "7789df43ae3664d577f28e67d92bc258864bbd6b"
+  ],
+  "commit_message": "Expedition 051: bound low-failure degree and isolate fixed-root repair",
+  "commit_time": "2026-12-02T13:49:18Z",
+  "retrieved_at_utc": "2026-12-02T13:51:22.540Z",
+  "files": [
+    {
+      "path": "attacks/051-degree-rigidity.md",
+      "sha": "61d572d3e2f8b9ce33daf483968ae7c476a28c21",
+      "bytes": 12018,
+      "sha256": "5e79b54011e8358208419abadda95d800e43f5eae8169377a15198325a88dd2f",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "claims/051-degree-rigidity.md",
+      "sha": "b698e661df083354ff59504beec7b687c04491e0",
+      "bytes": 2897,
+      "sha256": "43f2850d970e5bb3d17c2b7697376d103f511f3d07f6599cdfc68c7c98620d7e",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "docs/BIBLIOGRAPHY.md",
+      "sha": "fbd22bce153afce5f2e7f9a70a3df274d57e9381",
+      "bytes": 11236,
+      "sha256": "8e12c61e61fd4ec3894b31a9e97a5894a8b9f8c5c10164886210e4bd659df123",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/051-degree-rigidity/barrier-audit.md",
+      "sha": "fd1ac1fbda652f07c19555f0744ad3c78325a2dd",
+      "bytes": 2992,
+      "sha256": "f28e70d7c81c204491c48b43922c435aaecf09a12042f4a00b2182812ecd79f6",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/051-degree-rigidity/check_degree_rigidity.py",
+      "sha": "94e9b00643ebc4362b3498d2e2040c267b993fc2",
+      "bytes": 12299,
+      "sha256": "e547a3959578fec324d9e78359dea1e6c68e508d27f31d979e0748f644d05dea",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/051-degree-rigidity/check_fixed_root.py",
+      "sha": "76688d732f52ea81c82564cfabbd0c74545563b7",
+      "bytes": 12951,
+      "sha256": "b3cddc4d01c0570bbb21e8fec4cabe4c2c4b773dd0f2433f88957f50737a3c2d",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/051-degree-rigidity/check_source_stability.py",
+      "sha": "5ae0a65b04e5b95aad1a4545eeec9f9bdc29c5f5",
+      "bytes": 13156,
+      "sha256": "1c1b106234ff862b11eb36f832c38ab097fa907caebe087ac274aa8e9214444d",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/051-degree-rigidity/conclusion.md",
+      "sha": "20db424d74d803354fdf14108b4d2eeae594326c",
+      "bytes": 4869,
+      "sha256": "edee10524f80394c7ec2578d504349d4389eb20e250cd55b7b579e0f895a2eed",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/051-degree-rigidity/degree-rigidity-results.json",
+      "sha": "c5520b8df6ce83dfb506184ad1808b9f1e2d25ad",
+      "bytes": 2242,
+      "sha256": "7601f4a92ac97f89318ebd9374cc7d68ca9577f58bbca00272f3d8e6e71385d0",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/051-degree-rigidity/degree-rigidity.md",
+      "sha": "6e60c8752a149aac504adf828a6c0cf859d93f3d",
+      "bytes": 12207,
+      "sha256": "3c38ff5ebfba85da793f3fbb4ed23ff7475a1e48f32b43fa5fe4ea686cbd73ba",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/051-degree-rigidity/execution-evidence.md",
+      "sha": "ca6deb91b5b60e81d1be574307e5f6d004165cf0",
+      "bytes": 2528,
+      "sha256": "cc13e404445d7f5e43090821080568855c122b5c261684ea329937c185b163db",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/051-degree-rigidity/finite-controls.md",
+      "sha": "0a8704984058a240ab607c726a0a3b3d66f24fd4",
+      "bytes": 5785,
+      "sha256": "a7d4e75ca0833ef942d44826ce1dde6abf5f71c5c25f45a826ef8152fc0ac1fd",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/051-degree-rigidity/fixed-root-obstruction.md",
+      "sha": "ec29a0b1fbed5e742dadc7bd479c6e5bf1c09657",
+      "bytes": 11781,
+      "sha256": "981a101de980c07194a6bb647fc2cb74b0ff9883c6c516872babe4c1811fd08a",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/051-degree-rigidity/fixed-root-results.json",
+      "sha": "10e68b7d3feb3b8d8e4c3534335c1a7622cf7a11",
+      "bytes": 2449,
+      "sha256": "f3e8756d46995930b82b729288a24a264923b2d01c7bc8438888a083e62aaf92",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/051-degree-rigidity/local-execution.json",
+      "sha": "63f4bc28fa80a13f524850044104d4170e17d50b",
+      "bytes": 5322,
+      "sha256": "137c52d68101943e10c560af6e9388783dcaa62947ff64a343cd6d1c6f9329d9",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/051-degree-rigidity/log.md",
+      "sha": "b11363a180fa14eaa345957227ddf76ef39c1b62",
+      "bytes": 3154,
+      "sha256": "3de8a3fd64f6a95ee1db9a06dd49a6a2ecd09f514ee3f17b9c24b4a2a26b3490",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/051-degree-rigidity/orientation.md",
+      "sha": "c8c945b385067e85dd97645cb8799c333b1f6f67",
+      "bytes": 4060,
+      "sha256": "f432bda018a5dcbb1f554a13bba650c755d6dbca13a67bad37d63d2e79f06dc6",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/051-degree-rigidity/source-audit.md",
+      "sha": "ab2e5123878c86ad0f9c423792cc919e4524d057",
+      "bytes": 5725,
+      "sha256": "54e676396471073b3d8986f34e8d51b4d96e70be95de6f97e9477613a65ad8e8",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/051-degree-rigidity/source-stability-results.json",
+      "sha": "30b496063cbf419d864b85aa34207d9ddbcc433b",
+      "bytes": 10395,
+      "sha256": "bec34af6103d69e817cfb6c0b5da67d3324f011a0c968e3caecf7e525ae79679",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/051-degree-rigidity/source-stability.md",
+      "sha": "ea4c0b75c6da36081cf97ef489a4f631b6cce361",
+      "bytes": 13036,
+      "sha256": "4b68efb6859b33194f7c91f236b19e982379f6b9c49571195565c6998f24a1a7",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "graveyard/2026-12-02-approximate-source-shortcuts.md",
+      "sha": "97ad2b2375a0daaefc760a60701fa74aaf520075",
+      "bytes": 4138,
+      "sha256": "064b44866f8d552dd2309b3ebb3686d7dfc67782326369a8e5a5e315c8f96794",
+      "content_equal": true,
+      "git_blob_equal": true
+    }
+  ],
+  "all_files_equal": true,
+  "scope": "Every changed implementation file fetched at the immutable SHA and compared to submitted UTF-8 bytes and independently calculated Git blob hashes."
+}

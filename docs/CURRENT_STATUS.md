@@ -1,4 +1,63 @@
-# Current checkpoint — uniform recursive degree and actual failure
+# Current checkpoint — degree rigidity and approximate-source boundaries
+
+December 2, 2026 JST, one freshly approved nightly session.
+[Expedition 051](../expeditions/051-degree-rigidity/conclusion.md) reaches
+a scoped milestone within [Issue #40](https://github.com/yo4e/PvsNP-Cartography/issues/40),
+which remains **open**. The polynomial-loss robust converse is neither
+proved nor refuted.
+
+For the fixed 050 compiler, write
+`eta_D=ceil((N-K_A+1)/2^(D+1))/N`. Translation-stable RS distance upgrades
+the earlier arbitrary-proof rounding to exact source degree:
+
+    D < r_* => V_D/N >= max(2^(-min(3D,k)), min(tau,eta_D/kappa_A)).
+
+Here r_* minimizes over all satisfying source assignments; V_D minimizes
+over all shared degree-D raw/gate/pin tuples. The source condition cannot
+be replaced by hardness of one witness or by D<d_*. Below the displayed
+threshold, rounding yields an actual satisfying degree-D source witness.
+The RS bound is not asserted optimal.
+
+For J source types, define `t(0)=0`, `t(d)=3d-2` for d>=1, and
+`theta_d=2^(-min(t(d),ell1))/(3J)`. The three fixed-type literals are
+translates of the same Boolean function. Their sharper product degree
+and an injective per-type error charge show that an approximation below
+theta_d is already satisfying. The existing exact extension gives zero
+full-proof failures there, with its unchanged field-valued degree bound.
+At d of order k/log k this source threshold is subexponentially small;
+it supplies no nonzero inverse-polynomial-error converse.
+
+For any fixed admissible A codeword with nonsatisfying source restriction,
+every B, auxiliary, gate and pin continuation has
+`V/N>3/[4(1+kappa_B)]` for the single-B-read source residual. The
+off-H reciprocal has low raw Boolean degree but is far from the B code.
+This is a fixed-A obstruction, not a lower bound on the minimum over A.
+Because its floor exceeds the established tau gap, a lift reaching
+tau/2 from a nonsatisfying candidate must allow A to change.
+
+[Implementation d6d5f21e](https://github.com/yo4e/PvsNP-Cartography/commit/d6d5f21e493cb5c15367ded9cb663a55c6cf2852)
+and all 21 changed files passed immutable text/Git-blob readback, with
+matching tree and parent. Three exact suites passed ordinary and optimized
+Python locally and from the independently fetched source, for 12
+stored-output-equal runs. The GF(8) control covers its full RS/affine
+scope; the source control retains all witnesses/padding in its small
+systems; the GF(16) residual control has smaller field slack and runs no
+recursive verifier. [Execution evidence](../expeditions/051-degree-rigidity/execution-evidence.md)
+and [internal attack](../attacks/051-degree-rigidity.md) keep these limits explicit.
+
+Next: a globally shared, noncanonical A-root construction above theta_d
+with an explicit degree function, polynomial loss and charged counting
+cost, or an obstruction covering every satisfying witness and every
+allowed root. B-only repairs below the fixed-root floor, isolated
+singleton pins outside the source shape, and larger affine fixtures are
+parked. The BV14 exact-source interface remains prior art. Issue #40's
+[progress comment](https://github.com/yo4e/PvsNP-Cartography/issues/40#issuecomment-7347602781)
+and updated body were re-fetched and matched. Issues #8/#15 are unchanged.
+No write blocker or unapplied research patch remains. No new Lean/CI,
+external acceptance, novelty or complexity separation is claimed.
+This checkpoint does not authorize another session.
+
+# Previous checkpoint — uniform recursive degree and actual failure
 
 November 29, 2026 freshly approved night, begun at 23:37 JST and completed
 November 30 JST. [Expedition 050](../expeditions/050-uniform-recursive-degree/conclusion.md)

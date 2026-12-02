@@ -49,6 +49,15 @@ with exact archived-output equality. Full execution metadata and remote
 readback belong in execution-evidence.md and its JSON records; this log
 does not equate finite checks with the general written proofs.
 
+Implementation `d6d5f21e493cb5c15367ded9cb663a55c6cf2852`, tree
+`ca8a0960ebab3b6d3a4679c3bfea03836d5c1a71`, was accepted on main with
+the expected parent. All 21 changed files matched immutable API bytes
+and Git blob hashes. Six additional ordinary/optimized executions from
+those fetched files matched their archived JSON exactly; together with
+the six local runs, 12 completed runs are recorded. No program/result
+changed for the evidence commit. Issue #40's open state, replacement
+body and comment 7347602781 were re-fetched and matched after updating.
+
 Issue #40 remains open. The next question is a noncanonical, globally
 shared A-root lift above the already-exact source threshold, with useful
 degree and polynomial losses, or a valid all-root/all-witness obstruction.

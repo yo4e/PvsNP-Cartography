@@ -32,15 +32,51 @@ The authenticated repository metadata reported push permission. A real
 write stored the degree-rigidity JSON as Git blob
 `c5520b8df6ce83dfb506184ad1808b9f1e2d25ad`. That object alone is not
 a claim that a branch commit succeeded; the implementation commit and
-immutable comparisons are recorded separately below once performed.
+immutable comparisons are recorded separately below.
 
 ## Immutable implementation replay
 
-Pending at the implementation snapshot: commit creation, branch update,
-re-fetch of every implementation file and Git blob hash, and replay from
-those retrieved bytes. The subsequent evidence commit will replace this
-paragraph with the observed commit, comparisons and replay outcomes.
-No result is promoted on the basis of this pending step.
+Implementation commit:
+[`d6d5f21e493cb5c15367ded9cb663a55c6cf2852`](https://github.com/yo4e/PvsNP-Cartography/commit/d6d5f21e493cb5c15367ded9cb663a55c6cf2852).
+Tree: `ca8a0960ebab3b6d3a4679c3bfea03836d5c1a71`.
+Its sole parent is the starting commit above. The non-forced main update
+used the expected old head and succeeded; main was then re-fetched at
+this implementation SHA.
+
+All **21** changed implementation files were independently retrieved
+through immutable GitHub file URLs. Every text matched the submitted
+UTF-8 bytes, and each returned Git blob SHA matched the locally computed
+`SHA1("blob "+byte_length+NUL+content)`. The actual commit metadata
+matched the parent and tree. [remote-readback.json](remote-readback.json)
+preserves every path, byte count, SHA-256 and Git blob comparison.
+
+Those retrieved bytes were written into an isolated replay directory,
+then checked again against both hashes before execution. All six
+ordinary/optimized executions passed with zero exits, empty stderr and
+exact equality to the result JSON retrieved from the same immutable
+commit. Their elapsed seconds were 0.297002/0.356510 for rigidity,
+1.086825/1.246124 for source stability and 5.251028/5.062811 for the
+fixed-root control. [remote-execution.json](remote-execution.json)
+contains the actual commands, interpreter, times and output digests.
+
+Across the local and immutable phases there were **12** successful
+stored-output-equal executions. These are local replays of immutable
+GitHub bytes, not GitHub Actions jobs or a new proof-kernel execution.
+
+## Issue and record verification
+
+Issue #40's body was updated with the three scoped results and the
+noncanonical-A frontier. It remains open. Progress
+[comment 7347602781](https://github.com/yo4e/PvsNP-Cartography/issues/40#issuecomment-7347602781)
+was added. The issue and comments were then re-fetched: the open state,
+entire replacement body, comment ID and entire comment body matched.
+Issues #8 and #15 were not changed.
+
+The following record commit changes evidence, logs and current-summary
+documents only. It changes none of the three tested programs or their
+result JSON. Its files and final main head are re-fetched before the
+completion report. The implementation snapshot's pending-evidence text
+is historical; the completed observations above supersede it.
 
 ## Independence and limits
 

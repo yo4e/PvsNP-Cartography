@@ -1,0 +1,112 @@
+{
+  "all_passed": true,
+  "commit": "d6d5f21e493cb5c15367ded9cb663a55c6cf2852",
+  "is_GitHub_Actions_run": false,
+  "is_Lean_run": false,
+  "phase": "replay from independently re-fetched immutable GitHub files",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python_version": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "repository": "yo4e/PvsNP-Cartography",
+  "runs": [
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "expeditions/051-degree-rigidity/check_degree_rigidity.py"
+      ],
+      "elapsed_seconds": 0.297002,
+      "exit_code": 0,
+      "source_sha256": "e547a3959578fec324d9e78359dea1e6c68e508d27f31d979e0748f644d05dea",
+      "started_utc": "2026-12-02T13:51:23.704751+00:00",
+      "stderr": "",
+      "stdout_sha256": "7601f4a92ac97f89318ebd9374cc7d68ca9577f58bbca00272f3d8e6e71385d0",
+      "stored_output_equal": true,
+      "stored_result": "expeditions/051-degree-rigidity/degree-rigidity-results.json",
+      "stored_result_sha256": "7601f4a92ac97f89318ebd9374cc7d68ca9577f58bbca00272f3d8e6e71385d0",
+      "working_directory": "/workspace/scratch/1502fd2a183f/verified-d6d5f21e"
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-O",
+        "expeditions/051-degree-rigidity/check_degree_rigidity.py"
+      ],
+      "elapsed_seconds": 0.35651,
+      "exit_code": 0,
+      "source_sha256": "e547a3959578fec324d9e78359dea1e6c68e508d27f31d979e0748f644d05dea",
+      "started_utc": "2026-12-02T13:51:23.705346+00:00",
+      "stderr": "",
+      "stdout_sha256": "7601f4a92ac97f89318ebd9374cc7d68ca9577f58bbca00272f3d8e6e71385d0",
+      "stored_output_equal": true,
+      "stored_result": "expeditions/051-degree-rigidity/degree-rigidity-results.json",
+      "stored_result_sha256": "7601f4a92ac97f89318ebd9374cc7d68ca9577f58bbca00272f3d8e6e71385d0",
+      "working_directory": "/workspace/scratch/1502fd2a183f/verified-d6d5f21e"
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "expeditions/051-degree-rigidity/check_source_stability.py"
+      ],
+      "elapsed_seconds": 1.086825,
+      "exit_code": 0,
+      "source_sha256": "1c1b106234ff862b11eb36f832c38ab097fa907caebe087ac274aa8e9214444d",
+      "started_utc": "2026-12-02T13:51:23.705837+00:00",
+      "stderr": "",
+      "stdout_sha256": "bec34af6103d69e817cfb6c0b5da67d3324f011a0c968e3caecf7e525ae79679",
+      "stored_output_equal": true,
+      "stored_result": "expeditions/051-degree-rigidity/source-stability-results.json",
+      "stored_result_sha256": "bec34af6103d69e817cfb6c0b5da67d3324f011a0c968e3caecf7e525ae79679",
+      "working_directory": "/workspace/scratch/1502fd2a183f/verified-d6d5f21e"
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-O",
+        "expeditions/051-degree-rigidity/check_source_stability.py"
+      ],
+      "elapsed_seconds": 1.246124,
+      "exit_code": 0,
+      "source_sha256": "1c1b106234ff862b11eb36f832c38ab097fa907caebe087ac274aa8e9214444d",
+      "started_utc": "2026-12-02T13:51:24.002097+00:00",
+      "stderr": "",
+      "stdout_sha256": "bec34af6103d69e817cfb6c0b5da67d3324f011a0c968e3caecf7e525ae79679",
+      "stored_output_equal": true,
+      "stored_result": "expeditions/051-degree-rigidity/source-stability-results.json",
+      "stored_result_sha256": "bec34af6103d69e817cfb6c0b5da67d3324f011a0c968e3caecf7e525ae79679",
+      "working_directory": "/workspace/scratch/1502fd2a183f/verified-d6d5f21e"
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "expeditions/051-degree-rigidity/check_fixed_root.py"
+      ],
+      "elapsed_seconds": 5.251028,
+      "exit_code": 0,
+      "source_sha256": "b3cddc4d01c0570bbb21e8fec4cabe4c2c4b773dd0f2433f88957f50737a3c2d",
+      "started_utc": "2026-12-02T13:51:24.062181+00:00",
+      "stderr": "",
+      "stdout_sha256": "f3e8756d46995930b82b729288a24a264923b2d01c7bc8438888a083e62aaf92",
+      "stored_output_equal": true,
+      "stored_result": "expeditions/051-degree-rigidity/fixed-root-results.json",
+      "stored_result_sha256": "f3e8756d46995930b82b729288a24a264923b2d01c7bc8438888a083e62aaf92",
+      "working_directory": "/workspace/scratch/1502fd2a183f/verified-d6d5f21e"
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-O",
+        "expeditions/051-degree-rigidity/check_fixed_root.py"
+      ],
+      "elapsed_seconds": 5.062811,
+      "exit_code": 0,
+      "source_sha256": "b3cddc4d01c0570bbb21e8fec4cabe4c2c4b773dd0f2433f88957f50737a3c2d",
+      "started_utc": "2026-12-02T13:51:24.793293+00:00",
+      "stderr": "",
+      "stdout_sha256": "f3e8756d46995930b82b729288a24a264923b2d01c7bc8438888a083e62aaf92",
+      "stored_output_equal": true,
+      "stored_result": "expeditions/051-degree-rigidity/fixed-root-results.json",
+      "stored_result_sha256": "f3e8756d46995930b82b729288a24a264923b2d01c7bc8438888a083e62aaf92",
+      "working_directory": "/workspace/scratch/1502fd2a183f/verified-d6d5f21e"
+    }
+  ],
+  "snapshot_files_verified": 21
+}

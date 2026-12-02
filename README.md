@@ -169,6 +169,8 @@ The most valuable file in a research session may be the one explaining why the i
 
 ## Research documents
 
+- [Expedition 051](expeditions/051-degree-rigidity/conclusion.md) derives an all-proof degree-rigidity threshold, an exactness region for approximate source assignments, and a failure floor for every continuation of a fixed wrong A root. The general robust converse stays open.
+
 - [Expedition 050](expeditions/050-uniform-recursive-degree/conclusion.md) controls honest raw and Boolean-gate degree at arbitrary fixed-rate recursion depth, connects minimum full-proof degree to genuine assignments, and proves a necessary bound for actual low-degree clause failure.
 
 - [Expedition 049](expeditions/049-accepting-seed-degree/conclusion.md) links canonical A and the forced B quotient to genuine assignment degree, controls one public outer circuit, and separates compiler-created proof distance from actual low-degree clause failure.
@@ -222,7 +224,7 @@ The most valuable file in a research session may be the one explaining why the i
 
 ## Status
 
-The latest [research checkpoint](docs/CURRENT_STATUS.md) is Expedition 050, from the approved November 29 night completed November 30 JST. A public recursive geometry preserves honest raw degree at every depth; an exact leaf circuit adds only a fixed rate-dependent gate cost. The full-proof minimum lies between the genuine assignment minimum r_* and 3r_*+O(log k). A separate necessary bound links low actual clause failure to assignment approximation. The quantitative converse remains open. [Results and limits](expeditions/050-uniform-recursive-degree/conclusion.md) · [Verified immutable replay](expeditions/050-uniform-recursive-degree/execution-evidence.md) · [Next Issue #40](https://github.com/yo4e/PvsNP-Cartography/issues/40). No new Lean, external review, novelty or P-versus-NP result.
+The latest [research checkpoint](docs/CURRENT_STATUS.md) is Expedition 051, from the approved December 2 JST night. Below an explicit actual-failure threshold, an arbitrary low-degree shared proof forces an exact low-degree source assignment. A source approximation below its own threshold is already satisfying; above that regime, fixing an incorrect admissible A root defeats every B/gate continuation below the displayed failure floor. The general robust converse remains open and must allow A to change to reach the established tau/2 budget. [Results and limits](expeditions/051-degree-rigidity/conclusion.md) · [Verified immutable replay](expeditions/051-degree-rigidity/execution-evidence.md) · [Updated Issue #40](https://github.com/yo4e/PvsNP-Cartography/issues/40). No new Lean/CI, external review, novelty or P-versus-NP result.
 
 ### Previous compiler checkpoint
 
