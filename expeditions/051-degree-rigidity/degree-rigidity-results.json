@@ -1,0 +1,116 @@
+{
+  "D1_bound_from_general_lemma": {
+    "denominator": 4,
+    "integer_lower_bound": 2,
+    "numerator": 5
+  },
+  "RS_minimum_symbol_distance": 5,
+  "RS_strict_cutoff": 4,
+  "all_codeword_isometry_decompositions": 4096,
+  "claims_not_checked": [
+    "arbitrary-dimensional proof by exhaustive computation",
+    "all full Boolean proofs of the 050 compiler",
+    "optimality of the general derivative bound",
+    "Lean, external review, novelty, or a P-versus-NP separation"
+  ],
+  "codeword_boolean_degree_histogram": {
+    "0": 8,
+    "1": 504,
+    "2": 3584
+  },
+  "codewords": 4096,
+  "constant_candidate_pairs": 32768,
+  "field": {
+    "N": 8,
+    "bits": 3,
+    "modulus_binary": "1011"
+  },
+  "mutants": {
+    "Boolean_affine_does_not_imply_RS": [
+      0,
+      1,
+      6,
+      7,
+      2,
+      3,
+      4,
+      5
+    ],
+    "full_RS_distance_cannot_be_used_against_arbitrary_affine_word": true,
+    "without_translation_closure": {
+      "candidate": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "candidate_degree": 0,
+      "codeword_degree": 3,
+      "distance": 1,
+      "linear_code": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "minimum_distance": 7,
+      "violates_proposed_without_closure": true
+    }
+  },
+  "nonaffine_codeword_nearest_affine_distance": {
+    "4": 3584
+  },
+  "nonaffine_representatives": 7,
+  "nonconstant_codeword_nearest_constant_distance": {
+    "5": 3136,
+    "6": 392,
+    "7": 560
+  },
+  "nonzero_second_derivative_stencil_checks": 21,
+  "packed_distance_primitive_checks": 512,
+  "representative_affine_pairs_exhausted": 28672,
+  "sample_cubic_word": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    2
+  ],
+  "sample_distance": 4,
+  "sample_nearest_affine_word": [
+    0,
+    0,
+    4,
+    4,
+    6,
+    6,
+    2,
+    2
+  ],
+  "scope": "exact GF(8) RS(<4) vs all vectorial affine words; not the recursive compiler",
+  "translation_and_derivative_closure_checks": 12288,
+  "vectorial_affine_candidates": 4096
+}

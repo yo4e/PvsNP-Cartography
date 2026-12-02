@@ -1,0 +1,140 @@
+{
+  "all_checks_passed": true,
+  "degree_and_rank": {
+    "B_rat_boolean_degree": 4,
+    "D_max": 7,
+    "Q_A_boolean_degree": 2,
+    "Z_H_binary_rank": 2,
+    "Z_H_image": [
+      0,
+      7,
+      8,
+      15
+    ],
+    "canonical_quotient_boolean_degree": 1,
+    "inverse_after_Z_H_boolean_degree": 2,
+    "source_050_quarter_field_margin_holds": false
+  },
+  "exact_counts": {
+    "B_codewords": 65536,
+    "actual_minimum_code_residual_failures": 9,
+    "arbitrary_B_control_words": 261,
+    "canonical_quotient_residual_failures": 13,
+    "minimum_outer_failure_plus_code_distance_in_controls": 9,
+    "minimum_residual_witness_coefficients": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "nearest_rational_codeword_coefficients": [
+      0,
+      7,
+      6,
+      6
+    ],
+    "rational_word_distance_to_B_code": 9,
+    "rational_word_residual_failures": 1,
+    "root_bound_minimum_code_residual_failures": 9
+  },
+  "field": {
+    "modulus_binary": "0b10011",
+    "size": 16
+  },
+  "polynomials_ascending_coefficients": {
+    "Q_A": [
+      0,
+      6,
+      7,
+      6,
+      0,
+      1
+    ],
+    "Z_H": [
+      0,
+      6,
+      7,
+      0,
+      1
+    ],
+    "canonical_quotient": [
+      0,
+      1
+    ],
+    "clause_selector": [
+      6,
+      1,
+      1
+    ],
+    "nonzero_remainder": [
+      0,
+      6,
+      1,
+      1
+    ],
+    "range_selector": [
+      0,
+      1,
+      1
+    ]
+  },
+  "rational_word_values": [
+    0,
+    0,
+    0,
+    0,
+    15,
+    8,
+    0,
+    0,
+    10,
+    6,
+    15,
+    7,
+    8,
+    7,
+    6,
+    12
+  ],
+  "schema": "fixed-root-acsp-control-v1",
+  "scope": {
+    "all_B_codewords_enumerated": true,
+    "all_boolean_gate_tuples_enumerated": false,
+    "all_field_valued_B_words_enumerated": false,
+    "boolean_degree_zero_word_sentinel": -1,
+    "full_050_compiler": false,
+    "kind": "source-shaped algebraic control with smaller field slack",
+    "ordinary_degree_zero_polynomial_sentinel": -1,
+    "recursive_verifier_executed": false
+  },
+  "source": {
+    "B_strict_cutoff": 4,
+    "H": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "H0": [
+      0,
+      1
+    ],
+    "candidate_A_coefficients": [
+      1,
+      1
+    ],
+    "candidate_source_assignment": [
+      1,
+      0
+    ],
+    "constraint": "w(a)=1 at every a in H0, repeated three-literal clause",
+    "satisfying_source_assignment": [
+      1,
+      1
+    ],
+    "source_failure_sites": [
+      1
+    ],
+    "zeta": 2
+  }
+}

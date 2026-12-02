@@ -186,6 +186,12 @@ with the maximum binary exponent weight in the canonical univariate
 representation of degree below the field size. The adjoining discussion
 characterizes affine/linearized maps. Reopened and read for Expedition 049.
 
+For Expedition 051, reopened Section 4.1.1, Theorem 7, printed p. 176,
+for the standard minimum nonzero support `2^(n-r)` of Boolean degree-r
+polynomials. The expedition gives its own elementary proof and separately
+derives the translation-stable-code and source-incidence consequences;
+these consequences are not attributed to this theorem as novelty claims.
+
 ### Eli Ben-Sasson and Emanuele Viola — Short PCPs with projection queries
 
 [ECCC TR14-017, February 9, 2014](https://eccc.weizmann.ac.il/report/2014/017/download/).
@@ -202,6 +208,22 @@ interpolation and shared query semantics. Theorem 2.2, pp. 6–7, and the
 Theorem 1.5 proof, pp. 8–9, supply the direct structured-CSP comparison.
 These passages do not state the new common-envelope or all-gate degree
 bounds; those are scoped repository deductions, with novelty unknown.
+
+For Expedition 051, Theorem 2.2 and Section 5.2 were reopened to retain
+the complete source domain, fixed-beta XOR reads, and source residual
+range term. Theorem 1.5's proof provides the existing exact-source
+comparison. Approximate-source failure bounds and the `3d-2` Boolean
+translate calculation are separately written deductions.
+
+### Emanuele Viola — New lower bounds for probabilistic degree and AC0 with parity gates
+
+[ECCC TR20-015, revision 5, January 12, 2021](https://eccc.weizmann.ac.il/report/2020/015/revision/5/download/).
+Theorem 12, printed pp. 12--13, reconstructs Williams' algorithm for the
+number of ones of a degree-d GF(2) polynomial in time
+`2^(n-Omega(n/d)+O(log n))`. Reopened for Expedition 051's direct-source
+comparison. Coefficient-list construction, type enumeration and the
+unary hierarchy clock remain separately charged; this source does not
+establish the proposed robust compiler converse.
 
 ### Eli Ben-Sasson and Madhu Sudan — Short PCPs with Polylog Query Complexity
 
