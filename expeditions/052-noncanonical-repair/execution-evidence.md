@@ -36,13 +36,49 @@ it is not by itself a successful branch commit or completed publication.
 
 ## Immutable implementation verification
 
-Pending in this implementation snapshot. Before reporting completion, the
-lead will create the coherent implementation commit, update main with an
-expected-head lease, retrieve the actual commit and all changed files by
-immutable reference, compare UTF-8 contents and Git blob identities, and
-execute the four programs from those retrieved bytes against their retrieved
-result files. Actual outcomes will replace this paragraph in a subsequent
-record commit. No successful remote replay is claimed here in advance.
+Implementation commit:
+[dd338a4dc13611f17a479fa1bd8eca85b6847777](https://github.com/yo4e/PvsNP-Cartography/commit/dd338a4dc13611f17a479fa1bd8eca85b6847777).
+Tree: `53d8894ffd6b44b05705d450029b7f05e7421536`. Its sole parent is the base commit above.
+The non-forced main update used the expected old head and succeeded; main
+was then retrieved at this implementation SHA.
+
+All **24** changed implementation files were retrieved through the GitHub
+connector at the immutable commit. Each content matched the submitted UTF-8
+bytes and each returned Git blob SHA matched the locally computed
+SHA1("blob "+byte_length+NUL+content). The actual commit metadata matched
+its parent and tree. [remote-readback.json](remote-readback.json) preserves
+paths, byte counts, SHA-256 and Git blob comparisons.
+
+The retrieved contents were written to an isolated replay directory and
+checked again against both hashes before execution. All eight normal/-O
+runs from those retrieved bytes exited zero, emitted no stderr and matched
+the result JSON from the same immutable commit exactly.
+
+| Program | Normal seconds | Optimized seconds |
+| --- | ---: | ---: |
+| check_obstruction.py | 0.821057 | 2.190071 |
+| check_derivative_chain.py | 3.434179 | 2.711763 |
+| check_source_closure.py | 0.052297 | 0.094274 |
+| check_global_anf.py | 0.466036 | 0.357648 |
+
+[remote-execution.json](remote-execution.json) preserves the actual commands,
+interpreter, timing and output digests. Combined with final local validation,
+these are **16** recorded successful stored-output-equal executions. They are
+local executions of retrieved GitHub content, not GitHub Actions jobs.
+
+## Issue and final record verification
+
+Issue #40's body was updated with the all-proof degree cost, affine-chain
+limit, positive closed subcase and remaining frontier. It remains open.
+[Progress comment 7380024627](https://github.com/yo4e/PvsNP-Cartography/issues/40#issuecomment-7380024627) was added.
+The entire replacement body, open state, comment ID and entire comment body
+were retrieved again and matched. Issues #8 and #15 were not changed.
+
+The following record commit changes evidence, current summaries and logs
+only. None of the four tested programs or four results changes. Its files,
+the eight tested artifacts and final main head are retrieved before the
+completion report. The pending text in the implementation snapshot is
+historical and is superseded by these completed observations.
 
 ## Independence and result boundaries
 

@@ -1,0 +1,167 @@
+{
+  "all_passed": true,
+  "parallel_workers": 4,
+  "phase": "immutable-GitHub-replay",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python_executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+  "python_version": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "runs": [
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/1502fd2a183f/verified052-dd338a4d/expeditions/052-noncanonical-repair/check_obstruction.py"
+      ],
+      "elapsed_seconds": 0.821057,
+      "exit_code": 0,
+      "expected_sha256": "c04981a2735cb7bbdc7b54ab61d48a435a22b303e2e148d1d6fdb02469d99c9d",
+      "optimized": false,
+      "program": "expeditions/052-noncanonical-repair/check_obstruction.py",
+      "result": "expeditions/052-noncanonical-repair/obstruction-results.json",
+      "source_sha256": "58a78f6c53c1855cf7719de7679a05a650a05a1baef921b83bb33bf2b7aea7b3",
+      "source_unchanged": true,
+      "started_utc": "2026-12-03T13:33:10.790891+00:00",
+      "stderr": "",
+      "stdout_bytes": 30017,
+      "stdout_sha256": "c04981a2735cb7bbdc7b54ab61d48a435a22b303e2e148d1d6fdb02469d99c9d",
+      "stored_output_equal": true
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-O",
+        "/workspace/scratch/1502fd2a183f/verified052-dd338a4d/expeditions/052-noncanonical-repair/check_obstruction.py"
+      ],
+      "elapsed_seconds": 2.190071,
+      "exit_code": 0,
+      "expected_sha256": "c04981a2735cb7bbdc7b54ab61d48a435a22b303e2e148d1d6fdb02469d99c9d",
+      "optimized": true,
+      "program": "expeditions/052-noncanonical-repair/check_obstruction.py",
+      "result": "expeditions/052-noncanonical-repair/obstruction-results.json",
+      "source_sha256": "58a78f6c53c1855cf7719de7679a05a650a05a1baef921b83bb33bf2b7aea7b3",
+      "source_unchanged": true,
+      "started_utc": "2026-12-03T13:33:10.794106+00:00",
+      "stderr": "",
+      "stdout_bytes": 30017,
+      "stdout_sha256": "c04981a2735cb7bbdc7b54ab61d48a435a22b303e2e148d1d6fdb02469d99c9d",
+      "stored_output_equal": true
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/1502fd2a183f/verified052-dd338a4d/expeditions/052-noncanonical-repair/check_derivative_chain.py"
+      ],
+      "elapsed_seconds": 3.434179,
+      "exit_code": 0,
+      "expected_sha256": "c507471c2b03e63fb75d095f85a1580c009b091a334003fa694e56a45aa821bc",
+      "optimized": false,
+      "program": "expeditions/052-noncanonical-repair/check_derivative_chain.py",
+      "result": "expeditions/052-noncanonical-repair/derivative-chain-results.json",
+      "source_sha256": "35d79c8a2bc024a6659d9bf30dd880baa194f4c6ce32d015cf41c2fde1bcb880",
+      "source_unchanged": true,
+      "started_utc": "2026-12-03T13:33:10.794660+00:00",
+      "stderr": "",
+      "stdout_bytes": 6947,
+      "stdout_sha256": "c507471c2b03e63fb75d095f85a1580c009b091a334003fa694e56a45aa821bc",
+      "stored_output_equal": true
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-O",
+        "/workspace/scratch/1502fd2a183f/verified052-dd338a4d/expeditions/052-noncanonical-repair/check_derivative_chain.py"
+      ],
+      "elapsed_seconds": 2.711763,
+      "exit_code": 0,
+      "expected_sha256": "c507471c2b03e63fb75d095f85a1580c009b091a334003fa694e56a45aa821bc",
+      "optimized": true,
+      "program": "expeditions/052-noncanonical-repair/check_derivative_chain.py",
+      "result": "expeditions/052-noncanonical-repair/derivative-chain-results.json",
+      "source_sha256": "35d79c8a2bc024a6659d9bf30dd880baa194f4c6ce32d015cf41c2fde1bcb880",
+      "source_unchanged": true,
+      "started_utc": "2026-12-03T13:33:10.797567+00:00",
+      "stderr": "",
+      "stdout_bytes": 6947,
+      "stdout_sha256": "c507471c2b03e63fb75d095f85a1580c009b091a334003fa694e56a45aa821bc",
+      "stored_output_equal": true
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/1502fd2a183f/verified052-dd338a4d/expeditions/052-noncanonical-repair/check_source_closure.py"
+      ],
+      "elapsed_seconds": 0.052297,
+      "exit_code": 0,
+      "expected_sha256": "cd2a160df360b5578c56d6c9d8fbe86c1172fc7206c28c9213bd0ea27aed40db",
+      "optimized": false,
+      "program": "expeditions/052-noncanonical-repair/check_source_closure.py",
+      "result": "expeditions/052-noncanonical-repair/source-closure-results.json",
+      "source_sha256": "cd757e3d651f1e31d92a191b1d4f5ac24c9c5b707efa1bc332e0a300533e44f2",
+      "source_unchanged": true,
+      "started_utc": "2026-12-03T13:33:11.612298+00:00",
+      "stderr": "",
+      "stdout_bytes": 1909,
+      "stdout_sha256": "cd2a160df360b5578c56d6c9d8fbe86c1172fc7206c28c9213bd0ea27aed40db",
+      "stored_output_equal": true
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-O",
+        "/workspace/scratch/1502fd2a183f/verified052-dd338a4d/expeditions/052-noncanonical-repair/check_source_closure.py"
+      ],
+      "elapsed_seconds": 0.094274,
+      "exit_code": 0,
+      "expected_sha256": "cd2a160df360b5578c56d6c9d8fbe86c1172fc7206c28c9213bd0ea27aed40db",
+      "optimized": true,
+      "program": "expeditions/052-noncanonical-repair/check_source_closure.py",
+      "result": "expeditions/052-noncanonical-repair/source-closure-results.json",
+      "source_sha256": "cd757e3d651f1e31d92a191b1d4f5ac24c9c5b707efa1bc332e0a300533e44f2",
+      "source_unchanged": true,
+      "started_utc": "2026-12-03T13:33:11.664884+00:00",
+      "stderr": "",
+      "stdout_bytes": 1909,
+      "stdout_sha256": "cd2a160df360b5578c56d6c9d8fbe86c1172fc7206c28c9213bd0ea27aed40db",
+      "stored_output_equal": true
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/1502fd2a183f/verified052-dd338a4d/expeditions/052-noncanonical-repair/check_global_anf.py"
+      ],
+      "elapsed_seconds": 0.466036,
+      "exit_code": 0,
+      "expected_sha256": "488b812908b8acbd0b6be2f8716092aba3806c27b326ed0189076ddc6a5549e4",
+      "optimized": false,
+      "program": "expeditions/052-noncanonical-repair/check_global_anf.py",
+      "result": "expeditions/052-noncanonical-repair/global-anf-results.json",
+      "source_sha256": "588c8eff83933280673cbc39e592b2883b88abb3de4da7050e952e0c3aba8b0a",
+      "source_unchanged": true,
+      "started_utc": "2026-12-03T13:33:11.759351+00:00",
+      "stderr": "",
+      "stdout_bytes": 7264,
+      "stdout_sha256": "488b812908b8acbd0b6be2f8716092aba3806c27b326ed0189076ddc6a5549e4",
+      "stored_output_equal": true
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-O",
+        "/workspace/scratch/1502fd2a183f/verified052-dd338a4d/expeditions/052-noncanonical-repair/check_global_anf.py"
+      ],
+      "elapsed_seconds": 0.357648,
+      "exit_code": 0,
+      "expected_sha256": "488b812908b8acbd0b6be2f8716092aba3806c27b326ed0189076ddc6a5549e4",
+      "optimized": true,
+      "program": "expeditions/052-noncanonical-repair/check_global_anf.py",
+      "result": "expeditions/052-noncanonical-repair/global-anf-results.json",
+      "source_sha256": "588c8eff83933280673cbc39e592b2883b88abb3de4da7050e952e0c3aba8b0a",
+      "source_unchanged": true,
+      "started_utc": "2026-12-03T13:33:12.225784+00:00",
+      "stderr": "",
+      "stdout_bytes": 7264,
+      "stdout_sha256": "488b812908b8acbd0b6be2f8716092aba3806c27b326ed0189076ddc6a5549e4",
+      "stored_output_equal": true
+    }
+  ],
+  "timing_scope": "Concurrent execution observations, not benchmark estimates."
+}

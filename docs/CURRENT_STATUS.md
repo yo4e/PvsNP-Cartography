@@ -1,4 +1,75 @@
-# Current checkpoint — degree rigidity and approximate-source boundaries
+# Current checkpoint — a necessary degree factor and genuinely approximate roots
+
+December 3, 2026 JST, one freshly approved nightly session.
+[Expedition 052](../expeditions/052-noncanonical-repair/conclusion.md) reaches
+a scoped milestone within [Issue #40](https://github.com/yo4e/PvsNP-Cartography/issues/40),
+which remains **open**. General polynomial-loss O(d+log k) robust repair,
+a matching factor-three upper construction, and realization inside one
+particular machine reduction remain unproved.
+
+The explicit structured fixed-XOR source family forces three disjoint
+r-variable products and a four-clause graph y=a+abc. With m>=3r,
+L=6rm+9r-5, b=ceil(log2 L), J=2^b, it has
+
+    r_* >= 3r,
+    Delta_d = 2^(-3r)/J  for r+b <= d < 3r.
+
+The minimum covers every candidate and every satisfying witness, including
+arbitrary free padding. A parity argument on every active-coordinate fiber
+supplies the lower bound; replacing only y by a attains it. All reads have
+the required fixed-XOR form and polynomial public description.
+
+For the unchanged 050 compiler, positive loss C(k), d=r+b, and
+C(k)Delta_d<tau, any full shared tuple with V/N<=C(k)Delta_d must have
+
+    D >= 3r-max(0,log2(2 C(k) kappa_A/(rho_A J))),
+    rho_A=1-K_A/N.
+
+With polynomial C and m=q r ceil(log2(r+1)), any fixed q>=3, this is
+D>=3d-O(log k) at d=Theta(k/log k). It covers all A/B/raw/gate/pin
+choices through the inherited 051 rounding. It constrains a converse
+uniform over the structured-template interface; syntactic validity does
+not prove membership in the image of a particular machine reduction.
+
+A separate affine derivative chain has positive superpolynomially small
+low-degree approximation error while every exact source/full proof has
+degree at least m. Consequently exact O(d+log k) repair is impossible
+there. Below its exact degree, any full tuple with V/N<tau must supply an
+A root outside RS_A. Merely selecting a different codeword cannot suffice.
+
+A positive subcase is also explicit: meet/join closure of SAT yields a
+type-only exact solution of degree at most b and a perfect full proof
+at Phi(b)=O(log k). Horn/dual-Horn and type-renamed versions qualify.
+General translation or affine/majority closure does not justify the same
+orbit averaging step.
+
+[Implementation dd338a4d](https://github.com/yo4e/PvsNP-Cartography/commit/dd338a4dc13611f17a479fa1bd8eca85b6847777)
+and all 24 changed files passed immutable text/Git-blob comparison, with
+matching parent/tree and main. Four programs passed normal and optimized
+Python locally and again from retrieved bytes: 16 final recorded runs,
+all with zero exits, empty stderr and archived-output equality.
+The actual source clauses, derivative-chain active models, closure facts
+and whole-source ANFs have separate finite scopes; no full recursive
+proof-tuple enumeration is claimed.
+[Execution evidence](../expeditions/052-noncanonical-repair/execution-evidence.md).
+
+A small-case padding counterexample is retained: Delta_6=0 at r=1,m=3,J=32,
+despite a named pair distance 1/256. Outputs now distinguish pair distance
+from the theorem's valid Delta interval. The attack and graveyard also
+preserve the failed exact-repair and even-orbit shortcuts.
+
+Next: a genuinely non-codeword A construction with one shared continuation
+and polynomial actual-failure loss, paying a leading degree factor at least
+three in a uniform-template theorem; alternatively a stronger all-proof
+obstruction or a machine-image realization. The affine chain is a concrete
+diagnostic family. Keep the full coefficient and counting costs visible.
+Issue #40's [progress comment](https://github.com/yo4e/PvsNP-Cartography/issues/40#issuecomment-7380024627) and replacement body were
+re-fetched and matched. Issues #8/#15 remain unchanged. No write blocker,
+new Lean/CI acceptance, independent external review, novelty, optimality or
+complexity-class separation is claimed. This checkpoint does not authorize
+another session.
+
+# Previous checkpoint — degree rigidity and approximate-source boundaries
 
 December 2, 2026 JST, one freshly approved nightly session.
 [Expedition 051](../expeditions/051-degree-rigidity/conclusion.md) reaches

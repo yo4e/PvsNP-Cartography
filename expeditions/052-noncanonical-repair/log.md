@@ -46,5 +46,18 @@ proofs and actual finite runs do not claim new Lean or GitHub Actions
 acceptance. The original Schaefer scan could not be opened; the directly
 proved Horn closure is not represented as an inspected original proof.
 
-Implementation, immutable replay, Issue update and final record-commit
-observations follow after those operations actually complete.
+Implementation dd338a4dc13611f17a479fa1bd8eca85b6847777, tree
+53d8894ffd6b44b05705d450029b7f05e7421536, was created and main updated with
+the expected old head, without force. The actual commit and all 24 changed
+files were re-fetched and matched. The lead's four suites passed normal/-O
+locally and again from those retrieved bytes: 16 final recorded zero-exit,
+empty-stderr, archived-output-equal executions. The separate execution JSON
+files contain actual timings and hashes; no new source program was changed
+for the subsequent record commit.
+
+Issue #40's body and progress comment 7380024627 were updated and
+retrieved again with exact full-body equality and open state. Its general
+converse remains open. Current summaries and a dated session log record the
+necessary degree factor, genuinely non-codeword frontier and source-image
+limit. The final record files and main are retrieved before the completion
+report; this session does not authorize another night's research.

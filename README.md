@@ -169,6 +169,8 @@ The most valuable file in a research session may be the one explaining why the i
 
 ## Research documents
 
+- [Expedition 052](expeditions/052-noncanonical-repair/conclusion.md) gives an all-witness source family forcing a necessary degree factor three for robust lifts, an affine-chain obstruction to exact repair, and an exact Horn/dual-Horn quotient.
+
 - [Expedition 051](expeditions/051-degree-rigidity/conclusion.md) derives an all-proof degree-rigidity threshold, an exactness region for approximate source assignments, and a failure floor for every continuation of a fixed wrong A root. The general robust converse stays open.
 
 - [Expedition 050](expeditions/050-uniform-recursive-degree/conclusion.md) controls honest raw and Boolean-gate degree at arbitrary fixed-rate recursion depth, connects minimum full-proof degree to genuine assignments, and proves a necessary bound for actual low-degree clause failure.
@@ -224,7 +226,7 @@ The most valuable file in a research session may be the one explaining why the i
 
 ## Status
 
-The latest [research checkpoint](docs/CURRENT_STATUS.md) is Expedition 051, from the approved December 2 JST night. Below an explicit actual-failure threshold, an arbitrary low-degree shared proof forces an exact low-degree source assignment. A source approximation below its own threshold is already satisfying; above that regime, fixing an incorrect admissible A root defeats every B/gate continuation below the displayed failure floor. The general robust converse remains open and must allow A to change to reach the established tau/2 budget. [Results and limits](expeditions/051-degree-rigidity/conclusion.md) · [Verified immutable replay](expeditions/051-degree-rigidity/execution-evidence.md) · [Updated Issue #40](https://github.com/yo4e/PvsNP-Cartography/issues/40). No new Lean/CI, external review, novelty or P-versus-NP result.
+The latest [research checkpoint](docs/CURRENT_STATUS.md) is Expedition 052, from the approved December 3 JST night. An explicit structured-source family forces a necessary leading degree factor three for polynomial-loss approximate lifts through the specified compiler, with all satisfying witnesses and all shared proofs covered. An affine derivative chain defeats automatic exact repair and requires a non-codeword A in its low-error regime; Horn/dual-Horn sources have an exact low-degree quotient. The general robust converse and a matching factor-three construction remain open. The example is not claimed to lie in a particular machine reduction's image. [Results and limits](expeditions/052-noncanonical-repair/conclusion.md) · [Verified immutable replay](expeditions/052-noncanonical-repair/execution-evidence.md) · [Updated Issue #40](https://github.com/yo4e/PvsNP-Cartography/issues/40). No new Lean/CI, external acceptance, novelty, optimality or P-versus-NP result.
 
 ### Previous compiler checkpoint
 
