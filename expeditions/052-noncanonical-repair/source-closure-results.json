@@ -1,0 +1,143 @@
+{
+  "approximant_failures": [
+    {
+      "abc": [
+        1,
+        1,
+        1
+      ],
+      "zero_based_clauses": [
+        1
+      ]
+    }
+  ],
+  "dual_horn_ordered_model_pairs_checked": 196,
+  "forced_one_row_even_orbit_xor": 0,
+  "graph_closure_counterexamples": {
+    "and": {
+      "inputs": [
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "output": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    "majority": {
+      "inputs": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "output": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    "or": {
+      "inputs": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "output": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "xor3": {
+      "inputs": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "output": [
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "graph_models": 8,
+  "graph_rows_checked": 16,
+  "horn_ordered_model_pairs_checked": 196,
+  "invalid_orbit_join": [
+    1,
+    1
+  ],
+  "invalid_orbit_meet": [
+    0,
+    0
+  ],
+  "opposite_relation_models": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "opposite_ternary_inputs_checked": 8,
+  "passed": true,
+  "randomness": null,
+  "scope": "finite Boolean closure and four-clause graph; not a recursive-verifier run"
+}

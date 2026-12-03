@@ -192,6 +192,11 @@ polynomials. The expedition gives its own elementary proof and separately
 derives the translation-stable-code and source-incidence consequences;
 these consequences are not attributed to this theorem as novelty claims.
 
+For Expedition 052, reopened Theorem 7 and its following maximal-monomial
+remark. The odd-parity-on-fibers argument is a standard ingredient in the
+explicit source family's exact approximation-distance proof, not a new
+Reed--Muller distance result.
+
 ### Eli Ben-Sasson and Emanuele Viola — Short PCPs with projection queries
 
 [ECCC TR14-017, February 9, 2014](https://eccc.weizmann.ac.il/report/2014/017/download/).
@@ -215,6 +220,12 @@ range term. Theorem 1.5's proof provides the existing exact-source
 comparison. Approximate-source failure bounds and the `3d-2` Boolean
 translate calculation are separately written deductions.
 
+For Expedition 052, reopened Theorem 2.2 and its direct exact-source
+application in the proof of Theorem 1.5. The explicit new family satisfies
+the fixed-XOR template syntax; membership in the image of one specified
+machine reduction is not established. The necessary degree factor for the
+repository's robust lift is a separate, novelty-unknown deduction.
+
 ### Emanuele Viola — New lower bounds for probabilistic degree and AC0 with parity gates
 
 [ECCC TR20-015, revision 5, January 12, 2021](https://eccc.weizmann.ac.il/report/2020/015/revision/5/download/).
@@ -224,6 +235,21 @@ number of ones of a degree-d GF(2) polynomial in time
 comparison. Coefficient-list construction, type enumeration and the
 unary hierarchy clock remain separately charged; this source does not
 establish the proposed robust compiler converse.
+
+Theorem 12 was reopened again for Expedition 052's degree/counting ledger.
+Its counting bound is imported; coefficient-list construction, polynomial
+clause counts and the missing approximate full-proof construction remain
+separate costs.
+
+### Ludovic Patey — The complexity of satisfaction problems in reverse mathematics
+
+[Author-hosted extended paper](https://ludovicpatey.com/media/research/dichotomy-extended.pdf),
+February 6, 2015. Theorem 3.9, printed p. 9, restates and attributes
+Horn/dual-Horn/affine/majority closure characterizations to Schaefer.
+This is a later restatement, not the original characterization's proof.
+Expedition 052 gives its own elementary Horn/dual-Horn closure argument
+and separately derives the finite translation-orbit quotient. The original
+Schaefer scan was located but could not be opened during this session.
 
 ### Eli Ben-Sasson and Madhu Sudan — Short PCPs with Polylog Query Complexity
 

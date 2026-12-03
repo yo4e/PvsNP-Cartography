@@ -1,0 +1,260 @@
+{
+  "cases": [
+    {
+      "active_degree_checks": 4,
+      "active_variable_types": 2,
+      "alpha_bits": 1,
+      "assignment_sites_including_padding": 16,
+      "beta_bits": 3,
+      "candidate_model_distance_pairs": 4,
+      "candidates": [
+        {
+          "failing_clause_types": [
+            1
+          ],
+          "global_source_degree": 3,
+          "minimum_errors_to_all_satisfying_active_rows": 1,
+          "nearest_active_models": 2,
+          "raw_source_failures": 2,
+          "source_distance": [
+            1,
+            16
+          ],
+          "t": 0
+        },
+        {
+          "failing_clause_types": [],
+          "global_source_degree": 4,
+          "minimum_errors_to_all_satisfying_active_rows": 0,
+          "nearest_active_models": 1,
+          "raw_source_failures": 0,
+          "source_distance": [
+            0,
+            1
+          ],
+          "t": 1
+        }
+      ],
+      "free_variable_types": 6,
+      "orbit_xor_unit_failures": 2,
+      "satisfying_active_models_exhausted": 2,
+      "types": 8
+    },
+    {
+      "active_degree_checks": 24,
+      "active_variable_types": 3,
+      "alpha_bits": 2,
+      "assignment_sites_including_padding": 64,
+      "beta_bits": 4,
+      "candidate_model_distance_pairs": 24,
+      "candidates": [
+        {
+          "failing_clause_types": [
+            1
+          ],
+          "global_source_degree": 4,
+          "minimum_errors_to_all_satisfying_active_rows": 3,
+          "nearest_active_models": 4,
+          "raw_source_failures": 4,
+          "source_distance": [
+            3,
+            64
+          ],
+          "t": 0
+        },
+        {
+          "failing_clause_types": [
+            5
+          ],
+          "global_source_degree": 5,
+          "minimum_errors_to_all_satisfying_active_rows": 1,
+          "nearest_active_models": 2,
+          "raw_source_failures": 2,
+          "source_distance": [
+            1,
+            64
+          ],
+          "t": 1
+        },
+        {
+          "failing_clause_types": [],
+          "global_source_degree": 6,
+          "minimum_errors_to_all_satisfying_active_rows": 0,
+          "nearest_active_models": 1,
+          "raw_source_failures": 0,
+          "source_distance": [
+            0,
+            1
+          ],
+          "t": 2
+        }
+      ],
+      "free_variable_types": 13,
+      "orbit_xor_unit_failures": 4,
+      "satisfying_active_models_exhausted": 8,
+      "types": 16
+    },
+    {
+      "active_degree_checks": 512,
+      "active_variable_types": 4,
+      "alpha_bits": 3,
+      "assignment_sites_including_padding": 128,
+      "beta_bits": 4,
+      "candidate_model_distance_pairs": 512,
+      "candidates": [
+        {
+          "failing_clause_types": [
+            1
+          ],
+          "global_source_degree": 4,
+          "minimum_errors_to_all_satisfying_active_rows": 7,
+          "nearest_active_models": 8,
+          "raw_source_failures": 8,
+          "source_distance": [
+            7,
+            128
+          ],
+          "t": 0
+        },
+        {
+          "failing_clause_types": [
+            5
+          ],
+          "global_source_degree": 5,
+          "minimum_errors_to_all_satisfying_active_rows": 3,
+          "nearest_active_models": 4,
+          "raw_source_failures": 4,
+          "source_distance": [
+            3,
+            128
+          ],
+          "t": 1
+        },
+        {
+          "failing_clause_types": [
+            9
+          ],
+          "global_source_degree": 6,
+          "minimum_errors_to_all_satisfying_active_rows": 1,
+          "nearest_active_models": 2,
+          "raw_source_failures": 2,
+          "source_distance": [
+            1,
+            128
+          ],
+          "t": 2
+        },
+        {
+          "failing_clause_types": [],
+          "global_source_degree": 7,
+          "minimum_errors_to_all_satisfying_active_rows": 0,
+          "nearest_active_models": 1,
+          "raw_source_failures": 0,
+          "source_distance": [
+            0,
+            1
+          ],
+          "t": 3
+        }
+      ],
+      "free_variable_types": 12,
+      "orbit_xor_unit_failures": 8,
+      "satisfying_active_models_exhausted": 128,
+      "types": 16
+    },
+    {
+      "active_degree_checks": 163840,
+      "active_variable_types": 5,
+      "alpha_bits": 4,
+      "assignment_sites_including_padding": 512,
+      "beta_bits": 5,
+      "candidate_model_distance_pairs": 163840,
+      "candidates": [
+        {
+          "failing_clause_types": [
+            1
+          ],
+          "global_source_degree": 5,
+          "minimum_errors_to_all_satisfying_active_rows": 15,
+          "nearest_active_models": 16,
+          "raw_source_failures": 16,
+          "source_distance": [
+            15,
+            512
+          ],
+          "t": 0
+        },
+        {
+          "failing_clause_types": [
+            5
+          ],
+          "global_source_degree": 6,
+          "minimum_errors_to_all_satisfying_active_rows": 7,
+          "nearest_active_models": 8,
+          "raw_source_failures": 8,
+          "source_distance": [
+            7,
+            512
+          ],
+          "t": 1
+        },
+        {
+          "failing_clause_types": [
+            9
+          ],
+          "global_source_degree": 7,
+          "minimum_errors_to_all_satisfying_active_rows": 3,
+          "nearest_active_models": 4,
+          "raw_source_failures": 4,
+          "source_distance": [
+            3,
+            512
+          ],
+          "t": 2
+        },
+        {
+          "failing_clause_types": [
+            13
+          ],
+          "global_source_degree": 8,
+          "minimum_errors_to_all_satisfying_active_rows": 1,
+          "nearest_active_models": 2,
+          "raw_source_failures": 2,
+          "source_distance": [
+            1,
+            512
+          ],
+          "t": 3
+        },
+        {
+          "failing_clause_types": [],
+          "global_source_degree": 9,
+          "minimum_errors_to_all_satisfying_active_rows": 0,
+          "nearest_active_models": 1,
+          "raw_source_failures": 0,
+          "source_distance": [
+            0,
+            1
+          ],
+          "t": 4
+        }
+      ],
+      "free_variable_types": 27,
+      "orbit_xor_unit_failures": 16,
+      "satisfying_active_models_exhausted": 32768,
+      "types": 32
+    }
+  ],
+  "experiment": "affine derivative-chain source obstruction",
+  "schema": 1,
+  "scope": {
+    "all_active_models": "m=1,2,3,4; arbitrary odd-parity final truth table",
+    "general_proof": "constructive.md carries the arbitrary-m argument",
+    "minimum_delta": "exact distance for named p_t; not an exhaustive minimization over every degree-d p",
+    "padding": "not enumerated; any padding errors add nonnegative distance, zero padding attains minima",
+    "randomness": null,
+    "recursive_verifier_executed": false
+  },
+  "total_candidate_model_distance_pairs": 164380,
+  "total_satisfying_active_models": 32906
+}
