@@ -1,0 +1,221 @@
+{
+  "phase": "Immutable research commit and its three historical Python dependencies",
+  "commit": "5234369eb9df5f493f33b98ced71fce85f607884",
+  "tree": "95f94103d46e12911428ace11d7c111821cc390b",
+  "parent": "14fc6a2adc99b5eaad81f9b2ea103ec97f807d51",
+  "message": "Expedition 053: construct approximate shared proofs and price prescribed witnesses",
+  "head_retrieved": "5234369eb9df5f493f33b98ced71fce85f607884",
+  "changed_files": 22,
+  "inherited_files": 3,
+  "files": [
+    {
+      "path": "attacks/053-prescribed-witness-degree.md",
+      "bytes": 2058,
+      "sha256": "badb68624cf0113ff6f81b4f0df2ddfa2e5cb3ee4d1a086120d27f45daf24c64",
+      "sha": "8246eea7be26afa80a7f09a2b82760f6d560ac78",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "claims/053-prescribed-witness-degree.md",
+      "bytes": 1113,
+      "sha256": "c55e41d98d1bb114297bcdf01e94fe11c1525dac07c19e5aabaeb25c2d5cf6ff",
+      "sha": "686e5d94c94dc58161205d7933d5559d66fbc180",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "docs/BIBLIOGRAPHY.md",
+      "bytes": 13333,
+      "sha256": "f8d68532b31d394b1b2e423bdecd54a0e79a13ec00079504ccc0c7841388ea87",
+      "sha": "2a2efa7e59ca9078d5b5606f4743c7770f0234c8",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/053-root-distance/attack-nearest-results.json",
+      "bytes": 2736,
+      "sha256": "fd5d3513a958775ad049b2d4fb650dcaa75eaf7caa803dd17d0b835bda3108ca",
+      "sha": "9c7fb058499c5c0c944881027273a53e3058e11a",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/053-root-distance/attack-nearest.md",
+      "bytes": 6207,
+      "sha256": "2c2c8b9598f50b82f67c10c7c00fcf52e2a1f54d81cf86472aedc807e8146d81",
+      "sha": "93c5e036af9ee6a8eda597d536f0c1530f64684f",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/053-root-distance/attack_check_nearest.py",
+      "bytes": 4884,
+      "sha256": "5fa30e574fc302fc6c72ddc1c8fd4af993f2b61071195304b4ec1006e67b5f74",
+      "sha": "571f46db9dbb146fb6298385133c5ff5661d4dc3",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/053-root-distance/barrier-audit.md",
+      "bytes": 1273,
+      "sha256": "7999bb29f9b0957b50287ab7d75a11f4ff0c3b37471df410dafb8c59a87fba46",
+      "sha": "b4fbddb726d033da42a71b336615a1f81f9c5ddf",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/053-root-distance/check_shared.py",
+      "bytes": 4411,
+      "sha256": "61e1f6f203b0d8918421c0edc5237eadea70264bb6ed40ba76de1060ce961c9d",
+      "sha": "27e57357b1880d2923bec8f27becdd185b70bd7e",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/053-root-distance/conclusion.md",
+      "bytes": 3575,
+      "sha256": "18b2e8b4371ae72001fd8febf0ea7661553cf76bf552aec6879dddf41de33b12",
+      "sha": "b5f2d880dd5007ce8b02cd37d634b8da65f241cf",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/053-root-distance/construct-audit.md",
+      "bytes": 6820,
+      "sha256": "1d623b7ff4cf8c436be266139ad4f79495d55a69c3874db5cb2e8c4ddfca1e2d",
+      "sha": "52ed7c6103f28a178b2ddff5a3de5348aa0d6d4d",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/053-root-distance/construct-results.json",
+      "bytes": 5716,
+      "sha256": "62e6e04b7b751ed869dc6da046514943a9803b65ee086af922765ad15d63c41e",
+      "sha": "71017dd79ca877385bb5e40a4ab9c802609a7872",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/053-root-distance/construct_check.py",
+      "bytes": 6546,
+      "sha256": "89bfc52df9ab2154b32c155b0b5a0031add590f483515b5179d64ee5fa9efb89",
+      "sha": "4b8645f267ae06b85b13959e35dd01ab775c492c",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/053-root-distance/field-distance.md",
+      "bytes": 9232,
+      "sha256": "137a2b2004a4e91649b385cee7a7f689ea61b45f5a67a01de2c6c4a0b3d886fa",
+      "sha": "07e858d0d26bcae4fd7f2e9f092e8be096491ac8",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/053-root-distance/field-results.json",
+      "bytes": 1776,
+      "sha256": "ed2bdf08a5a1f9698c537f317d4734c3c04b7eb112665d80b20d32188dc0f864",
+      "sha": "03bd812fca1ed74360cc4e72999d472ab83f6a37",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/053-root-distance/field_check.py",
+      "bytes": 6164,
+      "sha256": "cdcdb1ff25f7595835ce70d30884918b1ed05b0e26f608f9877d79f5b2651bcd",
+      "sha": "c123b1fbf7f09c241fd77846390d049ab34886dd",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/053-root-distance/local-execution.json",
+      "bytes": 7780,
+      "sha256": "cf515d557511a2c95bf45bede2cc93de169ee94234900bee893a7cc645c0653c",
+      "sha": "f2116906c2771a5102b7c5c72bc1edfb67cc220a",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/053-root-distance/log.md",
+      "bytes": 1676,
+      "sha256": "44ac46f5aa7dc966e66e6ae9ca806abaf39f73df63b0ddf5e2795559a2dc621b",
+      "sha": "feba381aa1f781c27307df0ef5f7233f4492534e",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/053-root-distance/orientation.md",
+      "bytes": 534,
+      "sha256": "da59db039c05412edbfb6e2b89aaf04283403e625e814e65a3a6af75620b264d",
+      "sha": "ecd8d04915279f3af87d310766f61fee5c9a1b2a",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/053-root-distance/shared-lift.md",
+      "bytes": 9491,
+      "sha256": "360f798d36eec3deaaff5ba6b1510d3e1b2bb65776e170c3d8cbf751408a6a8a",
+      "sha": "a65c8f67907723bcf7405af86e617ca813a729bd",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/053-root-distance/shared-results.json",
+      "bytes": 2740,
+      "sha256": "13e74292fed23db2280f3f419dd2b90cd50c72c8d472d1f1707a8b0e7bcd1e8f",
+      "sha": "bdf9a1f61c55cf6f398c0d25b0c3353bd68875aa",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/053-root-distance/source-audit.md",
+      "bytes": 2607,
+      "sha256": "51ee089068d3d637c619f1075a22be3820c0b03f811b9f504c34bd8693fa8aee",
+      "sha": "23621c71ab9bdee676cdb4ed9c70a436827c7360",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "graveyard/2026-12-04-prescribed-witness-shortcuts.md",
+      "bytes": 1308,
+      "sha256": "930f3d66fdb66c379690dccea51341ff36f48f9b25bfb246d1604621a379e46f",
+      "sha": "5fefa26cc3491137f929e13f18739c4505215fc1",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/040-recursive-verifier/clause_compiler.py",
+      "bytes": 10984,
+      "sha256": "e555dd3e52a88a26a32b9ddea5169a5fb323e91bd9c246c879742f8c2a2a1325",
+      "sha": "b05e430f184a6d8115e9344fa36b42589b960d80",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/040-recursive-verifier/recursive_rs.py",
+      "bytes": 4543,
+      "sha256": "77fc383c07b6b5a1b600b8cb80631fe31ba545b5c2713f53dc7b53fc21876193",
+      "sha": "1dad700f3aaf22129abf09b7eb4a554cc7da3601",
+      "content_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "expeditions/039-unary-overlap-counting/verify_base_acsp.py",
+      "bytes": 12462,
+      "sha256": "991b0fe5b0ac842425240e601be1e965e4e7fde821ef36a10ab9398e0858f72a",
+      "sha": "de04bf95ed42454729b7a82f5b60e4059dc7248b",
+      "content_equal": true,
+      "git_blob_equal": true
+    }
+  ],
+  "issue": {
+    "issue_url": "https://github.com/yo4e/PvsNP-Cartography/issues/40",
+    "state": "open",
+    "comment_id": 7414265353,
+    "comment_url": "https://github.com/yo4e/PvsNP-Cartography/issues/40#issuecomment-7414265353",
+    "updated_at": "2026-12-04T14:23:45Z",
+    "issue_body_match": true,
+    "comment_match": true
+  }
+}

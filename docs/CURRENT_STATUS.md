@@ -1,4 +1,16 @@
-# Current checkpoint — a necessary degree factor and genuinely approximate roots
+# Current checkpoint — a shared approximate proof and the price of prescribing its witness
+
+December 4, 2026 JST. [Expedition 053](../expeditions/053-root-distance/conclusion.md) advances [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40#issuecomment-7414265353). An explicit construction now achieves positive actual error below the NO gap with a noncodeword A and one shared continuation on the affine derivative chain. It also separates the degree cost of a prescribed destination from the still-open existential question.
+
+For each satisfying source witness w and degree D, interpolation on one centered Hamming ball gives V/N ≤ L·Pr[Bin(k,1/2)>D], L the public literal count per seed. All supplied A bits agree with its canonical honest codeword on the ball. Weighting addresses by their actual reads accounts for clamps and aliases. When source approximation error Δ_d is positive and d=o(k), degree k/2+O(sqrt(k(d+log k))) suffices for loss one. The dense coefficient count is of order 2^k at the exhibited degree.
+
+At t=floor(sqrt(m)), d=t+b+1 on the chain, the known original perfect degree is at least m and k=m+O(log m). The construction gives degree ≤k/2+O(k^(3/4))<m and 0<V/N≤Δ_d<τ. For one explicit guess q_t, exactly H·2^(H−1) witnesses are nearest, with H=2^(m−t−1). If decoding to a specified nearest w is required, the maximum over w of the minimum feasible full-proof degree, divided by k, tends to one half. The fraction of reachable w below k/2−(1+η)sqrt(k t ln(2)/2) tends to zero for every fixed η>0. The lower bound permits all admissible extensions; it cannot be applied to a proof allowed to choose any witness. [Combined proof](../expeditions/053-root-distance/shared-lift.md) · [Nearest-witness count](../expeditions/053-root-distance/attack-nearest.md)
+
+Next investigate an algebraically simple chosen witness and its shared continuation, or prove an obstruction covering every possible decoded witness. A general O(d+log k) lift, matching the necessary cost from 052, and realization inside a fixed machine-reduction image are open.
+
+The [implementation](https://github.com/yo4e/PvsNP-Cartography/commit/5234369eb9df5f493f33b98ced71fce85f607884), 22 changed files and three inherited dependencies matched immutable readback. Four finite suites passed separately in normal and optimized mode locally and on the retrieved files. The information-set construction and generalized covering-radius endpoint have primary-source predecessors. [Verification](../expeditions/053-root-distance/execution-evidence.md) · [Prior work](../expeditions/053-root-distance/source-audit.md) · [Session log](../logs/2026-12-04-prescribed-witness-degree.md)
+
+# Previous checkpoint — a necessary degree factor and genuinely approximate roots
 
 December 3, 2026 JST, one freshly approved nightly session.
 [Expedition 052](../expeditions/052-noncanonical-repair/conclusion.md) reaches

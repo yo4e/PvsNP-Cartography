@@ -169,6 +169,8 @@ The most valuable file in a research session may be the one explaining why the i
 
 ## Research documents
 
+- [Expedition 053](expeditions/053-root-distance/conclusion.md) constructs a full approximate proof and determines the leading degree cost for prescribing a nearest decoded witness on an explicit chain.
+
 - [Expedition 052](expeditions/052-noncanonical-repair/conclusion.md) gives an all-witness source family forcing a necessary degree factor three for robust lifts, an affine-chain obstruction to exact repair, and an exact Horn/dual-Horn quotient.
 
 - [Expedition 051](expeditions/051-degree-rigidity/conclusion.md) derives an all-proof degree-rigidity threshold, an exactness region for approximate source assignments, and a failure floor for every continuation of a fixed wrong A root. The general robust converse stays open.
@@ -226,7 +228,7 @@ The most valuable file in a research session may be the one explaining why the i
 
 ## Status
 
-The latest [research checkpoint](docs/CURRENT_STATUS.md) is Expedition 052, from the approved December 3 JST night. An explicit structured-source family forces a necessary leading degree factor three for polynomial-loss approximate lifts through the specified compiler, with all satisfying witnesses and all shared proofs covered. An affine derivative chain defeats automatic exact repair and requires a non-codeword A in its low-error regime; Horn/dual-Horn sources have an exact low-degree quotient. The general robust converse and a matching factor-three construction remain open. The example is not claimed to lie in a particular machine reduction's image. [Results and limits](expeditions/052-noncanonical-repair/conclusion.md) · [Verified immutable replay](expeditions/052-noncanonical-repair/execution-evidence.md) · [Updated Issue #40](https://github.com/yo4e/PvsNP-Cartography/issues/40). No new Lean/CI, external acceptance, novelty, optimality or P-versus-NP result.
+The December 4 [research checkpoint](docs/CURRENT_STATUS.md) constructs one shared approximate proof with a genuinely noncodeword root on a structured derivative chain. For an explicitly specified nearest decoded witness, the worst necessary degree is asymptotic to half the seed length. The minimum over freely chosen witnesses is still open at O(d+log k). [Proof and limits](expeditions/053-root-distance/conclusion.md) · [Verified execution](expeditions/053-root-distance/execution-evidence.md) · [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40#issuecomment-7414265353).
 
 ### Previous compiler checkpoint
 

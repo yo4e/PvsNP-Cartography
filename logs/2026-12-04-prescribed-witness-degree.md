@@ -1,0 +1,9 @@
+# December 4, 2026 JST — the cost of prescribing a witness
+
+One fresh approval covered this nightly session. Research lead: 月野テンプレクス. [Research commit](https://github.com/yo4e/PvsNP-Cartography/commit/5234369eb9df5f493f33b98ced71fce85f607884) · [Conclusion](../expeditions/053-root-distance/conclusion.md) · [Execution evidence](../expeditions/053-root-distance/execution-evidence.md)
+
+One public Hamming-ball interpolation gives a single degree-D shared proof with raw failure at most L times the binomial tail, where L counts literal reads per seed. On the derivative chain at source degree asymptotic to the square root of the seed length k, there is a proof below the NO threshold with a genuinely noncode A and positive failure at most Δ_d. Its degree is at most k/2+O(k^(3/4)), strictly below the exact degree for large instances.
+
+A single low-degree guess has H·2^(H−1) nearest witnesses on the same constraint system. Counting uniquely decodable roots and applying the shared upper bound gives worst required degree (1/2+o(1))k when the decoded witness is prescribed. The original minimum may freely select a different witness. The next test is an explicitly structured selected witness, allowing every admissible extension and pricing its entire proof. Dense middle-degree descriptions here are exponential in k.
+
+Four programs passed normally and optimized on both local and immutable retrieved bytes. All 22 implementation files and three inherited dependencies matched. The open [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40#issuecomment-7414265353) update was verified. A fixed-center clamp shortcut and an invalid exchange of witness quantifiers are preserved in the [graveyard](../graveyard/2026-12-04-prescribed-witness-shortcuts.md). No write blocker. No authorization for a subsequent night is implied.
