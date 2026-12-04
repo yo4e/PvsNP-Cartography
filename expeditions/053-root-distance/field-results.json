@@ -1,0 +1,92 @@
+{
+  "degree_on_all_flats_for_named_targets": [
+    {
+      "affine_information_sets": 30,
+      "degree_comparisons": 270,
+      "k": 4,
+      "linear_spaces": 15,
+      "named_targets": 9,
+      "s": 3
+    },
+    {
+      "affine_information_sets": 620,
+      "degree_comparisons": 5580,
+      "k": 5,
+      "linear_spaces": 155,
+      "named_targets": 9,
+      "s": 3
+    }
+  ],
+  "half_rate_endpoints": [
+    {
+      "K": 2,
+      "candidate_degree": 0,
+      "feasible_by_allowed_errors": {
+        "3": 4
+      },
+      "k": 2,
+      "minimum_symbol_errors": 3,
+      "target_exponent": 1,
+      "tried_by_allowed_errors": {
+        "0": 1,
+        "1": 4,
+        "2": 6,
+        "3": 4
+      }
+    },
+    {
+      "K": 4,
+      "candidate_degree": 1,
+      "feasible_by_allowed_errors": {
+        "4": 56
+      },
+      "k": 3,
+      "minimum_symbol_errors": 4,
+      "target_exponent": 3,
+      "tried_by_allowed_errors": {
+        "0": 1,
+        "1": 8,
+        "2": 28,
+        "3": 56,
+        "4": 70
+      }
+    },
+    {
+      "K": 8,
+      "candidate_degree": 2,
+      "feasible_by_allowed_errors": {
+        "5": 2688
+      },
+      "k": 4,
+      "minimum_symbol_errors": 5,
+      "target_exponent": 7,
+      "tried_by_allowed_errors": {
+        "0": 1,
+        "1": 16,
+        "2": 120,
+        "3": 560,
+        "4": 1820,
+        "5": 4368
+      }
+    }
+  ],
+  "noncode_floor_witnesses": [
+    {
+      "coordinate_flat_indicators": 6,
+      "k": 2
+    },
+    {
+      "coordinate_flat_indicators": 14,
+      "k": 3
+    },
+    {
+      "coordinate_flat_indicators": 30,
+      "k": 4
+    },
+    {
+      "coordinate_flat_indicators": 62,
+      "k": 5
+    }
+  ],
+  "scope": "finite field symbol checks; all listed error subsets, not full recursive proof tuples"
+}

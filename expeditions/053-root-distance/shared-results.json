@@ -1,0 +1,110 @@
+{
+  "historical_040_yes_fixture": {
+    "cases": [
+      {
+        "actual_failed_clause_seed_pairs": 75520,
+        "center": 0,
+        "changed_literal_seed_occurrences": 3421952,
+        "changed_physical_rows": 4659,
+        "degree": 0,
+        "outside_ball_sites": 127,
+        "tail_upper_pairs": 30955234
+      },
+      {
+        "actual_failed_clause_seed_pairs": 23280,
+        "center": 83,
+        "changed_literal_seed_occurrences": 582704,
+        "changed_physical_rows": 1422,
+        "degree": 1,
+        "outside_ball_sites": 120,
+        "tail_upper_pairs": 29249040
+      },
+      {
+        "actual_failed_clause_seed_pairs": 7126,
+        "center": 0,
+        "changed_literal_seed_occurrences": 112900,
+        "changed_physical_rows": 315,
+        "degree": 2,
+        "outside_ball_sites": 99,
+        "tail_upper_pairs": 24130458
+      },
+      {
+        "actual_failed_clause_seed_pairs": 7426,
+        "center": 83,
+        "changed_literal_seed_occurrences": 115916,
+        "changed_physical_rows": 315,
+        "degree": 2,
+        "outside_ball_sites": 99,
+        "tail_upper_pairs": 24130458
+      },
+      {
+        "actual_failed_clause_seed_pairs": 3288,
+        "center": 83,
+        "changed_literal_seed_occurrences": 47256,
+        "changed_physical_rows": 182,
+        "degree": 3,
+        "outside_ball_sites": 64,
+        "tail_upper_pairs": 15599488
+      },
+      {
+        "actual_failed_clause_seed_pairs": 0,
+        "center": 0,
+        "changed_literal_seed_occurrences": 0,
+        "changed_physical_rows": 0,
+        "degree": 4,
+        "outside_ball_sites": 29,
+        "tail_upper_pairs": 7068518
+      },
+      {
+        "actual_failed_clause_seed_pairs": 0,
+        "center": 0,
+        "changed_literal_seed_occurrences": 0,
+        "changed_physical_rows": 0,
+        "degree": 7,
+        "outside_ball_sites": 0,
+        "tail_upper_pairs": 0
+      }
+    ],
+    "clauses_per_seed": 83646,
+    "field_size": 128,
+    "literal_reads_per_seed": 243742,
+    "physical_rows": 21923
+  },
+  "weighted_read_control": [
+    {
+      "cost_at_zero": 622,
+      "degree": 0,
+      "first_best_center": 9,
+      "max_cost": 638,
+      "min_cost": 510
+    },
+    {
+      "cost_at_zero": 560,
+      "degree": 1,
+      "first_best_center": 1,
+      "max_cost": 624,
+      "min_cost": 400
+    },
+    {
+      "cost_at_zero": 160,
+      "degree": 3,
+      "first_best_center": 1,
+      "max_cost": 512,
+      "min_cost": 128
+    },
+    {
+      "cost_at_zero": 16,
+      "degree": 5,
+      "first_best_center": 0,
+      "max_cost": 240,
+      "min_cost": 16
+    },
+    {
+      "cost_at_zero": 0,
+      "degree": 7,
+      "first_best_center": 0,
+      "max_cost": 0,
+      "min_cost": 0
+    }
+  ]
+}

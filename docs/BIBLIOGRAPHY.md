@@ -262,6 +262,10 @@ distance argument survives an O_a(k)-bit ambient extension. The new
 Boolean circuit's actual clause count must still be charged separately.
 See [source audit](../expeditions/050-uniform-recursive-degree/source-audit.md).
 
+## Reed–Muller information sets and joint approximation
+
+Expedition 053 uses the binary information set in Key, McDonough and Mavron, Theorem 1 and Corollary 2, together with Hoeffding's Theorem 2. Elimelech, Wei and Schwartz, Proposition 13, gives the applicable generalized covering radius at order k−2. Carlet, Feukoua and Sălăgean, Corollary 37, covers the inverse function's hyperplane degree stability. The source audit links the primary texts and distinguishes the existing coding results from the shared verifier and prescribed-witness deductions. [Statements and sources](../expeditions/053-root-distance/source-audit.md)
+
 ## Meta-rule
 
 No citation should be included merely because an AI remembered it.

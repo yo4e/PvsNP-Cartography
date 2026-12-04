@@ -1,0 +1,223 @@
+{
+  "independent_row_chain": [
+    {
+      "all_active_models": 2,
+      "alpha_dimension": 1,
+      "relaxed_optima": [
+        {
+          "degree": 0,
+          "full_source_sites": 16,
+          "minimum_disagreements": 1
+        },
+        {
+          "degree": 1,
+          "full_source_sites": 16,
+          "minimum_disagreements": 0
+        }
+      ]
+    },
+    {
+      "all_active_models": 8,
+      "alpha_dimension": 2,
+      "relaxed_optima": [
+        {
+          "degree": 0,
+          "full_source_sites": 64,
+          "minimum_disagreements": 3
+        },
+        {
+          "degree": 1,
+          "full_source_sites": 64,
+          "minimum_disagreements": 1
+        },
+        {
+          "degree": 2,
+          "full_source_sites": 64,
+          "minimum_disagreements": 0
+        }
+      ]
+    },
+    {
+      "all_active_models": 128,
+      "alpha_dimension": 3,
+      "relaxed_optima": [
+        {
+          "degree": 0,
+          "full_source_sites": 128,
+          "minimum_disagreements": 7
+        },
+        {
+          "degree": 1,
+          "full_source_sites": 128,
+          "minimum_disagreements": 3
+        },
+        {
+          "degree": 2,
+          "full_source_sites": 128,
+          "minimum_disagreements": 1
+        },
+        {
+          "degree": 3,
+          "full_source_sites": 128,
+          "minimum_disagreements": 0
+        }
+      ]
+    }
+  ],
+  "method": "deterministic exhaustive finite controls",
+  "shared_and_clamped": [
+    {
+      "actual_clauses_per_seed": 8,
+      "fully_clamped_mutant": {
+        "all_centers": 8,
+        "degree": 2,
+        "failed_seeds_at_center_zero": 8,
+        "failing_centers": [
+          0
+        ]
+      },
+      "literal_occurrences_per_seed": 16,
+      "physical_rows": 4,
+      "seed_dimension": 3,
+      "shared_fixture": [
+        {
+          "all_centers_sum_of_failures": 120,
+          "all_centers_sum_upper_bound": 896,
+          "best_center_failures": 8,
+          "degree": 0,
+          "worst_center_failures": 24
+        },
+        {
+          "all_centers_sum_of_failures": 46,
+          "all_centers_sum_upper_bound": 512,
+          "best_center_failures": 2,
+          "degree": 1,
+          "worst_center_failures": 8
+        },
+        {
+          "all_centers_sum_of_failures": 11,
+          "all_centers_sum_upper_bound": 128,
+          "best_center_failures": 0,
+          "degree": 2,
+          "worst_center_failures": 2
+        },
+        {
+          "all_centers_sum_of_failures": 0,
+          "all_centers_sum_upper_bound": 0,
+          "best_center_failures": 0,
+          "degree": 3,
+          "worst_center_failures": 0
+        }
+      ]
+    },
+    {
+      "actual_clauses_per_seed": 8,
+      "fully_clamped_mutant": {
+        "all_centers": 16,
+        "degree": 3,
+        "failed_seeds_at_center_zero": 16,
+        "failing_centers": [
+          0
+        ]
+      },
+      "literal_occurrences_per_seed": 16,
+      "physical_rows": 4,
+      "seed_dimension": 4,
+      "shared_fixture": [
+        {
+          "all_centers_sum_of_failures": 544,
+          "all_centers_sum_upper_bound": 3840,
+          "best_center_failures": 16,
+          "degree": 0,
+          "worst_center_failures": 64
+        },
+        {
+          "all_centers_sum_of_failures": 228,
+          "all_centers_sum_upper_bound": 2816,
+          "best_center_failures": 0,
+          "degree": 1,
+          "worst_center_failures": 20
+        },
+        {
+          "all_centers_sum_of_failures": 118,
+          "all_centers_sum_upper_bound": 1280,
+          "best_center_failures": 2,
+          "degree": 2,
+          "worst_center_failures": 15
+        },
+        {
+          "all_centers_sum_of_failures": 56,
+          "all_centers_sum_upper_bound": 256,
+          "best_center_failures": 1,
+          "degree": 3,
+          "worst_center_failures": 10
+        },
+        {
+          "all_centers_sum_of_failures": 0,
+          "all_centers_sum_upper_bound": 0,
+          "best_center_failures": 0,
+          "degree": 4,
+          "worst_center_failures": 0
+        }
+      ]
+    },
+    {
+      "actual_clauses_per_seed": 8,
+      "fully_clamped_mutant": {
+        "all_centers": 32,
+        "degree": 4,
+        "failed_seeds_at_center_zero": 32,
+        "failing_centers": [
+          0
+        ]
+      },
+      "literal_occurrences_per_seed": 16,
+      "physical_rows": 4,
+      "seed_dimension": 5,
+      "shared_fixture": [
+        {
+          "all_centers_sum_of_failures": 2016,
+          "all_centers_sum_upper_bound": 15872,
+          "best_center_failures": 32,
+          "degree": 0,
+          "worst_center_failures": 96
+        },
+        {
+          "all_centers_sum_of_failures": 704,
+          "all_centers_sum_upper_bound": 13312,
+          "best_center_failures": 8,
+          "degree": 1,
+          "worst_center_failures": 32
+        },
+        {
+          "all_centers_sum_of_failures": 232,
+          "all_centers_sum_upper_bound": 8192,
+          "best_center_failures": 0,
+          "degree": 2,
+          "worst_center_failures": 20
+        },
+        {
+          "all_centers_sum_of_failures": 140,
+          "all_centers_sum_upper_bound": 3072,
+          "best_center_failures": 0,
+          "degree": 3,
+          "worst_center_failures": 8
+        },
+        {
+          "all_centers_sum_of_failures": 47,
+          "all_centers_sum_upper_bound": 512,
+          "best_center_failures": 0,
+          "degree": 4,
+          "worst_center_failures": 8
+        },
+        {
+          "all_centers_sum_of_failures": 0,
+          "all_centers_sum_upper_bound": 0,
+          "best_center_failures": 0,
+          "degree": 5,
+          "worst_center_failures": 0
+        }
+      ]
+    }
+  ]
+}
