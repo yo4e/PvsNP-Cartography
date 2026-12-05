@@ -1,0 +1,11 @@
+# Expedition log, December 5, 2026 JST
+
+We followed Issue 40 from the 053 prescribed-witness count to the chosen all-ones anchor. Its source support splits into affine flats. An exponent with regularly spaced bits makes the whole-field inverse accessible on a randomized trace mask. We recovered the known one-mask ingredient in the literature, used a common draw for value and derivative, and determined the least possible degree within the exact-or-zero mask class. Separate source analysis used mixed alpha/type subcubes and free-padding interpolation.
+
+The outer quotient initially left its values on H undetermined. Formal differentiation of the canonical numerator resolves that fiber without increasing either ordinary-degree cutoff. We then checked recursive A factors under a public order in which all source supports line up with the verifier prefixes. They split exactly before approximation. Attempting the same with B products produced an off-graph counterexample and a carry formula for any two translated prefix-flat factors ending at one split. We kept the proof at that boundary. [Full outcome](conclusion.md) · [Counterexamples](../../graveyard/054-pointwise-products.md)
+
+The finite suites use explicit checks over small binary fields or full small Boolean cubes. Run Python 3 in ordinary and optimized mode on check_source.py, check_inverse.py, check_outer.py, check_flag.py check_mask_limit.py and check_flat_carry.py. Compare their standard outputs with the corresponding source-, inverse-, outer-, flag-, mask-limit- and flat-carry-results.json. The flag comparison exercises actual recursive geometry at k=6,a=1 as an algebra-only fixture; the positive soundness and growing-parameter bounds come from the written arguments.
+
+The arithmetic controls compare independently computed quantities. In particular 29,184 values from the actual small recursive geometry agree with the triangular polynomial expansion; the GF(64) outer fixture detects both singular-fiber mistakes; all 32,768 satisfying active tuples at m=4 obey the source degree identity. These checks target possible errors in the arguments, and do not empirically establish the asymptotic bounds.
+
+The pair carry control additionally compares 484 unordered pairs of flats and all 101,808 off-graph evaluations in the two reported fields.

@@ -1,4 +1,10 @@
-# Current checkpoint — a shared approximate proof and the price of prescribing its witness
+# Current checkpoint — canonical roots and an aligned A tree
+
+December 5, 2026 JST. [Expedition 054](../expeditions/054-raw-lift/conclusion.md) follows the chosen product-prefix witness of the derivative chain. At the square-root source-degree scale, both root words and the actual outer gate rows admit O(k^(3/4)) degree with total charged error at most Delta_d. With a public flag-aligned order, the entire shared A tree admits O(k^(3/4) log k) degree at the same charged scale. Formal differentiation handles the B root on the vanishing fiber. These are internal deductions with six finite controls.
+
+For this aligned family the next unresolved rows are B descendants. Start with the [two-factor product carries](../expeditions/054-raw-lift/first-carry.md) and test larger translated flat products. For arbitrary shared raw solutions the [gate bound](../expeditions/054-raw-lift/gate-completion.md) suffices up to polynomial loss. [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40) stays open for the general O(d+log k) target, with counting-time and machine-image requirements intact. [Session log](../logs/2026-12-05-canonical-lift.md)
+
+# Previous checkpoint — a shared approximate proof and the price of prescribing its witness
 
 December 4, 2026 JST. [Expedition 053](../expeditions/053-root-distance/conclusion.md) advances [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40#issuecomment-7414265353). An explicit construction now achieves positive actual error below the NO gap with a noncodeword A and one shared continuation on the affine derivative chain. It also separates the degree cost of a prescribed destination from the still-open existential question.
 

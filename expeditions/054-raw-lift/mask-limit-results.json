@@ -1,0 +1,78 @@
+[
+  {
+    "k": 2,
+    "optimum": 1,
+    "exponent": 3,
+    "trace_coefficient": 2,
+    "attaining_support": 3,
+    "all_nonempty_masks_by_degree": {
+      "1": 1,
+      "2": 6
+    }
+  },
+  {
+    "k": 3,
+    "optimum": 2,
+    "exponent": 3,
+    "trace_coefficient": 1,
+    "attaining_support": 4,
+    "all_nonempty_masks_by_degree": {
+      "2": 15,
+      "3": 112
+    }
+  },
+  {
+    "k": 4,
+    "optimum": 2,
+    "exponent": 5,
+    "trace_coefficient": 8,
+    "attaining_support": 10,
+    "all_nonempty_masks_by_degree": {
+      "2": 3,
+      "3": 2044,
+      "4": 30720
+    }
+  },
+  {
+    "k": 5,
+    "optimum": 3,
+    "exponent": 5,
+    "trace_coefficient": 1,
+    "attaining_support": 16
+  },
+  {
+    "k": 6,
+    "optimum": 3,
+    "exponent": 9,
+    "trace_coefficient": 32,
+    "attaining_support": 36
+  },
+  {
+    "k": 7,
+    "optimum": 4,
+    "exponent": 9,
+    "trace_coefficient": 1,
+    "attaining_support": 64
+  },
+  {
+    "k": 8,
+    "optimum": 4,
+    "exponent": 17,
+    "trace_coefficient": 32,
+    "attaining_support": 136
+  },
+  {
+    "k": 9,
+    "optimum": 4,
+    "exponent": 73,
+    "trace_coefficient": 1,
+    "attaining_support": 292
+  },
+  {
+    "k": 10,
+    "optimum": 5,
+    "exponent": 33,
+    "trace_coefficient": 128,
+    "attaining_support": 528
+  }
+]

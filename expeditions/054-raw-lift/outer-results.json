@@ -1,0 +1,1 @@
+{"field_size": 64, "flat_value_derivative_checks": 11, "nonzero_derivative_fallback_flats": 10, "outer_trials": 2123, "satisfying_witnesses": 11, "trials_with_nonzero_outer_failure": 24, "wrong_B_cells_from_omitted_Aprime": 58, "wrong_B_cells_from_zero_fill": 80}

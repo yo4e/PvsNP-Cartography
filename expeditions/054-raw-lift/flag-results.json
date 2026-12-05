@@ -1,0 +1,58 @@
+{
+  "k": 6,
+  "a": 1,
+  "field_bits": 12,
+  "intervals_and_shifts": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      5,
+      3
+    ],
+    [
+      1,
+      4,
+      7
+    ],
+    [
+      2,
+      5,
+      10
+    ],
+    [
+      3,
+      5,
+      21
+    ],
+    [
+      0,
+      2,
+      1
+    ]
+  ],
+  "comparisons_by_shape": {
+    "C": 384,
+    "CC": 1536,
+    "CR": 3072,
+    "R": 768,
+    "RC": 3072,
+    "RR": 1536,
+    "RRC": 6144,
+    "RRR": 12288,
+    "root": 384
+  },
+  "total": 29184,
+  "product_carry_cases_GF8": {
+    "other_fiber": 2048,
+    "repeated": 512,
+    "same_fiber": 1536
+  },
+  "multiplication_control": {
+    "actual": 1,
+    "naive": 0
+  }
+}

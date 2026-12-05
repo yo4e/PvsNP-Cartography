@@ -1,0 +1,132 @@
+{
+  "anchor": {
+    "a": 3,
+    "alpha_bits": 2,
+    "candidate_ANF_degrees": [
+      7,
+      7,
+      0,
+      5,
+      7
+    ],
+    "field_slack_for_arithmetic_fixture": 1,
+    "flat_sizes": [
+      4,
+      2,
+      1
+    ],
+    "full_field_sites": 128,
+    "honest_ANF_degree": 6,
+    "k": 7,
+    "named_shared_draws": [
+      [
+        1,
+        7
+      ],
+      [
+        9,
+        43
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        17,
+        17
+      ],
+      [
+        19,
+        85
+      ]
+    ],
+    "s": 2,
+    "singularities_checked": 7,
+    "source_sites": 64,
+    "type_bits": 4,
+    "whole_field_symbol_disagreements": [
+      58,
+      53,
+      121,
+      85,
+      68
+    ]
+  },
+  "exponents": {
+    "all_spacings_and_rotations_checked": 167401,
+    "k_from": 3,
+    "k_through": 80
+  },
+  "inverse": [
+    {
+      "a": 2,
+      "all_draws": true,
+      "all_single_masks": 8,
+      "base_modulus": 11,
+      "draws_checked": 512,
+      "k": 3,
+      "max_degrees_U_P_in_checked_draws": [
+        3,
+        3
+      ],
+      "misses_per_nonzero_input_if_exhaustive": 64,
+      "s": 3
+    },
+    {
+      "a": 2,
+      "all_draws": true,
+      "all_single_masks": 16,
+      "base_modulus": 19,
+      "draws_checked": 256,
+      "k": 4,
+      "max_degrees_U_P_in_checked_draws": [
+        3,
+        4
+      ],
+      "misses_per_nonzero_input_if_exhaustive": 64,
+      "s": 2
+    },
+    {
+      "a": 3,
+      "all_draws": true,
+      "all_single_masks": 32,
+      "base_modulus": 37,
+      "draws_checked": 1024,
+      "k": 5,
+      "max_degrees_U_P_in_checked_draws": [
+        4,
+        4
+      ],
+      "misses_per_nonzero_input_if_exhaustive": 256,
+      "s": 2
+    },
+    {
+      "a": 2,
+      "all_draws": false,
+      "all_single_masks": 64,
+      "base_modulus": 67,
+      "draws_checked": 3,
+      "k": 6,
+      "max_degrees_U_P_in_checked_draws": [
+        3,
+        3
+      ],
+      "misses_per_nonzero_input_if_exhaustive": null,
+      "s": 2
+    },
+    {
+      "a": 3,
+      "all_draws": false,
+      "all_single_masks": 128,
+      "base_modulus": 131,
+      "draws_checked": 3,
+      "k": 7,
+      "max_degrees_U_P_in_checked_draws": [
+        6,
+        6
+      ],
+      "misses_per_nonzero_input_if_exhaustive": null,
+      "s": 3
+    }
+  ]
+}

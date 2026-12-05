@@ -1,0 +1,196 @@
+[
+  {
+    "base_modulus": 11,
+    "by_flat_sizes": [
+      [
+        1,
+        1,
+        "disjoint_other_fiber",
+        16
+      ],
+      [
+        1,
+        1,
+        "disjoint_same_fiber",
+        12
+      ],
+      [
+        1,
+        1,
+        "equal",
+        8
+      ],
+      [
+        1,
+        2,
+        "disjoint_other_fiber",
+        16
+      ],
+      [
+        1,
+        2,
+        "disjoint_same_fiber",
+        8
+      ],
+      [
+        1,
+        2,
+        "strictly_nested",
+        8
+      ],
+      [
+        2,
+        2,
+        "disjoint_other_fiber",
+        4
+      ],
+      [
+        2,
+        2,
+        "disjoint_same_fiber",
+        2
+      ],
+      [
+        2,
+        2,
+        "equal",
+        4
+      ]
+    ],
+    "field_bits": 3,
+    "off_graph_point_checks": 4368,
+    "pair_counts": {
+      "disjoint_other_fiber": 36,
+      "disjoint_same_fiber": 22,
+      "equal": 12,
+      "strictly_nested": 8
+    },
+    "prefix_flats": 12,
+    "split_bits": 2,
+    "unordered_pairs_with_replacement": 78
+  },
+  {
+    "base_modulus": 19,
+    "by_flat_sizes": [
+      [
+        1,
+        1,
+        "disjoint_other_fiber",
+        64
+      ],
+      [
+        1,
+        1,
+        "disjoint_same_fiber",
+        56
+      ],
+      [
+        1,
+        1,
+        "equal",
+        16
+      ],
+      [
+        1,
+        2,
+        "disjoint_other_fiber",
+        64
+      ],
+      [
+        1,
+        2,
+        "disjoint_same_fiber",
+        48
+      ],
+      [
+        1,
+        2,
+        "strictly_nested",
+        16
+      ],
+      [
+        1,
+        4,
+        "disjoint_other_fiber",
+        32
+      ],
+      [
+        1,
+        4,
+        "disjoint_same_fiber",
+        16
+      ],
+      [
+        1,
+        4,
+        "strictly_nested",
+        16
+      ],
+      [
+        2,
+        2,
+        "disjoint_other_fiber",
+        16
+      ],
+      [
+        2,
+        2,
+        "disjoint_same_fiber",
+        12
+      ],
+      [
+        2,
+        2,
+        "equal",
+        8
+      ],
+      [
+        2,
+        4,
+        "disjoint_other_fiber",
+        16
+      ],
+      [
+        2,
+        4,
+        "disjoint_same_fiber",
+        8
+      ],
+      [
+        2,
+        4,
+        "strictly_nested",
+        8
+      ],
+      [
+        4,
+        4,
+        "disjoint_other_fiber",
+        4
+      ],
+      [
+        4,
+        4,
+        "disjoint_same_fiber",
+        2
+      ],
+      [
+        4,
+        4,
+        "equal",
+        4
+      ]
+    ],
+    "field_bits": 4,
+    "off_graph_point_checks": 97440,
+    "pair_counts": {
+      "disjoint_other_fiber": 196,
+      "disjoint_same_fiber": 142,
+      "equal": 28,
+      "strictly_nested": 40
+    },
+    "prefix_flats": 28,
+    "split_bits": 3,
+    "unordered_pairs_with_replacement": 406
+  }
+]

@@ -1,0 +1,7 @@
+# Failed shortcuts for the canonical chain continuation
+
+1. **Set the quotient to zero on the vanishing fiber.** The outer residual cannot see B where Z_H vanishes. Its RS tree still sees those cells. In the GF(64) fixture zero fill gets 80 honest B cells wrong across eleven satisfying assignments. Dropping translated formal derivatives gets 58 wrong. The repaired predictor evaluates Q'/Z'_H on the singular fiber. [Outer calculation](../expeditions/054-raw-lift/outer-lift.md)
+2. **Carry products through a rectangle by multiplying child values.** With q=X²+X the two factors X both lift to X, while X² lifts to Y+X. At (0,1) the naive answer is 0 and the required one is 1. The split works for an aligned consecutive block because its X factor already fits below the cutoff. The same justification fails for products of such blocks. Exact carry formulas survive for two aligned flat factors. [Rectangle calculations](../expeditions/054-raw-lift/first-carry.md)
+3. **Omit the reciprocal's fallback or keep drawing the same mask.** At a denominator zero, the normalized flat quotient is one. Setting it to zero destroys the source value. Repeating a single trace bit has the same miss probability as reading it once. Independent masks within an amplification draw and the known removable value fix these two failures. [Exact controls](../expeditions/054-raw-lift/check_inverse.py)
+
+These counterexamples constrain the indicated constructions. Issue 40 permits freely choosing the decoded witness and the raw tuple.

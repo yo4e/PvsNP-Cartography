@@ -169,6 +169,8 @@ The most valuable file in a research session may be the one explaining why the i
 
 ## Research documents
 
+- [Expedition 054](expeditions/054-raw-lift/conclusion.md) approximates both roots of a chosen chain witness at sublinear degree and carries its entire A tree for an aligned public order.
+
 - [Expedition 053](expeditions/053-root-distance/conclusion.md) constructs a full approximate proof and determines the leading degree cost for prescribing a nearest decoded witness on an explicit chain.
 
 - [Expedition 052](expeditions/052-noncanonical-repair/conclusion.md) gives an all-witness source family forcing a necessary degree factor three for robust lifts, an affine-chain obstruction to exact repair, and an exact Horn/dual-Horn quotient.
@@ -228,7 +230,7 @@ The most valuable file in a research session may be the one explaining why the i
 
 ## Status
 
-The December 4 [research checkpoint](docs/CURRENT_STATUS.md) constructs one shared approximate proof with a genuinely noncodeword root on a structured derivative chain. For an explicitly specified nearest decoded witness, the worst necessary degree is asymptotic to half the seed length. The minimum over freely chosen witnesses is still open at O(d+log k). [Proof and limits](expeditions/053-root-distance/conclusion.md) · [Verified execution](expeditions/053-root-distance/execution-evidence.md) · [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40#issuecomment-7414265353).
+The December 5 [checkpoint](docs/CURRENT_STATUS.md) gives a sublinear-degree approximation for both roots and the outer clauses of the canonical derivative-chain witness. An aligned public direction order extends the bound through every A-tree raw row. The B descendants and the full low-degree converse remain open. [Proofs and scope](expeditions/054-raw-lift/conclusion.md) · [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40)
 
 ### Previous compiler checkpoint
 
