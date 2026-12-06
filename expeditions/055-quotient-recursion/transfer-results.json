@@ -1,0 +1,14 @@
+{
+  "segments": {
+    "degree_and_width_checks": 160,
+    "empty_segments_with_propagated_carry": 4,
+    "exact_coefficient_evaluations": 8960,
+    "mask_evaluations": 35840,
+    "observed_faults": 9733,
+    "pole_evaluations": 560
+  },
+  "top_floor": {
+    "off_and_on_graph_comparisons": 180,
+    "unshifted_top_mutant_detected": 142
+  }
+}

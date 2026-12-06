@@ -1,0 +1,78 @@
+[
+  {
+    "A_degree": 15,
+    "B_degree": 40,
+    "RS_rate_exponent": 1,
+    "active_clause_types": 5,
+    "aliases": {
+      "parent-copy": 1280,
+      "rectangle": 1280
+    },
+    "all_shapes_tags_offsets_seeds": true,
+    "alpha_bits": 1,
+    "arithmetic_only_field_margin": 3,
+    "by_site_type": {
+      "internal": 1280,
+      "leaf": 10752
+    },
+    "compared_unique_digit_vectors": 1408,
+    "evaluations_by_shape": {
+      "C": 128,
+      "CC": 512,
+      "CR": 256,
+      "CRC": 1024,
+      "CRR": 2048,
+      "R": 256,
+      "RC": 1024,
+      "RR": 512,
+      "RRC": 2048,
+      "RRR": 4096,
+      "root": 128
+    },
+    "field_bits": 7,
+    "padding_clause_types": 3,
+    "site_visits": 12032,
+    "tower_bits": 14,
+    "type_bits": 3
+  },
+  {
+    "A_degree": 63,
+    "B_degree": 182,
+    "RS_rate_exponent": 1,
+    "active_clause_types": 9,
+    "aliases": {
+      "parent-copy": 6656,
+      "rectangle": 6656
+    },
+    "all_shapes_tags_offsets_seeds": true,
+    "alpha_bits": 2,
+    "arithmetic_only_field_margin": 3,
+    "by_site_type": {
+      "internal": 6656,
+      "leaf": 55296
+    },
+    "compared_unique_digit_vectors": 7168,
+    "evaluations_by_shape": {
+      "C": 512,
+      "CC": 512,
+      "CCC": 2048,
+      "CCR": 4096,
+      "CR": 1024,
+      "CRC": 4096,
+      "CRR": 8192,
+      "R": 1024,
+      "RC": 1024,
+      "RCC": 4096,
+      "RCR": 8192,
+      "RR": 2048,
+      "RRC": 8192,
+      "RRR": 16384,
+      "root": 512
+    },
+    "field_bits": 9,
+    "padding_clause_types": 7,
+    "site_visits": 61952,
+    "tower_bits": 18,
+    "type_bits": 4
+  }
+]

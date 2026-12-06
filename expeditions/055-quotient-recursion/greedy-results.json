@@ -1,0 +1,103 @@
+[
+  {
+    "field_bits": 5,
+    "seed_bits": 6,
+    "spacing": 2,
+    "small_field_size": 16,
+    "pair_multiset": 256,
+    "distinct_coefficients": 30,
+    "minimum_detecting_pairs": 96,
+    "nonzero_targets": 31,
+    "opportunity_fiber_ranks": [
+      5,
+      5,
+      2,
+      2,
+      3,
+      0,
+      0
+    ],
+    "poles_per_opportunity": [
+      6,
+      6,
+      32,
+      16,
+      8,
+      0,
+      64
+    ],
+    "weighted_poles": 566,
+    "weighted_initial_nonpoles": 1290,
+    "greedy_rounds": [
+      {
+        "c": 29,
+        "before": 1290,
+        "after": 386
+      },
+      {
+        "c": 7,
+        "before": 386,
+        "after": 114
+      },
+      {
+        "c": 9,
+        "before": 114,
+        "after": 0
+      }
+    ],
+    "all_candidate_opportunity_scores_checked": 630
+  },
+  {
+    "field_bits": 7,
+    "seed_bits": 6,
+    "spacing": 3,
+    "small_field_size": 16,
+    "pair_multiset": 256,
+    "distinct_coefficients": 48,
+    "minimum_detecting_pairs": 80,
+    "nonzero_targets": 127,
+    "opportunity_fiber_ranks": [
+      6,
+      6,
+      2,
+      2,
+      3,
+      0,
+      0
+    ],
+    "poles_per_opportunity": [
+      3,
+      3,
+      32,
+      16,
+      8,
+      0,
+      64
+    ],
+    "weighted_poles": 539,
+    "weighted_initial_nonpoles": 1317,
+    "greedy_rounds": [
+      {
+        "c": 18,
+        "before": 1317,
+        "after": 387
+      },
+      {
+        "c": 45,
+        "before": 387,
+        "after": 90
+      },
+      {
+        "c": 24,
+        "before": 90,
+        "after": 18
+      },
+      {
+        "c": 71,
+        "before": 18,
+        "after": 0
+      }
+    ],
+    "all_candidate_opportunity_scores_checked": 1344
+  }
+]

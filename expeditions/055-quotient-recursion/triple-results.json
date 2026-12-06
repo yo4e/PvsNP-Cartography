@@ -1,0 +1,89 @@
+[
+  {
+    "field_bits": 3,
+    "split_bits": 2,
+    "flat_triples": 364,
+    "exact_coefficient_checks": 1092,
+    "poles_evaluated": 1152,
+    "visits_by_pole_order": {
+      "1": 880,
+      "2": 240,
+      "3": 32
+    },
+    "distinct_flats_and_max_pole": [
+      [
+        1,
+        3,
+        12
+      ],
+      [
+        2,
+        2,
+        116
+      ],
+      [
+        2,
+        3,
+        16
+      ],
+      [
+        3,
+        1,
+        144
+      ],
+      [
+        3,
+        2,
+        76
+      ]
+    ],
+    "arbitrary_numerator_remainders": 364,
+    "off_graph_points_covered_by_polynomial_identities": 20384
+  },
+  {
+    "field_bits": 4,
+    "split_bits": 3,
+    "flat_triples": 4060,
+    "exact_coefficient_checks": 12180,
+    "poles_evaluated": 18160,
+    "visits_by_pole_order": {
+      "1": 15600,
+      "2": 2400,
+      "3": 160
+    },
+    "distinct_flats_and_max_pole": [
+      [
+        1,
+        3,
+        28
+      ],
+      [
+        2,
+        2,
+        676
+      ],
+      [
+        2,
+        3,
+        80
+      ],
+      [
+        3,
+        1,
+        2320
+      ],
+      [
+        3,
+        2,
+        940
+      ],
+      [
+        3,
+        3,
+        16
+      ]
+    ],
+    "arbitrary_numerator_remainders": 4060,
+    "off_graph_points_covered_by_polynomial_identities": 974400
+  }
+]

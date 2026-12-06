@@ -1,4 +1,10 @@
-# Current checkpoint — canonical roots and an aligned A tree
+# Current checkpoint — full aligned-chain tuple and the cost of witness choice
+
+December 6 approval, completed December 7, 2026 JST. [Expedition 055](../expeditions/055-quotient-recursion/conclusion.md) supplies the B descendants and completes the shared proof tuple on the aligned derivative chain. At the square-root source scale, one prescribed nearest witness admits O(k^(3/4) log k) degree at the Delta_d raw failure allowance, with canonical decoding. For that same source guess and budget, the worst prescribed nearest witness costs (1/2+o(1))k by 053. The construction groups cubic products and selector division into five carry states. It also permits [deterministic mask selection](../expeditions/055-quotient-recursion/derandomization.md) for this explicit family.
+
+[Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40) remains open for O(d+log k) degree and for general structured instances. The next experiment is to bound the degree of whole-symbol inversion at the high success probability required here, or find a lower-cost full construction. Machine-image realization remains separate. [Finite review](../expeditions/055-quotient-recursion/log.md) · [Research log](../logs/2026-12-07-quotient-recursion.md)
+
+# Previous checkpoint — canonical roots and an aligned A tree
 
 December 5, 2026 JST. [Expedition 054](../expeditions/054-raw-lift/conclusion.md) follows the chosen product-prefix witness of the derivative chain. At the square-root source-degree scale, both root words and the actual outer gate rows admit O(k^(3/4)) degree with total charged error at most Delta_d. With a public flag-aligned order, the entire shared A tree admits O(k^(3/4) log k) degree at the same charged scale. Formal differentiation handles the B root on the vanishing fiber. These are internal deductions with six finite controls.
 

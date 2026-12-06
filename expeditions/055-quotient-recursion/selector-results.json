@@ -1,0 +1,44 @@
+{
+  "cases": [
+    {
+      "B_degree": 40,
+      "Q_degree": 72,
+      "m": 1,
+      "nonzero_parity_residue_corrections": 2,
+      "padding": 3,
+      "parity": 4,
+      "range_B_degree": 14,
+      "selector_count": 9,
+      "source_size": 16,
+      "unit": 1,
+      "wrong_sign_nondivisible": 2
+    },
+    {
+      "B_degree": 182,
+      "Q_degree": 310,
+      "m": 2,
+      "nonzero_parity_residue_corrections": 6,
+      "padding": 7,
+      "parity": 8,
+      "range_B_degree": 62,
+      "selector_count": 17,
+      "source_size": 64,
+      "unit": 1,
+      "wrong_sign_nondivisible": 5
+    },
+    {
+      "B_degree": 370,
+      "Q_degree": 626,
+      "m": 3,
+      "nonzero_parity_residue_corrections": 10,
+      "padding": 3,
+      "parity": 12,
+      "range_B_degree": 126,
+      "selector_count": 17,
+      "source_size": 128,
+      "unit": 1,
+      "wrong_sign_nondivisible": 8
+    }
+  ],
+  "field_bits": 8
+}

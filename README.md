@@ -169,6 +169,8 @@ The most valuable file in a research session may be the one explaining why the i
 
 ## Research documents
 
+- [Expedition 055](expeditions/055-quotient-recursion/conclusion.md) completes both shared recursive trees at sublinear degree for one aligned chain witness and gives a deterministic way to choose its approximation.
+
 - [Expedition 054](expeditions/054-raw-lift/conclusion.md) approximates both roots of a chosen chain witness at sublinear degree and carries its entire A tree for an aligned public order.
 
 - [Expedition 053](expeditions/053-root-distance/conclusion.md) constructs a full approximate proof and determines the leading degree cost for prescribing a nearest decoded witness on an explicit chain.
@@ -230,7 +232,7 @@ The most valuable file in a research session may be the one explaining why the i
 
 ## Status
 
-The December 5 [checkpoint](docs/CURRENT_STATUS.md) gives a sublinear-degree approximation for both roots and the outer clauses of the canonical derivative-chain witness. An aligned public direction order extends the bound through every A-tree raw row. The B descendants and the full low-degree converse remain open. [Proofs and scope](expeditions/054-raw-lift/conclusion.md) · [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40)
+The [December 7 checkpoint](docs/CURRENT_STATUS.md) gives a complete shared approximate proof of degree O(k^(3/4) log k) for a selected witness of the flag-aligned chain. It separates the cost of choosing a nearest witness from the cost of prescribing the worst one on the same instance. The general O(d+log k) converse remains open. [Result and limits](expeditions/055-quotient-recursion/conclusion.md) · [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40)
 
 ### Previous compiler checkpoint
 
