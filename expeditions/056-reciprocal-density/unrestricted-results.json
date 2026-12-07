@@ -1,0 +1,26 @@
+[
+  {
+    "n": 2,
+    "pinned_endpoint_misses": 3,
+    "off_zero_cosets_checked": 0,
+    "exhaustive_words": 4,
+    "exhaustive_minimum": 3
+  },
+  {
+    "n": 3,
+    "pinned_endpoint_misses": 4,
+    "off_zero_cosets_checked": 7,
+    "exhaustive_words": 4096,
+    "exhaustive_minimum": 4
+  },
+  {
+    "n": 4,
+    "pinned_endpoint_misses": 5,
+    "off_zero_cosets_checked": 120
+  },
+  {
+    "n": 5,
+    "pinned_endpoint_misses": 6,
+    "off_zero_cosets_checked": 1581
+  }
+]

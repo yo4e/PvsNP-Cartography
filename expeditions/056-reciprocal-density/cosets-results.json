@@ -1,0 +1,33 @@
+{
+  "all_two_coset_caps_checked": {
+    "2": 0,
+    "3": 0,
+    "4": 12,
+    "5": 0,
+    "6": 144
+  },
+  "GF256": {
+    "modulus": 283,
+    "second_coset_representative": 7,
+    "coefficients": [
+      31,
+      30
+    ],
+    "joint_degrees": [
+      6,
+      6
+    ],
+    "misses": [
+      1,
+      7,
+      12,
+      36,
+      61,
+      80,
+      171,
+      176,
+      181,
+      237
+    ]
+  }
+}

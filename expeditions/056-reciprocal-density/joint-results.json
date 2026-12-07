@@ -1,0 +1,64 @@
+{
+  "distance_tables": [
+    {
+      "field_bits": 2,
+      "pinned_min_misses_by_cap_inverse_and_joint": [
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "direct_linear_pairs_checked": 64
+    },
+    {
+      "field_bits": 3,
+      "pinned_min_misses_by_cap_inverse_and_joint": [
+        [
+          7,
+          7
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "direct_linear_pairs_checked": 4096
+    },
+    {
+      "field_bits": 4,
+      "pinned_min_misses_by_cap_inverse_and_joint": [
+        [
+          15,
+          15
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "direct_linear_pairs_checked": 1048576
+    }
+  ],
+  "single_coset_caps": {
+    "2": 4,
+    "3": 16,
+    "4": 72,
+    "5": 128
+  }
+}

@@ -1,4 +1,10 @@
-# Current checkpoint — full aligned-chain tuple and the cost of witness choice
+# Current checkpoint — reciprocal density and freedom at wrong addresses
+
+December 7 approval, completed December 8, 2026 JST. On k-bit fields, a polynomial returning either the true inverse or zero with at most a 2^(-s) fraction of nonzero misses needs degree at least s−3+ceil(2√(k−s+1)). At first nonzero degree in square and consecutive-product dimensions its best success fraction tends to one half. Varying trace-mask spacings yields a constructive leading constant √2 in place of 2 in the O(√(ks)) degree certificate. [Expedition 056](../expeditions/056-reciprocal-density/conclusion.md)
+
+At k=9,D=7, requiring erasures costs 13 failures out of 511 nonzero inputs; a general approximate inverse and zero flag together need exactly 10. A pinned unrestricted reciprocal yields a zero flag at one extra degree without enlarging the failure set. The [two-coset test](../expeditions/056-reciprocal-density/two-cosets.md) produces a degree-six GF(256) pair with ten misses, beating the erasure lower bound of eleven. Test small unions at intermediate degrees next. The full 055 bound, the general O(d+log k) converse and the machine-image question keep their previous status. [Joint criterion](../expeditions/056-reciprocal-density/joint.md) · [Execution notes](../expeditions/056-reciprocal-density/log.md) · [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40)
+
+# Previous checkpoint — full aligned-chain tuple and the cost of witness choice
 
 December 6 approval, completed December 7, 2026 JST. [Expedition 055](../expeditions/055-quotient-recursion/conclusion.md) supplies the B descendants and completes the shared proof tuple on the aligned derivative chain. At the square-root source scale, one prescribed nearest witness admits O(k^(3/4) log k) degree at the Delta_d raw failure allowance, with canonical decoding. For that same source guess and budget, the worst prescribed nearest witness costs (1/2+o(1))k by 053. The construction groups cubic products and selector division into five carry states. It also permits [deterministic mask selection](../expeditions/055-quotient-recursion/derandomization.md) for this explicit family.
 

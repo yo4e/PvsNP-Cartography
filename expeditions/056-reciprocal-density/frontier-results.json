@@ -1,0 +1,441 @@
+{
+  "fixtures": {
+    "2": [
+      7,
+      2
+    ],
+    "3": [
+      11,
+      2
+    ],
+    "4": [
+      19,
+      2
+    ],
+    "5": [
+      37,
+      2
+    ],
+    "6": [
+      67,
+      2
+    ],
+    "7": [
+      131,
+      2
+    ],
+    "8": [
+      283,
+      3
+    ],
+    "9": [
+      515,
+      7
+    ],
+    "10": [
+      1033,
+      2
+    ],
+    "11": [
+      2053,
+      2
+    ],
+    "12": [
+      4105,
+      3
+    ],
+    "15": [
+      32771,
+      2
+    ],
+    "16": [
+      65579,
+      3
+    ]
+  },
+  "exact_coset_profiles": [
+    {
+      "k": 4,
+      "degree_cap": 2,
+      "orbit_leaders_and_sizes": [
+        [
+          5,
+          2
+        ]
+      ],
+      "dimension": 2,
+      "common_period": 3,
+      "normalized_orbit": null,
+      "mask_words_accounted_including_zero": 4,
+      "representatives_enumerated": 4,
+      "best_support": 10,
+      "minimum_misses_on_nonzero": 5,
+      "number_of_maximizers": 3,
+      "winner_actual_degree": 2,
+      "period_support_sha256": "67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6"
+    },
+    {
+      "k": 5,
+      "degree_cap": 3,
+      "orbit_leaders_and_sizes": [
+        [
+          5,
+          5
+        ],
+        [
+          11,
+          5
+        ]
+      ],
+      "dimension": 10,
+      "common_period": 31,
+      "normalized_orbit": 5,
+      "mask_words_accounted_including_zero": 1024,
+      "representatives_enumerated": 64,
+      "best_support": 20,
+      "minimum_misses_on_nonzero": 11,
+      "number_of_maximizers": 155,
+      "winner_actual_degree": 3,
+      "period_support_sha256": "977c071ce0f16cf34f860d46e038f6485c90ddcf15a4d7f3b71587dfe80164cf"
+    },
+    {
+      "k": 6,
+      "degree_cap": 3,
+      "orbit_leaders_and_sizes": [
+        [
+          9,
+          3
+        ],
+        [
+          21,
+          2
+        ]
+      ],
+      "dimension": 5,
+      "common_period": 21,
+      "normalized_orbit": null,
+      "mask_words_accounted_including_zero": 32,
+      "representatives_enumerated": 32,
+      "best_support": 42,
+      "minimum_misses_on_nonzero": 21,
+      "number_of_maximizers": 3,
+      "winner_actual_degree": 3,
+      "period_support_sha256": "3421a5ebbf1b1bf980d12fa61c7c952a9192868ef9f43f310f19ead1c49aa1e1"
+    },
+    {
+      "k": 7,
+      "degree_cap": 4,
+      "orbit_leaders_and_sizes": [
+        [
+          9,
+          7
+        ],
+        [
+          19,
+          7
+        ],
+        [
+          21,
+          7
+        ],
+        [
+          43,
+          7
+        ]
+      ],
+      "dimension": 28,
+      "common_period": 127,
+      "normalized_orbit": 9,
+      "mask_words_accounted_including_zero": 268435456,
+      "representatives_enumerated": 4194304,
+      "best_support": 92,
+      "minimum_misses_on_nonzero": 35,
+      "number_of_maximizers": 889,
+      "winner_actual_degree": 4,
+      "period_support_sha256": "e4cd39b840391ad0ecd0936081c7e42242254ac019cd7286ad51e121151dc273"
+    },
+    {
+      "k": 8,
+      "degree_cap": 4,
+      "orbit_leaders_and_sizes": [
+        [
+          17,
+          4
+        ],
+        [
+          37,
+          8
+        ],
+        [
+          85,
+          2
+        ]
+      ],
+      "dimension": 14,
+      "common_period": 255,
+      "normalized_orbit": 37,
+      "mask_words_accounted_including_zero": 16384,
+      "representatives_enumerated": 128,
+      "best_support": 170,
+      "minimum_misses_on_nonzero": 85,
+      "number_of_maximizers": 18,
+      "winner_actual_degree": 4,
+      "period_support_sha256": "4554894ca6b01411edd4764d90054cd871c8f0378e468325015ed32fd4ff2183"
+    },
+    {
+      "k": 9,
+      "degree_cap": 4,
+      "orbit_leaders_and_sizes": [
+        [
+          73,
+          3
+        ]
+      ],
+      "dimension": 3,
+      "common_period": 7,
+      "normalized_orbit": null,
+      "mask_words_accounted_including_zero": 8,
+      "representatives_enumerated": 8,
+      "best_support": 292,
+      "minimum_misses_on_nonzero": 219,
+      "number_of_maximizers": 7,
+      "winner_actual_degree": 4,
+      "period_support_sha256": "8f11b05da785e43e713d03774c6bd3405d99cd3024af334ffd68db663aa37034"
+    },
+    {
+      "k": 11,
+      "degree_cap": 5,
+      "orbit_leaders_and_sizes": [
+        [
+          137,
+          11
+        ],
+        [
+          293,
+          11
+        ]
+      ],
+      "dimension": 22,
+      "common_period": 2047,
+      "normalized_orbit": 137,
+      "mask_words_accounted_including_zero": 4194304,
+      "representatives_enumerated": 4096,
+      "best_support": 1088,
+      "minimum_misses_on_nonzero": 959,
+      "number_of_maximizers": 22517,
+      "winner_actual_degree": 5,
+      "period_support_sha256": "aa73a44e0b08d695874d8283b60f0f5f060688a927c54f48603d0a7fc7ab1ef5"
+    },
+    {
+      "k": 12,
+      "degree_cap": 5,
+      "orbit_leaders_and_sizes": [
+        [
+          273,
+          4
+        ],
+        [
+          585,
+          3
+        ]
+      ],
+      "dimension": 7,
+      "common_period": 105,
+      "normalized_orbit": null,
+      "mask_words_accounted_including_zero": 128,
+      "representatives_enumerated": 128,
+      "best_support": 2340,
+      "minimum_misses_on_nonzero": 1755,
+      "number_of_maximizers": 7,
+      "winner_actual_degree": 5,
+      "period_support_sha256": "b8451f05e4c45a967eb6aaf29ea826c056c8ad3c25c4b6863eac21ec20ab7b73"
+    },
+    {
+      "k": 15,
+      "degree_cap": 6,
+      "orbit_leaders_and_sizes": [
+        [
+          1057,
+          5
+        ],
+        [
+          2185,
+          15
+        ],
+        [
+          4681,
+          3
+        ]
+      ],
+      "dimension": 23,
+      "common_period": 32767,
+      "normalized_orbit": 2185,
+      "mask_words_accounted_including_zero": 8388608,
+      "representatives_enumerated": 512,
+      "best_support": 18724,
+      "minimum_misses_on_nonzero": 14043,
+      "number_of_maximizers": 7,
+      "winner_actual_degree": 6,
+      "period_support_sha256": "4cb6ce160b2b0e14bf8f7694588aa6a446858b033675c3b527d54c6d03215d97"
+    },
+    {
+      "k": 16,
+      "degree_cap": 6,
+      "orbit_leaders_and_sizes": [
+        [
+          4369,
+          4
+        ]
+      ],
+      "dimension": 4,
+      "common_period": 15,
+      "normalized_orbit": null,
+      "mask_words_accounted_including_zero": 16,
+      "representatives_enumerated": 16,
+      "best_support": 34952,
+      "minimum_misses_on_nonzero": 30583,
+      "number_of_maximizers": 15,
+      "winner_actual_degree": 6,
+      "period_support_sha256": "3a8d0cd6d8a449d2b199b9589e0a6bd7bc72a640a2c6634c37f83809a8423add"
+    }
+  ],
+  "all_raw_mask_checks": [
+    {
+      "k": 2,
+      "raw_masks": 8,
+      "minimum_misses_by_degree_0_to_k": [
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "k": 3,
+      "raw_masks": 128,
+      "minimum_misses_by_degree_0_to_k": [
+        7,
+        7,
+        0,
+        0
+      ]
+    },
+    {
+      "k": 4,
+      "raw_masks": 32768,
+      "minimum_misses_by_degree_0_to_k": [
+        15,
+        15,
+        5,
+        0,
+        0
+      ]
+    }
+  ],
+  "endpoint_attainments": [
+    {
+      "k": 4,
+      "degree": 2,
+      "missing_nonzero_elements": [
+        1,
+        8,
+        10,
+        12,
+        15
+      ],
+      "count": 5,
+      "trace_frame_inputs_verified": 16
+    },
+    {
+      "k": 6,
+      "degree": 4,
+      "missing_nonzero_elements": [
+        1,
+        6,
+        11,
+        20,
+        26,
+        28,
+        31,
+        58,
+        59
+      ],
+      "count": 9,
+      "trace_frame_inputs_verified": 64
+    },
+    {
+      "k": 10,
+      "degree": 8,
+      "missing_nonzero_elements": [
+        1,
+        138,
+        212,
+        420,
+        459,
+        487,
+        495,
+        680,
+        689,
+        713,
+        744
+      ],
+      "count": 11,
+      "trace_frame_inputs_verified": 1024
+    },
+    {
+      "k": 8,
+      "degree": 6,
+      "missing_nonzero_elements": [
+        1,
+        6,
+        25,
+        51,
+        63,
+        72,
+        91,
+        108,
+        123,
+        157,
+        167,
+        220,
+        240
+      ],
+      "count": 13,
+      "trace_frame_inputs_verified": 256
+    },
+    {
+      "k": 9,
+      "degree": 7,
+      "missing_nonzero_elements": [
+        1,
+        2,
+        219,
+        257,
+        258,
+        259,
+        271,
+        278,
+        287,
+        340,
+        418,
+        478,
+        502
+      ],
+      "count": 13,
+      "trace_frame_inputs_verified": 512
+    }
+  ],
+  "excluded_even_cliques": [
+    {
+      "k": 6,
+      "neighbors_of_one": 14,
+      "search_nodes": 10,
+      "clique_exists": false
+    },
+    {
+      "k": 8,
+      "neighbors_of_one": 72,
+      "search_nodes": 485,
+      "clique_exists": false
+    }
+  ]
+}

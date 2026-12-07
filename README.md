@@ -169,6 +169,8 @@ The most valuable file in a research session may be the one explaining why the i
 
 ## Research documents
 
+- [Expedition 056](expeditions/056-reciprocal-density/conclusion.md) bounds the degree cost of high-success reciprocal masks and determines when allowing other wrong outputs saves errors.
+
 - [Expedition 055](expeditions/055-quotient-recursion/conclusion.md) completes both shared recursive trees at sublinear degree for one aligned chain witness and gives a deterministic way to choose its approximation.
 
 - [Expedition 054](expeditions/054-raw-lift/conclusion.md) approximates both roots of a chosen chain witness at sublinear degree and carries its entire A tree for an aligned public order.
@@ -232,7 +234,7 @@ The most valuable file in a research session may be the one explaining why the i
 
 ## Status
 
-The [December 7 checkpoint](docs/CURRENT_STATUS.md) gives a complete shared approximate proof of degree O(k^(3/4) log k) for a selected witness of the flag-aligned chain. It separates the cost of choosing a nearest witness from the cost of prescribing the worst one on the same instance. The general O(d+log k) converse remains open. [Result and limits](expeditions/055-quotient-recursion/conclusion.md) · [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40)
+The [December 8 checkpoint](docs/CURRENT_STATUS.md) gives a precision-dependent lower bound on exact-or-zero reciprocals and a smaller constant in their degree upper bound. In GF(512) at degree seven, requiring erasures costs 13 misses while an unrestricted inverse and zero flag need only 10. The full aligned-chain proof from 055 still has degree O(k^(3/4) log k). [Derivation and limits](expeditions/056-reciprocal-density/conclusion.md) · [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40)
 
 ### Previous compiler checkpoint
 
