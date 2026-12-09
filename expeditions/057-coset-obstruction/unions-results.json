@@ -1,0 +1,1377 @@
+{
+  "exact_censuses": [
+    {
+      "k": 6,
+      "D": 3,
+      "L": 9,
+      "Q": 7,
+      "modulus": 67,
+      "generator": 2,
+      "J0": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "J1": [
+        0,
+        1
+      ],
+      "census": [
+        {
+          "t": 1,
+          "normalized_supports": 1,
+          "inverse_feasible": 0,
+          "flag_feasible": 0,
+          "joint_feasible": 0,
+          "erasure": 0
+        },
+        {
+          "t": 2,
+          "normalized_supports": 6,
+          "inverse_feasible": 6,
+          "flag_feasible": 0,
+          "joint_feasible": 0,
+          "erasure": 0
+        },
+        {
+          "t": 3,
+          "normalized_supports": 15,
+          "inverse_feasible": 15,
+          "flag_feasible": 3,
+          "joint_feasible": 3,
+          "erasure": 3
+        },
+        {
+          "t": 4,
+          "normalized_supports": 20,
+          "inverse_feasible": 20,
+          "flag_feasible": 16,
+          "joint_feasible": 16,
+          "erasure": 0
+        },
+        {
+          "t": 5,
+          "normalized_supports": 15,
+          "inverse_feasible": 15,
+          "flag_feasible": 15,
+          "joint_feasible": 15,
+          "erasure": 0
+        }
+      ],
+      "joint_optimum": {
+        "coset_indices": [
+          0,
+          1,
+          5
+        ],
+        "inverse_corrections": [
+          14,
+          15,
+          0
+        ],
+        "flag_corrections": [
+          1,
+          1,
+          1
+        ],
+        "actual_degrees": [
+          3,
+          2
+        ],
+        "joint_nonzero_misses": 27
+      },
+      "inverse_feasible_flag_impossible": {
+        "coset_indices": [
+          0,
+          1
+        ],
+        "inverse_corrections": [
+          14,
+          15
+        ],
+        "inverse_actual_degree": 3,
+        "inverse_nonzero_misses": 18
+      },
+      "erasure_optimum": {
+        "binary_dimension": 3,
+        "mask_count": 8,
+        "orbit_leaders_and_sizes": [
+          [
+            9,
+            3
+          ]
+        ],
+        "minimum_cosets": 3,
+        "minimum_nonzero_misses": 27,
+        "maximizer_count": 7,
+        "witness": {
+          "coset_indices": [
+            0,
+            2,
+            3
+          ],
+          "inverse_corrections": [
+            1,
+            1,
+            1
+          ],
+          "flag_corrections": [
+            1,
+            1,
+            1
+          ],
+          "actual_degrees": [
+            3,
+            2
+          ],
+          "joint_nonzero_misses": 27
+        }
+      }
+    },
+    {
+      "k": 8,
+      "D": 4,
+      "L": 17,
+      "Q": 15,
+      "modulus": 283,
+      "generator": 3,
+      "J0": [
+        0,
+        1,
+        2,
+        4,
+        8
+      ],
+      "J1": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        8
+      ],
+      "census": [
+        {
+          "t": 1,
+          "normalized_supports": 1,
+          "inverse_feasible": 0,
+          "flag_feasible": 0,
+          "joint_feasible": 0,
+          "erasure": 0
+        },
+        {
+          "t": 2,
+          "normalized_supports": 14,
+          "inverse_feasible": 0,
+          "flag_feasible": 0,
+          "joint_feasible": 0,
+          "erasure": 0
+        },
+        {
+          "t": 3,
+          "normalized_supports": 91,
+          "inverse_feasible": 0,
+          "flag_feasible": 7,
+          "joint_feasible": 0,
+          "erasure": 0
+        },
+        {
+          "t": 4,
+          "normalized_supports": 364,
+          "inverse_feasible": 0,
+          "flag_feasible": 112,
+          "joint_feasible": 0,
+          "erasure": 0
+        },
+        {
+          "t": 5,
+          "normalized_supports": 1001,
+          "inverse_feasible": 111,
+          "flag_feasible": 721,
+          "joint_feasible": 111,
+          "erasure": 6
+        }
+      ],
+      "joint_optimum": {
+        "coset_indices": [
+          0,
+          1,
+          2,
+          4,
+          5
+        ],
+        "inverse_corrections": [
+          224,
+          1,
+          225,
+          224,
+          225
+        ],
+        "flag_corrections": [
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "actual_degrees": [
+          4,
+          4
+        ],
+        "joint_nonzero_misses": 85
+      },
+      "inverse_feasible_flag_impossible": null,
+      "erasure_optimum": {
+        "binary_dimension": 6,
+        "mask_count": 64,
+        "orbit_leaders_and_sizes": [
+          [
+            17,
+            4
+          ],
+          [
+            85,
+            2
+          ]
+        ],
+        "minimum_cosets": 5,
+        "minimum_nonzero_misses": 85,
+        "maximizer_count": 18,
+        "witness": {
+          "coset_indices": [
+            1,
+            2,
+            3,
+            10,
+            14
+          ],
+          "inverse_corrections": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "flag_corrections": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "actual_degrees": [
+            4,
+            4
+          ],
+          "joint_nonzero_misses": 85
+        }
+      }
+    },
+    {
+      "k": 8,
+      "D": 4,
+      "L": 15,
+      "Q": 17,
+      "modulus": 283,
+      "generator": 3,
+      "J0": [
+        0
+      ],
+      "J1": [
+        0,
+        1,
+        5,
+        9,
+        13
+      ],
+      "census": [
+        {
+          "t": 1,
+          "normalized_supports": 1,
+          "inverse_feasible": 0,
+          "flag_feasible": 1,
+          "joint_feasible": 0,
+          "erasure": 0
+        },
+        {
+          "t": 2,
+          "normalized_supports": 16,
+          "inverse_feasible": 0,
+          "flag_feasible": 16,
+          "joint_feasible": 0,
+          "erasure": 0
+        },
+        {
+          "t": 3,
+          "normalized_supports": 120,
+          "inverse_feasible": 0,
+          "flag_feasible": 120,
+          "joint_feasible": 0,
+          "erasure": 0
+        },
+        {
+          "t": 4,
+          "normalized_supports": 560,
+          "inverse_feasible": 0,
+          "flag_feasible": 560,
+          "joint_feasible": 0,
+          "erasure": 0
+        },
+        {
+          "t": 5,
+          "normalized_supports": 1820,
+          "inverse_feasible": 1820,
+          "flag_feasible": 1820,
+          "joint_feasible": 1820,
+          "erasure": 0
+        }
+      ],
+      "joint_optimum": {
+        "coset_indices": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "inverse_corrections": [
+          238,
+          142,
+          237,
+          62,
+          178
+        ],
+        "flag_corrections": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "actual_degrees": [
+          4,
+          4
+        ],
+        "joint_nonzero_misses": 75
+      },
+      "inverse_feasible_flag_impossible": null,
+      "erasure_optimum": {
+        "binary_dimension": 0,
+        "mask_count": 1,
+        "orbit_leaders_and_sizes": [],
+        "minimum_cosets": 17,
+        "minimum_nonzero_misses": 255,
+        "maximizer_count": 1,
+        "witness": {
+          "coset_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "inverse_corrections": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "flag_corrections": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "actual_degrees": [
+            -1,
+            0
+          ],
+          "joint_nonzero_misses": 255
+        }
+      }
+    },
+    {
+      "k": 8,
+      "D": 5,
+      "L": 15,
+      "Q": 17,
+      "modulus": 283,
+      "generator": 3,
+      "J0": [
+        0
+      ],
+      "J1": [
+        0,
+        1,
+        9
+      ],
+      "census": [
+        {
+          "t": 1,
+          "normalized_supports": 1,
+          "inverse_feasible": 0,
+          "flag_feasible": 1,
+          "joint_feasible": 0,
+          "erasure": 0
+        },
+        {
+          "t": 2,
+          "normalized_supports": 16,
+          "inverse_feasible": 0,
+          "flag_feasible": 16,
+          "joint_feasible": 0,
+          "erasure": 0
+        },
+        {
+          "t": 3,
+          "normalized_supports": 120,
+          "inverse_feasible": 120,
+          "flag_feasible": 120,
+          "joint_feasible": 120,
+          "erasure": 0
+        },
+        {
+          "t": 4,
+          "normalized_supports": 560,
+          "inverse_feasible": 560,
+          "flag_feasible": 560,
+          "joint_feasible": 560,
+          "erasure": 0
+        },
+        {
+          "t": 5,
+          "normalized_supports": 1820,
+          "inverse_feasible": 1820,
+          "flag_feasible": 1820,
+          "joint_feasible": 1820,
+          "erasure": 10
+        }
+      ],
+      "joint_optimum": {
+        "coset_indices": [
+          0,
+          1,
+          2
+        ],
+        "inverse_corrections": [
+          41,
+          80,
+          120
+        ],
+        "flag_corrections": [
+          1,
+          0,
+          0
+        ],
+        "actual_degrees": [
+          5,
+          4
+        ],
+        "joint_nonzero_misses": 45
+      },
+      "inverse_feasible_flag_impossible": null,
+      "erasure_optimum": {
+        "binary_dimension": 8,
+        "mask_count": 256,
+        "orbit_leaders_and_sizes": [
+          [
+            45,
+            8
+          ]
+        ],
+        "minimum_cosets": 5,
+        "minimum_nonzero_misses": 75,
+        "maximizer_count": 34,
+        "witness": {
+          "coset_indices": [
+            0,
+            1,
+            7,
+            13,
+            14
+          ],
+          "inverse_corrections": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "flag_corrections": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "actual_degrees": [
+            5,
+            4
+          ],
+          "joint_nonzero_misses": 75
+        }
+      }
+    },
+    {
+      "k": 10,
+      "D": 6,
+      "L": 31,
+      "Q": 33,
+      "modulus": 1033,
+      "generator": 2,
+      "J0": [
+        0
+      ],
+      "J1": [
+        0,
+        1,
+        9,
+        17,
+        25
+      ],
+      "census": [
+        {
+          "t": 1,
+          "normalized_supports": 1,
+          "inverse_feasible": 0,
+          "flag_feasible": 1,
+          "joint_feasible": 0,
+          "erasure": 0
+        },
+        {
+          "t": 2,
+          "normalized_supports": 32,
+          "inverse_feasible": 0,
+          "flag_feasible": 32,
+          "joint_feasible": 0,
+          "erasure": 0
+        },
+        {
+          "t": 3,
+          "normalized_supports": 496,
+          "inverse_feasible": 0,
+          "flag_feasible": 496,
+          "joint_feasible": 0,
+          "erasure": 0
+        },
+        {
+          "t": 4,
+          "normalized_supports": 4960,
+          "inverse_feasible": 0,
+          "flag_feasible": 4960,
+          "joint_feasible": 0,
+          "erasure": 0
+        },
+        {
+          "t": 5,
+          "normalized_supports": 35960,
+          "inverse_feasible": 35960,
+          "flag_feasible": 35960,
+          "joint_feasible": 35960,
+          "erasure": 0
+        }
+      ],
+      "joint_optimum": {
+        "coset_indices": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "inverse_corrections": [
+          431,
+          58,
+          90,
+          52,
+          506
+        ],
+        "flag_corrections": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "actual_degrees": [
+          6,
+          5
+        ],
+        "joint_nonzero_misses": 155
+      },
+      "inverse_feasible_flag_impossible": null,
+      "erasure_optimum": {
+        "binary_dimension": 12,
+        "mask_count": 4096,
+        "orbit_leaders_and_sizes": [
+          [
+            155,
+            10
+          ],
+          [
+            341,
+            2
+          ]
+        ],
+        "minimum_cosets": 11,
+        "minimum_nonzero_misses": 341,
+        "maximizer_count": 201,
+        "witness": {
+          "coset_indices": [
+            0,
+            1,
+            2,
+            4,
+            8,
+            16,
+            17,
+            25,
+            29,
+            31,
+            32
+          ],
+          "inverse_corrections": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "flag_corrections": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "actual_degrees": [
+            6,
+            5
+          ],
+          "joint_nonzero_misses": 341
+        }
+      }
+    },
+    {
+      "k": 12,
+      "D": 7,
+      "L": 117,
+      "Q": 35,
+      "modulus": 4105,
+      "generator": 3,
+      "J0": [
+        0,
+        5,
+        10,
+        20
+      ],
+      "J1": [
+        0,
+        3,
+        5,
+        11,
+        19,
+        23
+      ],
+      "census": [
+        {
+          "t": 1,
+          "normalized_supports": 1,
+          "inverse_feasible": 0,
+          "flag_feasible": 0,
+          "joint_feasible": 0,
+          "erasure": 0
+        },
+        {
+          "t": 2,
+          "normalized_supports": 34,
+          "inverse_feasible": 0,
+          "flag_feasible": 0,
+          "joint_feasible": 0,
+          "erasure": 0
+        },
+        {
+          "t": 3,
+          "normalized_supports": 561,
+          "inverse_feasible": 0,
+          "flag_feasible": 75,
+          "joint_feasible": 0,
+          "erasure": 0
+        },
+        {
+          "t": 4,
+          "normalized_supports": 5984,
+          "inverse_feasible": 0,
+          "flag_feasible": 2600,
+          "joint_feasible": 0,
+          "erasure": 0
+        },
+        {
+          "t": 5,
+          "normalized_supports": 46376,
+          "inverse_feasible": 75,
+          "flag_feasible": 31625,
+          "joint_feasible": 15,
+          "erasure": 0
+        }
+      ],
+      "joint_optimum": {
+        "coset_indices": [
+          0,
+          5,
+          10,
+          15,
+          20
+        ],
+        "inverse_corrections": [
+          3361,
+          1186,
+          1,
+          1186,
+          3361
+        ],
+        "flag_corrections": [
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "actual_degrees": [
+          7,
+          7
+        ],
+        "joint_nonzero_misses": 585
+      },
+      "inverse_feasible_flag_impossible": {
+        "coset_indices": [
+          0,
+          1,
+          10,
+          15,
+          21
+        ],
+        "inverse_corrections": [
+          1309,
+          2516,
+          1055,
+          323,
+          2452
+        ],
+        "inverse_actual_degree": 7,
+        "inverse_nonzero_misses": 585
+      },
+      "erasure_optimum": {
+        "binary_dimension": 7,
+        "mask_count": 128,
+        "orbit_leaders_and_sizes": [
+          [
+            585,
+            3
+          ],
+          [
+            819,
+            4
+          ]
+        ],
+        "minimum_cosets": 7,
+        "minimum_nonzero_misses": 819,
+        "maximizer_count": 5,
+        "witness": {
+          "coset_indices": [
+            0,
+            5,
+            10,
+            15,
+            20,
+            25,
+            30
+          ],
+          "inverse_corrections": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "flag_corrections": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "actual_degrees": [
+            7,
+            6
+          ],
+          "joint_nonzero_misses": 819
+        }
+      }
+    }
+  ],
+  "global_erasure_comparison": {
+    "k": 8,
+    "degree_cap": 4,
+    "orbit_leaders_and_sizes": [
+      [
+        17,
+        4
+      ],
+      [
+        37,
+        8
+      ],
+      [
+        85,
+        2
+      ]
+    ],
+    "dimension": 14,
+    "common_period": 255,
+    "normalized_orbit": 37,
+    "mask_words_accounted_including_zero": 16384,
+    "representatives_enumerated": 128,
+    "best_support": 170,
+    "minimum_misses_on_nonzero": 85,
+    "number_of_maximizers": 18,
+    "winner_actual_degree": 4,
+    "period_support_sha256": "4554894ca6b01411edd4764d90054cd871c8f0378e468325015ed32fd4ff2183"
+  },
+  "independent_full_syndrome_comparisons": 920,
+  "unit_circle_family": {
+    "all_integer_row_sets": [
+      {
+        "k": 4,
+        "D": 2,
+        "Q": 5,
+        "minimum_cosets": 2
+      },
+      {
+        "k": 6,
+        "D": 3,
+        "Q": 9,
+        "minimum_cosets": 3
+      },
+      {
+        "k": 6,
+        "D": 4,
+        "Q": 9,
+        "minimum_cosets": 2
+      },
+      {
+        "k": 8,
+        "D": 4,
+        "Q": 17,
+        "minimum_cosets": 5
+      },
+      {
+        "k": 8,
+        "D": 5,
+        "Q": 17,
+        "minimum_cosets": 3
+      },
+      {
+        "k": 8,
+        "D": 6,
+        "Q": 17,
+        "minimum_cosets": 2
+      },
+      {
+        "k": 10,
+        "D": 5,
+        "Q": 33,
+        "minimum_cosets": 9
+      },
+      {
+        "k": 10,
+        "D": 6,
+        "Q": 33,
+        "minimum_cosets": 5
+      },
+      {
+        "k": 10,
+        "D": 7,
+        "Q": 33,
+        "minimum_cosets": 3
+      },
+      {
+        "k": 10,
+        "D": 8,
+        "Q": 33,
+        "minimum_cosets": 2
+      },
+      {
+        "k": 12,
+        "D": 6,
+        "Q": 65,
+        "minimum_cosets": 17
+      },
+      {
+        "k": 12,
+        "D": 7,
+        "Q": 65,
+        "minimum_cosets": 9
+      },
+      {
+        "k": 12,
+        "D": 8,
+        "Q": 65,
+        "minimum_cosets": 5
+      },
+      {
+        "k": 12,
+        "D": 9,
+        "Q": 65,
+        "minimum_cosets": 3
+      },
+      {
+        "k": 12,
+        "D": 10,
+        "Q": 65,
+        "minimum_cosets": 2
+      },
+      {
+        "k": 14,
+        "D": 7,
+        "Q": 129,
+        "minimum_cosets": 33
+      },
+      {
+        "k": 14,
+        "D": 8,
+        "Q": 129,
+        "minimum_cosets": 17
+      },
+      {
+        "k": 14,
+        "D": 9,
+        "Q": 129,
+        "minimum_cosets": 9
+      },
+      {
+        "k": 14,
+        "D": 10,
+        "Q": 129,
+        "minimum_cosets": 5
+      },
+      {
+        "k": 14,
+        "D": 11,
+        "Q": 129,
+        "minimum_cosets": 3
+      },
+      {
+        "k": 14,
+        "D": 12,
+        "Q": 129,
+        "minimum_cosets": 2
+      },
+      {
+        "k": 16,
+        "D": 8,
+        "Q": 257,
+        "minimum_cosets": 65
+      },
+      {
+        "k": 16,
+        "D": 9,
+        "Q": 257,
+        "minimum_cosets": 33
+      },
+      {
+        "k": 16,
+        "D": 10,
+        "Q": 257,
+        "minimum_cosets": 17
+      },
+      {
+        "k": 16,
+        "D": 11,
+        "Q": 257,
+        "minimum_cosets": 9
+      },
+      {
+        "k": 16,
+        "D": 12,
+        "Q": 257,
+        "minimum_cosets": 5
+      },
+      {
+        "k": 16,
+        "D": 13,
+        "Q": 257,
+        "minimum_cosets": 3
+      },
+      {
+        "k": 16,
+        "D": 14,
+        "Q": 257,
+        "minimum_cosets": 2
+      },
+      {
+        "k": 18,
+        "D": 9,
+        "Q": 513,
+        "minimum_cosets": 129
+      },
+      {
+        "k": 18,
+        "D": 10,
+        "Q": 513,
+        "minimum_cosets": 65
+      },
+      {
+        "k": 18,
+        "D": 11,
+        "Q": 513,
+        "minimum_cosets": 33
+      },
+      {
+        "k": 18,
+        "D": 12,
+        "Q": 513,
+        "minimum_cosets": 17
+      },
+      {
+        "k": 18,
+        "D": 13,
+        "Q": 513,
+        "minimum_cosets": 9
+      },
+      {
+        "k": 18,
+        "D": 14,
+        "Q": 513,
+        "minimum_cosets": 5
+      },
+      {
+        "k": 18,
+        "D": 15,
+        "Q": 513,
+        "minimum_cosets": 3
+      },
+      {
+        "k": 18,
+        "D": 16,
+        "Q": 513,
+        "minimum_cosets": 2
+      },
+      {
+        "k": 20,
+        "D": 10,
+        "Q": 1025,
+        "minimum_cosets": 257
+      },
+      {
+        "k": 20,
+        "D": 11,
+        "Q": 1025,
+        "minimum_cosets": 129
+      },
+      {
+        "k": 20,
+        "D": 12,
+        "Q": 1025,
+        "minimum_cosets": 65
+      },
+      {
+        "k": 20,
+        "D": 13,
+        "Q": 1025,
+        "minimum_cosets": 33
+      },
+      {
+        "k": 20,
+        "D": 14,
+        "Q": 1025,
+        "minimum_cosets": 17
+      },
+      {
+        "k": 20,
+        "D": 15,
+        "Q": 1025,
+        "minimum_cosets": 9
+      },
+      {
+        "k": 20,
+        "D": 16,
+        "Q": 1025,
+        "minimum_cosets": 5
+      },
+      {
+        "k": 20,
+        "D": 17,
+        "Q": 1025,
+        "minimum_cosets": 3
+      },
+      {
+        "k": 20,
+        "D": 18,
+        "Q": 1025,
+        "minimum_cosets": 2
+      }
+    ],
+    "full_cube_witnesses": [
+      {
+        "k": 6,
+        "D": 3,
+        "coset_indices": [
+          0,
+          1,
+          2
+        ],
+        "inverse_corrections": [
+          8,
+          24,
+          17
+        ],
+        "flag_corrections": [
+          1,
+          0,
+          0
+        ],
+        "actual_degrees": [
+          3,
+          3
+        ],
+        "joint_nonzero_misses": 21
+      },
+      {
+        "k": 8,
+        "D": 4,
+        "coset_indices": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "inverse_corrections": [
+          238,
+          142,
+          237,
+          62,
+          178
+        ],
+        "flag_corrections": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "actual_degrees": [
+          4,
+          4
+        ],
+        "joint_nonzero_misses": 75
+      },
+      {
+        "k": 8,
+        "D": 5,
+        "coset_indices": [
+          0,
+          1,
+          2
+        ],
+        "inverse_corrections": [
+          41,
+          80,
+          120
+        ],
+        "flag_corrections": [
+          1,
+          0,
+          0
+        ],
+        "actual_degrees": [
+          5,
+          4
+        ],
+        "joint_nonzero_misses": 45
+      },
+      {
+        "k": 10,
+        "D": 6,
+        "coset_indices": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "inverse_corrections": [
+          431,
+          58,
+          90,
+          52,
+          506
+        ],
+        "flag_corrections": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "actual_degrees": [
+          6,
+          5
+        ],
+        "joint_nonzero_misses": 155
+      },
+      {
+        "k": 12,
+        "D": 6,
+        "coset_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "inverse_corrections": [
+          3038,
+          1658,
+          2286,
+          862,
+          3975,
+          382,
+          1698,
+          2763,
+          3491,
+          2722,
+          1771,
+          3198,
+          1774,
+          3607,
+          494,
+          563,
+          565
+        ],
+        "flag_corrections": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "actual_degrees": [
+          6,
+          6
+        ],
+        "joint_nonzero_misses": 1071
+      },
+      {
+        "k": 12,
+        "D": 8,
+        "coset_indices": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "inverse_corrections": [
+          1335,
+          3266,
+          3360,
+          3299,
+          2103
+        ],
+        "flag_corrections": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "actual_degrees": [
+          8,
+          6
+        ],
+        "joint_nonzero_misses": 315
+      }
+    ]
+  }
+}

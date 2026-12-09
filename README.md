@@ -169,6 +169,8 @@ The most valuable file in a research session may be the one explaining why the i
 
 ## Research documents
 
+- [Expedition 057](expeditions/057-coset-obstruction/conclusion.md) proves that few multiplicative cosets force high degree at high precision, determines an exact quadratic-extension frontier, and retains a compact norm construction with many cosets.
+
 - [Expedition 056](expeditions/056-reciprocal-density/conclusion.md) bounds the degree cost of high-success reciprocal masks and determines when allowing other wrong outputs saves errors.
 
 - [Expedition 055](expeditions/055-quotient-recursion/conclusion.md) completes both shared recursive trees at sublinear degree for one aligned chain witness and gives a deterministic way to choose its approximation.

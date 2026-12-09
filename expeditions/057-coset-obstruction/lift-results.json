@@ -1,0 +1,141 @@
+{
+  "field_cases": [
+    {
+      "absolute_trace_vanishes_on_subfield_when_extension_even": true,
+      "all_subspace_orientations": true,
+      "b": 2,
+      "extension_degree": 2,
+      "identity_extension_counterexamples": 0,
+      "k": 4,
+      "tested_spaces_by_codimension": {
+        "1": 3
+      },
+      "unpatched_zero_value_failures": 0
+    },
+    {
+      "absolute_trace_vanishes_on_subfield_when_extension_even": false,
+      "all_subspace_orientations": true,
+      "b": 2,
+      "extension_degree": 3,
+      "identity_extension_counterexamples": 0,
+      "k": 6,
+      "tested_spaces_by_codimension": {
+        "1": 3
+      },
+      "unpatched_zero_value_failures": 0
+    },
+    {
+      "absolute_trace_vanishes_on_subfield_when_extension_even": true,
+      "all_subspace_orientations": true,
+      "b": 3,
+      "extension_degree": 2,
+      "identity_extension_counterexamples": 0,
+      "k": 6,
+      "tested_spaces_by_codimension": {
+        "1": 7,
+        "2": 7
+      },
+      "unpatched_zero_value_failures": 0
+    },
+    {
+      "absolute_trace_vanishes_on_subfield_when_extension_even": true,
+      "all_subspace_orientations": true,
+      "b": 4,
+      "extension_degree": 2,
+      "identity_extension_counterexamples": 0,
+      "k": 8,
+      "tested_spaces_by_codimension": {
+        "1": 15,
+        "2": 35,
+        "3": 15
+      },
+      "unpatched_zero_value_failures": 0
+    },
+    {
+      "absolute_trace_vanishes_on_subfield_when_extension_even": false,
+      "all_subspace_orientations": false,
+      "b": 4,
+      "extension_degree": 3,
+      "identity_extension_counterexamples": 0,
+      "k": 12,
+      "tested_spaces_by_codimension": {
+        "1": 1,
+        "2": 1,
+        "3": 1
+      },
+      "unpatched_zero_value_failures": 0
+    },
+    {
+      "absolute_trace_vanishes_on_subfield_when_extension_even": false,
+      "all_subspace_orientations": true,
+      "b": 4,
+      "extension_degree": 1,
+      "identity_extension_counterexamples": 60,
+      "k": 4,
+      "tested_spaces_by_codimension": {
+        "1": 15,
+        "2": 35,
+        "3": 15
+      },
+      "unpatched_zero_value_failures": 65
+    }
+  ],
+  "infinite_family_parameters": [
+    {
+      "exact_joint_degree": 11,
+      "k": 16,
+      "log2_one_plus_coset_count": 4,
+      "precision_s": 4,
+      "subfield_bits": 8,
+      "u": 2
+    },
+    {
+      "exact_joint_degree": 44,
+      "k": 81,
+      "log2_one_plus_coset_count": 18,
+      "precision_s": 9,
+      "subfield_bits": 27,
+      "u": 3
+    },
+    {
+      "exact_joint_degree": 111,
+      "k": 256,
+      "log2_one_plus_coset_count": 48,
+      "precision_s": 16,
+      "subfield_bits": 64,
+      "u": 4
+    },
+    {
+      "exact_joint_degree": 959,
+      "k": 4096,
+      "log2_one_plus_coset_count": 448,
+      "precision_s": 64,
+      "subfield_bits": 512,
+      "u": 8
+    },
+    {
+      "exact_joint_degree": 7935,
+      "k": 65536,
+      "log2_one_plus_coset_count": 3840,
+      "precision_s": 256,
+      "subfield_bits": 4096,
+      "u": 16
+    },
+    {
+      "exact_joint_degree": 64511,
+      "k": 1048576,
+      "log2_one_plus_coset_count": 31744,
+      "precision_s": 1024,
+      "subfield_bits": 32768,
+      "u": 32
+    }
+  ],
+  "zero_error_boundary": {
+    "P_degree": 4,
+    "U_degree": 3,
+    "b": 2,
+    "k": 4,
+    "misses": 0,
+    "s": 2
+  }
+}

@@ -1,4 +1,12 @@
-# Current checkpoint — reciprocal density and freedom at wrong addresses
+# Current checkpoint — the cost of using few multiplicative cosets
+
+December 9, 2026 JST. [Expedition 057](../expeditions/057-coset-obstruction/conclusion.md) proves that a joint degree-D reciprocal and pinned zero flag whose complete error cover consists of t multiplicative cosets of density at most 2^(−s) must satisfy log2 t≥s(floor((k−1)/D)−1). Polynomially many cosets at s=floor(sqrt(k)) force D≥ceil(k/2) eventually. An inverse alone inherits the bound at one extra flag degree. Actual error density of a nonsymmetric word cannot substitute for full cover density. [Proof and distribution scope](../expeditions/057-coset-obstruction/obstruction.md)
+
+For k=2h and H=GF(2^h)*, the exact joint minimum is 2^(2h−D−2)+1 cosets for h≤D≤2h−2. A new GF(256), degree-four pair has 75 actual misses, below the global erasure minimum 85. A norm-subspace family has exact degree (a−1)s+b−1 at k=ab and error below 2^(−s), with 2^(b−s)−1 cosets described by s traces. It realizes O(k^(3/4)) degree at square-root precision but does not improve 056's leading degree constant. [Exact frontiers](../expeditions/057-coset-obstruction/finite.md) · [Norm construction](../expeditions/057-coset-obstruction/construction.md)
+
+Park small unions as a route to square-root degree. Next test weighted corrections on succinct large unions, keeping the zero flag and spectrum costs explicit. The 055 full-proof bound, general O(d+log k) converse and machine-image question retain their previous status. [Replay and attacks](../expeditions/057-coset-obstruction/log.md) · [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40)
+
+# Previous checkpoint — reciprocal density and freedom at wrong addresses
 
 December 7 approval, completed December 8, 2026 JST. On k-bit fields, a polynomial returning either the true inverse or zero with at most a 2^(-s) fraction of nonzero misses needs degree at least s−3+ceil(2√(k−s+1)). At first nonzero degree in square and consecutive-product dimensions its best success fraction tends to one half. Varying trace-mask spacings yields a constructive leading constant √2 in place of 2 in the O(√(ks)) degree certificate. [Expedition 056](../expeditions/056-reciprocal-density/conclusion.md)
 
