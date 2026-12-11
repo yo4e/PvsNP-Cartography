@@ -1,4 +1,12 @@
-# Current checkpoint — the cost of using few multiplicative cosets
+# Current checkpoint — when arbitrary norm-fiber errors cannot lower degree
+
+December 11, 2026 JST. [Expedition 058](../expeditions/058-weighted-norm/conclusion.md) extends the norm family to arbitrary wrong field values. For k=ab, a,b≥2, its exact spectral cost is max[a wt(e)+ν_2(e)−1]. On every prescribed codimension-s seed failure subspace, the minimum reciprocal degree is still (a−1)s+b−1. With freely chosen full norm-fiber covers of nonzero density at most 2^(−s), the joint inverse/zero-flag degree is at least as+min(a,b−s−1), and the old erasure construction is globally optimal when a≥b−s−1. Here 1≤s<b. Weighted averaging extends the cover bounds to initially nonsymmetric words, while actual error density alone remains insufficient. [Proof](../expeditions/058-weighted-norm/spectrum.md)
+
+Binary projection can increase the lifted inverse degree by b−1; E-linear projection preserves it. Exact small-seed comparisons give only low-success weighted improvements in the tested grid. At a=2,b=5,s=1, bounds leave joint degree four or five. All quadratic flags fail to support degree-four inverse errors entirely within their own supports. Smaller flag supports with additional inverse-only errors remain untested. A separate all-size Moore-row argument excludes the proposed two-product seed at degree four, including overlapping factors. [Finite scopes](../expeditions/058-weighted-norm/finite.md) · [Construction obstruction](../expeditions/058-weighted-norm/construction.md)
+
+Park fixed-subspace reweighting and that two-product ansatz. Next study different succinct failure geometry in the region a<b−s−1, preserving distinct inverse and flag errors. The 055 full-proof bound, general O(d+log k) converse and machine-image question retain their previous status. [Replay and internal review](../expeditions/058-weighted-norm/log.md) · [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40)
+
+# Previous checkpoint — the cost of using few multiplicative cosets
 
 December 9, 2026 JST. [Expedition 057](../expeditions/057-coset-obstruction/conclusion.md) proves that a joint degree-D reciprocal and pinned zero flag whose complete error cover consists of t multiplicative cosets of density at most 2^(−s) must satisfy log2 t≥s(floor((k−1)/D)−1). Polynomially many cosets at s=floor(sqrt(k)) force D≥ceil(k/2) eventually. An inverse alone inherits the bound at one extra flag degree. Actual error density of a nonsymmetric word cannot substitute for full cover density. [Proof and distribution scope](../expeditions/057-coset-obstruction/obstruction.md)
 

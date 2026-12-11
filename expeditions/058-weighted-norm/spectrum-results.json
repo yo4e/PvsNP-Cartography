@@ -1,0 +1,127 @@
+{
+  "fixed_subspace_controls": [
+    {
+      "b": 2,
+      "k": 4,
+      "weighted_seeds_by_codimension": {
+        "1": 12
+      }
+    },
+    {
+      "b": 3,
+      "k": 6,
+      "weighted_seeds_by_codimension": {
+        "1": 28,
+        "2": 28
+      }
+    },
+    {
+      "b": 4,
+      "k": 8,
+      "weighted_seeds_by_codimension": {
+        "1": 60,
+        "2": 140,
+        "3": 60
+      }
+    }
+  ],
+  "minimum_weight_flag_rigidity": [
+    {
+      "b": 2,
+      "minimum_weight_flags_by_degree": {
+        "1": 3
+      },
+      "pinned_flags_checked": 8
+    },
+    {
+      "b": 3,
+      "minimum_weight_flags_by_degree": {
+        "1": 7,
+        "2": 7
+      },
+      "pinned_flags_checked": 128
+    },
+    {
+      "b": 4,
+      "minimum_weight_flags_by_degree": {
+        "1": 15,
+        "2": 35,
+        "3": 15
+      },
+      "pinned_flags_checked": 32768
+    }
+  ],
+  "root_threshold_cost_controls": {
+    "a_range": [
+      2,
+      8
+    ],
+    "b_range": [
+      2,
+      12
+    ],
+    "parameter_triples_checked": 462
+  },
+  "spectral_and_projection_controls": [
+    {
+      "G_equals_Y_lift_degree": 1,
+      "a": 2,
+      "b": 2,
+      "binary_projection_lift_degree": 2,
+      "coefficient_vectors_checked": 19,
+      "k": 4,
+      "modulus": 19,
+      "relative_trace_one_element": 2
+    },
+    {
+      "G_equals_Y_lift_degree": 2,
+      "a": 3,
+      "b": 2,
+      "binary_projection_lift_degree": 3,
+      "coefficient_vectors_checked": 19,
+      "k": 6,
+      "modulus": 67,
+      "relative_trace_one_element": 1
+    },
+    {
+      "G_equals_Y_lift_degree": 1,
+      "a": 2,
+      "b": 3,
+      "binary_projection_lift_degree": 3,
+      "coefficient_vectors_checked": 27,
+      "k": 6,
+      "modulus": 67,
+      "relative_trace_one_element": 34
+    },
+    {
+      "G_equals_Y_lift_degree": 1,
+      "a": 2,
+      "b": 4,
+      "binary_projection_lift_degree": 4,
+      "coefficient_vectors_checked": 43,
+      "k": 8,
+      "modulus": 283,
+      "relative_trace_one_element": 18
+    },
+    {
+      "G_equals_Y_lift_degree": 3,
+      "a": 1,
+      "b": 3,
+      "binary_projection_lift_degree": 3,
+      "coefficient_vectors_checked": 27,
+      "k": 3,
+      "modulus": 11,
+      "relative_trace_one_element": 1
+    }
+  ],
+  "weighted_averaging_control": {
+    "averaged_degree": 2,
+    "averaged_nonzero_misses": 5,
+    "b": 2,
+    "charged_cover_cosets": 1,
+    "k": 4,
+    "original_degree": 4,
+    "original_nonzero_misses": 1,
+    "subgroup_size": 5
+  }
+}

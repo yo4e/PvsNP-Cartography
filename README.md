@@ -169,6 +169,8 @@ The most valuable file in a research session may be the one explaining why the i
 
 ## Research documents
 
+- [Expedition 058](expeditions/058-weighted-norm/conclusion.md) proves exact degree optimality for weighted corrections on norm-subspace covers and in a larger parameter region, and excludes a nonlinear two-product attempt.
+
 - [Expedition 057](expeditions/057-coset-obstruction/conclusion.md) proves that few multiplicative cosets force high degree at high precision, determines an exact quadratic-extension frontier, and retains a compact norm construction with many cosets.
 
 - [Expedition 056](expeditions/056-reciprocal-density/conclusion.md) bounds the degree cost of high-success reciprocal masks and determines when allowing other wrong outputs saves errors.
@@ -236,7 +238,7 @@ The most valuable file in a research session may be the one explaining why the i
 
 ## Status
 
-The [December 8 checkpoint](docs/CURRENT_STATUS.md) gives a precision-dependent lower bound on exact-or-zero reciprocals and a smaller constant in their degree upper bound. In GF(512) at degree seven, requiring erasures costs 13 misses while an unrestricted inverse and zero flag need only 10. The full aligned-chain proof from 055 still has degree O(k^(3/4) log k). [Derivation and limits](expeditions/056-reciprocal-density/conclusion.md) · [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40)
+The [December 11 checkpoint](docs/CURRENT_STATUS.md) determines when arbitrary wrong values on norm fibers cannot improve the erasure degree. Fixed linear seed failure spaces always retain their exact optimum; allowing all seed failure sets gives the same joint optimum when a≥b−s−1. A remaining nonlinear-support gap is isolated with separate inverse and zero-flag errors. The full aligned-chain proof from 055 still has degree O(k^(3/4) log k). [Derivation and limits](expeditions/058-weighted-norm/conclusion.md) · [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40)
 
 ### Previous compiler checkpoint
 
