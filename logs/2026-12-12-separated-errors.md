@@ -35,3 +35,20 @@ status. [Execution and internal review](../expeditions/059-separated-errors/log.
 · [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40).
 
 This records one approved session, not standing permission for the next.
+
+## Initial publication attempt blocked
+
+At 2026-12-13 00:06 JST, automatic approval review rejected the command
+that would push the local research commit to public main. Its stated reason
+was that the short approval did not explicitly authorize the public
+default-branch update. Local research commit
+`952706cdd9627e1b478138c8ed9f8fffae54e950` exists. A read-only GitHub branch
+fetch then confirmed remote main still at
+`9b1020818837e30fae77b1552b5448168feabab6`. No Issue update or alternative
+publication route was attempted.
+
+The reviewed mathematical work is complete locally. The pending main update,
+Issue 40 body and subsequent published-file replay require explicit approval
+for public application. An exact patch, file hashes, review summary and
+Issue body draft are retained as the handoff; this is not a claim of a
+successful GitHub commit or public certificate upload.
