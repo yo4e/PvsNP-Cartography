@@ -104,3 +104,60 @@ Issue 40 body and subsequent published-file replay require explicit approval
 for public application. An exact patch, file hashes, review summary and
 Issue body draft are retained as the handoff; this is not a claim of a
 successful GitHub commit or public certificate upload.
+
+## Publication completed — 2026-12-14 JST
+
+The user approved the explicit follow-up request to apply this reviewed work
+to public main and Issue 40. This resumed publication of Expedition 059; it
+did not start a new research session. Remote main was rechecked at
+`9b1020818837e30fae77b1552b5448168feabab6` before the write.
+
+The command-line retry lacked GitHub credentials. The authenticated GitHub
+connection then recreated the two reviewed trees exactly and advanced main
+with a non-forced, expected-head update:
+
+- [Published research commit](https://github.com/yo4e/PvsNP-Cartography/commit/c39e5bc105da820a41fe4d18a643dc8a97639b62):
+  `c39e5bc105da820a41fe4d18a643dc8a97639b62`, tree
+  `56418f6427aee60b744f444ba522acc35d71aeca`.
+- [Published handoff snapshot](https://github.com/yo4e/PvsNP-Cartography/commit/873365d829b094fc7a610dc3762c24d2347be117):
+  `873365d829b094fc7a610dc3762c24d2347be117`, tree
+  `9ec90aa073978438f74b571d38bcaa97fdc2641a`.
+
+These trees are identical to local commits `952706cdd9627e1b478138c8ed9f8fffae54e950`
+and `775a6dec99a2aac06afa177fa6a2aaa9b9a2f31b`, respectively. API commit
+metadata changed their commit IDs; the reviewed file contents did not change.
+The preceding blocked-attempt account is retained as history and its pending
+status is now resolved.
+
+All 22 changed files were fetched through GitHub at the immutable handoff
+commit and matched the approved snapshot byte-for-byte, including SHA-256
+checks. The inherited 058 witness data was fetched for replay as well.
+Using only these fetched files, the following outputs matched their stored
+JSON byte-for-byte:
+
+| Published-file replay | Verified result |
+|---|---|
+| Primary GF(32) target-15 search | 762 scalar flag orbits, 9,151,616 flag/subset incidences, 0 feasible |
+| Independent explicit GF(2) checker | 55 variables, all 9,151,616 subsets explicitly tested, 0 feasible; two positive controls and one contradiction control passed |
+| Full GF(1024) witness checker, normal and `-O` | All 173 witnesses, degree 4/4 and 561 joint misses; degree-five comparator 5/4 and 363 joint misses |
+| Geometry checker, normal and `-O` | Three-flat witness and failed-classification counterexample reproduced |
+
+Compiler: GCC 14.2.0 (Debian 14.2.0-19); Python 3.12.16. The independent
+binary checker was additionally compiled with `-pedantic`. The outputs'
+SHA-256 digests are:
+
+- Target 15: `292c9c7befd039abc2cbb5793457476fa87c254fc4493567d897fb3d7e9eb35f`.
+- Explicit binary search: `f33aec8b2c411f08cf24708d1e01d6972c1b1313d60993f3a8d3bf93381c70ce`.
+- Witness replay: `f3b6fe2bc0378ada3ada9801915095952dffcefa1da88d339b227bf311ffb7d8`.
+- Geometry replay: `11c2c11585068a27a096f3e0b7d32b5afa5e722af5cbef0e6918e7cf120148a8`.
+
+Issue 40's body was updated with the 059 frontier and immutable published
+links while retaining its previous records. It remains open.
+[Published-file replay evidence](https://github.com/yo4e/PvsNP-Cartography/issues/40#issuecomment-7675129387)
+records the completed checks and unchanged scientific limitations. A separate
+read-only internal audit verified the actual remote commit chain and central
+proof documents. Neither that audit nor the computational replay is external
+review or Lean verification; novelty remains unknown.
+
+Publication of this approved session is complete. The next research entry
+and its requirement for fresh nightly approval remain as recorded above.

@@ -52,3 +52,32 @@ Issue 40 body and subsequent published-file replay require explicit approval
 for public application. An exact patch, file hashes, review summary and
 Issue body draft are retained as the handoff; this is not a claim of a
 successful GitHub commit or public certificate upload.
+
+## Publication completed — 2026-12-14 JST
+
+Explicit follow-up approval for public main and Issue 40 resolved the
+initial publication blocker. The authenticated GitHub connection published
+the reviewed research as
+[commit c39e5bc](https://github.com/yo4e/PvsNP-Cartography/commit/c39e5bc105da820a41fe4d18a643dc8a97639b62)
+and retained the handoff history in
+[commit 873365d](https://github.com/yo4e/PvsNP-Cartography/commit/873365d829b094fc7a610dc3762c24d2347be117).
+Both Git trees exactly match the previously reviewed local trees; their
+different commit IDs arise from API metadata. Main was advanced without force
+and with an expected-head check.
+
+All 22 changed files were then fetched from GitHub at the immutable handoff
+commit and compared byte-for-byte with the reviewed snapshot. Both exhaustive
+target-15 implementations reproduced 9,151,616 rejected flag/subset incidences
+and zero feasible incidences. All 173 attaining witnesses and the geometry
+checks replayed successfully; ordinary and optimized Python outputs matched
+the committed JSON. The inherited 058 witness data was also fetched.
+
+Issue 40 now contains the 059 frontier, preserves the earlier frontier records,
+and remains open. [Publication and replay evidence](https://github.com/yo4e/PvsNP-Cartography/issues/40#issuecomment-7675129387)
+and the [detailed completion log](../expeditions/059-separated-errors/log.md)
+record the actual remote commits and checks. The prior pending-publication
+text is historical and is superseded by this completed entry. The numerical
+scope, unknown novelty, and open larger-dimensional questions are unchanged.
+
+This completed the previously approved session's publication only; it grants
+no standing approval for another nightly research session.
