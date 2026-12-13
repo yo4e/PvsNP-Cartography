@@ -1,0 +1,304 @@
+{
+  "failed_classification_counterexample": {
+    "affinely_independent_supported_points": [
+      3,
+      7,
+      11,
+      19,
+      5,
+      12
+    ],
+    "distinct_nonzero_scalar_weight_histogram": {
+      "8": 5,
+      "12": 2
+    },
+    "output_span_dimension": 3,
+    "support_affine_span_dimension": 5,
+    "support_labels": [
+      3,
+      5,
+      7,
+      11,
+      12,
+      13,
+      14,
+      15,
+      19,
+      21,
+      23,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "support_size": 16,
+    "translated_degree": 2,
+    "translated_forbidden_quadratic_coefficients": [
+      [
+        12,
+        12
+      ],
+      [
+        20,
+        9
+      ],
+      [
+        24,
+        22
+      ]
+    ],
+    "translated_origin_value": 1,
+    "translation_label": 3
+  },
+  "scope": "Exact32-point witness geometry; not the optimum search or a general classification",
+  "three_flat_witness": {
+    "amplitudes": [
+      1,
+      3,
+      9
+    ],
+    "canonical_seed_coefficients": [
+      15,
+      9,
+      14,
+      29,
+      22,
+      5,
+      27,
+      3,
+      31,
+      3,
+      11
+    ],
+    "canonical_seed_exponents": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      17,
+      18
+    ],
+    "distinct_nonzero_scalar_weight_histogram": {
+      "8": 3,
+      "12": 4
+    },
+    "factor_masks": [
+      14,
+      22,
+      7,
+      16,
+      5,
+      25
+    ],
+    "factor_rank": 5,
+    "factor_relations_one_based": [
+      [
+        1,
+        3,
+        4,
+        6
+      ]
+    ],
+    "field_modulus_integer": 37,
+    "flag_anf": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        16,
+        1
+      ],
+      [
+        18,
+        1
+      ],
+      [
+        20,
+        1
+      ],
+      [
+        24,
+        1
+      ]
+    ],
+    "flag_error_count": 7,
+    "flag_lift_degree_from_spectrum": 4,
+    "flag_seed_degree": 2,
+    "flat_supports": [
+      [
+        0,
+        1,
+        6,
+        7,
+        26,
+        27,
+        28,
+        29
+      ],
+      [
+        17,
+        18,
+        20,
+        23,
+        25,
+        26,
+        28,
+        31
+      ],
+      [
+        1,
+        3,
+        12,
+        14,
+        20,
+        22,
+        25,
+        27
+      ]
+    ],
+    "inverse_error_count": 17,
+    "inverse_only_error_count": 10,
+    "joint_error_count_in_GF1024_from_fiber_size": 561,
+    "pair_intersection_sizes": [
+      2,
+      2,
+      2
+    ],
+    "reciprocal_degree_from_spectrum": 4,
+    "residual_image_span_dimension": 3,
+    "residual_support_size": 18,
+    "residual_values": [
+      1,
+      8,
+      0,
+      9,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      9,
+      0,
+      9,
+      0,
+      0,
+      3,
+      3,
+      0,
+      10,
+      0,
+      9,
+      3,
+      0,
+      10,
+      2,
+      8,
+      2,
+      1,
+      0,
+      3
+    ],
+    "seed_anf": [
+      [
+        1,
+        9
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        9,
+        9
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        12,
+        8
+      ],
+      [
+        16,
+        1
+      ],
+      [
+        17,
+        10
+      ],
+      [
+        18,
+        2
+      ],
+      [
+        20,
+        11
+      ],
+      [
+        24,
+        1
+      ]
+    ],
+    "seed_degree": 2,
+    "successful_nonzero_labels": [
+      2,
+      4,
+      5,
+      8,
+      9,
+      10,
+      11,
+      13,
+      15,
+      16,
+      19,
+      21,
+      24,
+      30
+    ],
+    "triple_intersection_size": 0
+  }
+}

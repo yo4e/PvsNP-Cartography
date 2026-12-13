@@ -1,0 +1,12 @@
+{
+  "method":"independent binary-expanded explicit enumeration",
+  "seed_modulus":37,
+  "variables":55,
+  "success_target":15,
+  "scalar_orbits":762,
+  "explicit_success_sets":9151616,
+  "feasible_sets":0,
+  "covers_by_flag_weight":{"8":6537520,"12":2604672,"16":9424},
+  "positive_controls":2,
+  "contradiction_controls":1
+}

@@ -169,6 +169,8 @@ The most valuable file in a research session may be the one explaining why the i
 
 ## Research documents
 
+- [Expedition 059](expeditions/059-separated-errors/conclusion.md) closes the first separated-error norm gap, determines the exact degree-four optimum, and identifies when a zero flag is available at no additional degree.
+
 - [Expedition 058](expeditions/058-weighted-norm/conclusion.md) proves exact degree optimality for weighted corrections on norm-subspace covers and in a larger parameter region, and excludes a nonlinear two-product attempt.
 
 - [Expedition 057](expeditions/057-coset-obstruction/conclusion.md) proves that few multiplicative cosets force high degree at high precision, determines an exact quadratic-extension frontier, and retains a compact norm construction with many cosets.
@@ -238,7 +240,7 @@ The most valuable file in a research session may be the one explaining why the i
 
 ## Status
 
-The [December 11 checkpoint](docs/CURRENT_STATUS.md) determines when arbitrary wrong values on norm fibers cannot improve the erasure degree. Fixed linear seed failure spaces always retain their exact optimum; allowing all seed failure sets gives the same joint optimum when a≥b−s−1. A remaining nonlinear-support gap is isolated with separate inverse and zero-flag errors. The full aligned-chain proof from 055 still has degree O(k^(3/4) log k). [Derivation and limits](expeditions/058-weighted-norm/conclusion.md) · [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40)
+The [December 12 checkpoint](docs/CURRENT_STATUS.md) closes the first nonlinear norm-cover gap. At a=2,b=5, degree four has exactly 14 successful nonzero fibers out of 31, even with separately supported inverse and zero-flag errors; half-error precision therefore needs degree five. Two exhaustive implementations and full-field attaining certificates support this finite optimum. A general projection lemma makes the flag free at every degree cap D not congruent to a−1 modulo a. The full aligned-chain proof from 055 remains O(k^(3/4) log k). [Derivation and limits](expeditions/059-separated-errors/conclusion.md) · [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40)
 
 ### Previous compiler checkpoint
 
