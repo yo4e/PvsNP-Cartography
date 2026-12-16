@@ -169,6 +169,8 @@ The most valuable file in a research session may be the one explaining why the i
 
 ## Research documents
 
+- [Expedition 060](expeditions/060-spectral-support/conclusion.md) bounds the degree benefit of low output rank and proves that a fixed number of weighted binary quadratic products cannot scale the degree-four witness, even with dependent factors and amplitudes.
+
 - [Expedition 059](expeditions/059-separated-errors/conclusion.md) closes the first separated-error norm gap, determines the exact degree-four optimum, and identifies when a zero flag is available at no additional degree.
 
 - [Expedition 058](expeditions/058-weighted-norm/conclusion.md) proves exact degree optimality for weighted corrections on norm-subspace covers and in a larger parameter region, and excludes a nonlinear two-product attempt.

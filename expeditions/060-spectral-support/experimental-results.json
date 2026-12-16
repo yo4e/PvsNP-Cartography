@@ -1,0 +1,6736 @@
+{
+  "coordinate_padding": {
+    "cases": [
+      {
+        "all_weight_search_excluded_caps": [
+          {
+            "D": 0,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 1,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 2,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 3,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          }
+        ],
+        "b": 5,
+        "factor_masks": [
+          14,
+          22,
+          7,
+          16,
+          5,
+          25
+        ],
+        "factor_span_dimension": 5,
+        "flat_component_inverse_cost_a2": 6,
+        "rank_three_lower_bound_a2": 4,
+        "residual_support_density": "9/16",
+        "seed_modulus": 37,
+        "variants": [
+          {
+            "canonical_coefficients": [
+              [
+                1,
+                15
+              ],
+              [
+                2,
+                9
+              ],
+              [
+                3,
+                14
+              ],
+              [
+                4,
+                29
+              ],
+              [
+                5,
+                22
+              ],
+              [
+                6,
+                5
+              ],
+              [
+                8,
+                27
+              ],
+              [
+                9,
+                3
+              ],
+              [
+                10,
+                31
+              ],
+              [
+                17,
+                3
+              ],
+              [
+                18,
+                11
+              ]
+            ],
+            "inverse_cost_a2": 4,
+            "label": "unchanged_weights",
+            "nonzero_missed_seed_values": 17,
+            "output_span_dimension": 3,
+            "seed_degree": 2,
+            "successful_seed_values": 14,
+            "weights": [
+              1,
+              3,
+              9
+            ]
+          },
+          {
+            "canonical_coefficients": [
+              [
+                1,
+                15
+              ],
+              [
+                2,
+                9
+              ],
+              [
+                3,
+                14
+              ],
+              [
+                4,
+                29
+              ],
+              [
+                5,
+                22
+              ],
+              [
+                6,
+                5
+              ],
+              [
+                8,
+                27
+              ],
+              [
+                9,
+                3
+              ],
+              [
+                10,
+                31
+              ],
+              [
+                17,
+                3
+              ],
+              [
+                18,
+                11
+              ]
+            ],
+            "inverse_cost_a2": 4,
+            "label": "all_independent_weights_optimum",
+            "nonzero_missed_seed_values": 17,
+            "output_span_dimension": 3,
+            "seed_degree": 2,
+            "successful_seed_values": 14,
+            "weights": [
+              1,
+              3,
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "all_weight_search_excluded_caps": [
+          {
+            "D": 0,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 1,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 2,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 3,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 4,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 5,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          }
+        ],
+        "b": 6,
+        "factor_masks": [
+          14,
+          22,
+          7,
+          16,
+          5,
+          25
+        ],
+        "factor_span_dimension": 5,
+        "flat_component_inverse_cost_a2": 7,
+        "rank_three_lower_bound_a2": 5,
+        "residual_support_density": "9/16",
+        "seed_modulus": 67,
+        "variants": [
+          {
+            "canonical_coefficients": [
+              [
+                1,
+                48
+              ],
+              [
+                2,
+                38
+              ],
+              [
+                3,
+                17
+              ],
+              [
+                4,
+                54
+              ],
+              [
+                5,
+                55
+              ],
+              [
+                6,
+                59
+              ],
+              [
+                8,
+                8
+              ],
+              [
+                9,
+                25
+              ],
+              [
+                10,
+                30
+              ],
+              [
+                12,
+                31
+              ],
+              [
+                16,
+                8
+              ],
+              [
+                17,
+                3
+              ],
+              [
+                18,
+                50
+              ],
+              [
+                20,
+                23
+              ],
+              [
+                24,
+                38
+              ],
+              [
+                32,
+                35
+              ],
+              [
+                33,
+                7
+              ],
+              [
+                34,
+                35
+              ],
+              [
+                36,
+                32
+              ],
+              [
+                40,
+                23
+              ],
+              [
+                48,
+                28
+              ]
+            ],
+            "inverse_cost_a2": 7,
+            "label": "unchanged_weights",
+            "nonzero_missed_seed_values": 35,
+            "output_span_dimension": 3,
+            "seed_degree": 2,
+            "successful_seed_values": 28,
+            "weights": [
+              1,
+              3,
+              9
+            ]
+          },
+          {
+            "canonical_coefficients": [
+              [
+                1,
+                24
+              ],
+              [
+                2,
+                11
+              ],
+              [
+                3,
+                23
+              ],
+              [
+                4,
+                57
+              ],
+              [
+                5,
+                35
+              ],
+              [
+                6,
+                49
+              ],
+              [
+                8,
+                4
+              ],
+              [
+                9,
+                49
+              ],
+              [
+                10,
+                39
+              ],
+              [
+                12,
+                5
+              ],
+              [
+                16,
+                59
+              ],
+              [
+                17,
+                23
+              ],
+              [
+                18,
+                1
+              ],
+              [
+                20,
+                3
+              ],
+              [
+                24,
+                22
+              ],
+              [
+                32,
+                9
+              ],
+              [
+                33,
+                54
+              ],
+              [
+                34,
+                29
+              ],
+              [
+                36,
+                47
+              ],
+              [
+                40,
+                15
+              ]
+            ],
+            "inverse_cost_a2": 6,
+            "label": "all_independent_weights_optimum",
+            "nonzero_missed_seed_values": 35,
+            "output_span_dimension": 3,
+            "seed_degree": 2,
+            "successful_seed_values": 28,
+            "weights": [
+              1,
+              28,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "all_weight_search_excluded_caps": [
+          {
+            "D": 0,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 1,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 2,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 3,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 4,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 5,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 6,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          }
+        ],
+        "b": 7,
+        "factor_masks": [
+          14,
+          22,
+          7,
+          16,
+          5,
+          25
+        ],
+        "factor_span_dimension": 5,
+        "flat_component_inverse_cost_a2": 8,
+        "rank_three_lower_bound_a2": 6,
+        "residual_support_density": "9/16",
+        "seed_modulus": 131,
+        "variants": [
+          {
+            "canonical_coefficients": [
+              [
+                1,
+                69
+              ],
+              [
+                2,
+                11
+              ],
+              [
+                3,
+                82
+              ],
+              [
+                4,
+                81
+              ],
+              [
+                5,
+                69
+              ],
+              [
+                6,
+                55
+              ],
+              [
+                8,
+                48
+              ],
+              [
+                9,
+                61
+              ],
+              [
+                10,
+                40
+              ],
+              [
+                16,
+                62
+              ],
+              [
+                17,
+                36
+              ],
+              [
+                18,
+                109
+              ],
+              [
+                20,
+                11
+              ],
+              [
+                24,
+                114
+              ],
+              [
+                32,
+                108
+              ],
+              [
+                33,
+                72
+              ],
+              [
+                34,
+                89
+              ],
+              [
+                36,
+                72
+              ],
+              [
+                40,
+                116
+              ],
+              [
+                48,
+                103
+              ],
+              [
+                64,
+                117
+              ],
+              [
+                65,
+                35
+              ],
+              [
+                66,
+                27
+              ],
+              [
+                68,
+                53
+              ],
+              [
+                72,
+                81
+              ],
+              [
+                80,
+                75
+              ],
+              [
+                96,
+                89
+              ]
+            ],
+            "inverse_cost_a2": 8,
+            "label": "unchanged_weights",
+            "nonzero_missed_seed_values": 71,
+            "output_span_dimension": 3,
+            "seed_degree": 2,
+            "successful_seed_values": 56,
+            "weights": [
+              1,
+              3,
+              9
+            ]
+          },
+          {
+            "canonical_coefficients": [
+              [
+                1,
+                58
+              ],
+              [
+                2,
+                35
+              ],
+              [
+                3,
+                33
+              ],
+              [
+                4,
+                100
+              ],
+              [
+                5,
+                112
+              ],
+              [
+                6,
+                44
+              ],
+              [
+                8,
+                104
+              ],
+              [
+                9,
+                9
+              ],
+              [
+                10,
+                39
+              ],
+              [
+                12,
+                47
+              ],
+              [
+                16,
+                19
+              ],
+              [
+                17,
+                127
+              ],
+              [
+                18,
+                88
+              ],
+              [
+                20,
+                53
+              ],
+              [
+                24,
+                92
+              ],
+              [
+                32,
+                95
+              ],
+              [
+                33,
+                69
+              ],
+              [
+                34,
+                75
+              ],
+              [
+                36,
+                29
+              ],
+              [
+                40,
+                8
+              ],
+              [
+                48,
+                64
+              ],
+              [
+                64,
+                90
+              ],
+              [
+                65,
+                15
+              ],
+              [
+                66,
+                109
+              ],
+              [
+                68,
+                32
+              ],
+              [
+                72,
+                89
+              ],
+              [
+                80,
+                115
+              ]
+            ],
+            "inverse_cost_a2": 7,
+            "label": "all_independent_weights_optimum",
+            "nonzero_missed_seed_values": 71,
+            "output_span_dimension": 3,
+            "seed_degree": 2,
+            "successful_seed_values": 56,
+            "weights": [
+              1,
+              51,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "all_weight_search_excluded_caps": [
+          {
+            "D": 0,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 1,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 2,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 3,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 4,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 5,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 6,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 7,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          }
+        ],
+        "b": 8,
+        "factor_masks": [
+          14,
+          22,
+          7,
+          16,
+          5,
+          25
+        ],
+        "factor_span_dimension": 5,
+        "flat_component_inverse_cost_a2": 9,
+        "rank_three_lower_bound_a2": 7,
+        "residual_support_density": "9/16",
+        "seed_modulus": 283,
+        "variants": [
+          {
+            "canonical_coefficients": [
+              [
+                1,
+                27
+              ],
+              [
+                2,
+                102
+              ],
+              [
+                3,
+                232
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                5,
+                96
+              ],
+              [
+                6,
+                99
+              ],
+              [
+                8,
+                173
+              ],
+              [
+                9,
+                31
+              ],
+              [
+                10,
+                241
+              ],
+              [
+                12,
+                95
+              ],
+              [
+                16,
+                101
+              ],
+              [
+                17,
+                181
+              ],
+              [
+                18,
+                203
+              ],
+              [
+                20,
+                104
+              ],
+              [
+                24,
+                64
+              ],
+              [
+                32,
+                147
+              ],
+              [
+                33,
+                60
+              ],
+              [
+                34,
+                77
+              ],
+              [
+                36,
+                96
+              ],
+              [
+                48,
+                103
+              ],
+              [
+                64,
+                201
+              ],
+              [
+                66,
+                176
+              ],
+              [
+                68,
+                221
+              ],
+              [
+                72,
+                71
+              ],
+              [
+                80,
+                8
+              ],
+              [
+                96,
+                165
+              ],
+              [
+                128,
+                230
+              ],
+              [
+                129,
+                141
+              ],
+              [
+                130,
+                106
+              ],
+              [
+                132,
+                79
+              ],
+              [
+                136,
+                39
+              ],
+              [
+                144,
+                58
+              ],
+              [
+                160,
+                155
+              ],
+              [
+                192,
+                219
+              ]
+            ],
+            "inverse_cost_a2": 9,
+            "label": "unchanged_weights",
+            "nonzero_missed_seed_values": 143,
+            "output_span_dimension": 3,
+            "seed_degree": 2,
+            "successful_seed_values": 112,
+            "weights": [
+              1,
+              3,
+              9
+            ]
+          },
+          {
+            "canonical_coefficients": [
+              [
+                1,
+                78
+              ],
+              [
+                2,
+                25
+              ],
+              [
+                3,
+                14
+              ],
+              [
+                4,
+                224
+              ],
+              [
+                5,
+                247
+              ],
+              [
+                6,
+                185
+              ],
+              [
+                8,
+                102
+              ],
+              [
+                9,
+                92
+              ],
+              [
+                10,
+                210
+              ],
+              [
+                12,
+                210
+              ],
+              [
+                16,
+                19
+              ],
+              [
+                17,
+                159
+              ],
+              [
+                18,
+                182
+              ],
+              [
+                20,
+                213
+              ],
+              [
+                24,
+                181
+              ],
+              [
+                32,
+                2
+              ],
+              [
+                33,
+                92
+              ],
+              [
+                34,
+                137
+              ],
+              [
+                36,
+                158
+              ],
+              [
+                40,
+                231
+              ],
+              [
+                48,
+                216
+              ],
+              [
+                64,
+                6
+              ],
+              [
+                65,
+                116
+              ],
+              [
+                66,
+                132
+              ],
+              [
+                68,
+                62
+              ],
+              [
+                72,
+                227
+              ],
+              [
+                80,
+                86
+              ],
+              [
+                96,
+                168
+              ],
+              [
+                128,
+                199
+              ],
+              [
+                129,
+                160
+              ],
+              [
+                130,
+                64
+              ],
+              [
+                132,
+                119
+              ],
+              [
+                136,
+                46
+              ],
+              [
+                144,
+                61
+              ],
+              [
+                160,
+                117
+              ]
+            ],
+            "inverse_cost_a2": 8,
+            "label": "all_independent_weights_optimum",
+            "nonzero_missed_seed_values": 143,
+            "output_span_dimension": 3,
+            "seed_degree": 2,
+            "successful_seed_values": 112,
+            "weights": [
+              1,
+              7,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "all_weight_search_excluded_caps": [
+          {
+            "D": 0,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 1,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 2,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 3,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 4,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 5,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 6,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 7,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 8,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          }
+        ],
+        "b": 9,
+        "factor_masks": [
+          14,
+          22,
+          7,
+          16,
+          5,
+          25
+        ],
+        "factor_span_dimension": 5,
+        "flat_component_inverse_cost_a2": 10,
+        "rank_three_lower_bound_a2": 8,
+        "residual_support_density": "9/16",
+        "seed_modulus": 515,
+        "variants": [
+          {
+            "canonical_coefficients": [
+              [
+                1,
+                16
+              ],
+              [
+                2,
+                278
+              ],
+              [
+                3,
+                307
+              ],
+              [
+                4,
+                149
+              ],
+              [
+                5,
+                467
+              ],
+              [
+                6,
+                131
+              ],
+              [
+                8,
+                174
+              ],
+              [
+                9,
+                270
+              ],
+              [
+                10,
+                469
+              ],
+              [
+                12,
+                246
+              ],
+              [
+                16,
+                198
+              ],
+              [
+                17,
+                170
+              ],
+              [
+                18,
+                339
+              ],
+              [
+                20,
+                178
+              ],
+              [
+                24,
+                187
+              ],
+              [
+                32,
+                162
+              ],
+              [
+                33,
+                46
+              ],
+              [
+                34,
+                58
+              ],
+              [
+                36,
+                177
+              ],
+              [
+                40,
+                412
+              ],
+              [
+                48,
+                145
+              ],
+              [
+                64,
+                376
+              ],
+              [
+                65,
+                482
+              ],
+              [
+                66,
+                494
+              ],
+              [
+                68,
+                111
+              ],
+              [
+                72,
+                9
+              ],
+              [
+                80,
+                58
+              ],
+              [
+                96,
+                9
+              ],
+              [
+                128,
+                6
+              ],
+              [
+                129,
+                506
+              ],
+              [
+                130,
+                404
+              ],
+              [
+                132,
+                297
+              ],
+              [
+                136,
+                333
+              ],
+              [
+                144,
+                47
+              ],
+              [
+                160,
+                360
+              ],
+              [
+                192,
+                384
+              ],
+              [
+                256,
+                46
+              ],
+              [
+                257,
+                247
+              ],
+              [
+                258,
+                241
+              ],
+              [
+                260,
+                458
+              ],
+              [
+                264,
+                72
+              ],
+              [
+                272,
+                282
+              ],
+              [
+                288,
+                383
+              ],
+              [
+                320,
+                377
+              ],
+              [
+                384,
+                26
+              ]
+            ],
+            "inverse_cost_a2": 10,
+            "label": "unchanged_weights",
+            "nonzero_missed_seed_values": 287,
+            "output_span_dimension": 3,
+            "seed_degree": 2,
+            "successful_seed_values": 224,
+            "weights": [
+              1,
+              3,
+              9
+            ]
+          },
+          {
+            "canonical_coefficients": [
+              [
+                1,
+                341
+              ],
+              [
+                2,
+                128
+              ],
+              [
+                3,
+                465
+              ],
+              [
+                4,
+                272
+              ],
+              [
+                5,
+                35
+              ],
+              [
+                6,
+                309
+              ],
+              [
+                8,
+                211
+              ],
+              [
+                9,
+                454
+              ],
+              [
+                10,
+                229
+              ],
+              [
+                12,
+                252
+              ],
+              [
+                16,
+                46
+              ],
+              [
+                17,
+                149
+              ],
+              [
+                18,
+                305
+              ],
+              [
+                20,
+                93
+              ],
+              [
+                24,
+                61
+              ],
+              [
+                32,
+                100
+              ],
+              [
+                33,
+                392
+              ],
+              [
+                34,
+                330
+              ],
+              [
+                36,
+                380
+              ],
+              [
+                40,
+                357
+              ],
+              [
+                48,
+                310
+              ],
+              [
+                64,
+                355
+              ],
+              [
+                65,
+                179
+              ],
+              [
+                66,
+                390
+              ],
+              [
+                68,
+                457
+              ],
+              [
+                72,
+                69
+              ],
+              [
+                80,
+                469
+              ],
+              [
+                96,
+                192
+              ],
+              [
+                128,
+                389
+              ],
+              [
+                129,
+                6
+              ],
+              [
+                130,
+                194
+              ],
+              [
+                132,
+                139
+              ],
+              [
+                136,
+                273
+              ],
+              [
+                144,
+                56
+              ],
+              [
+                160,
+                35
+              ],
+              [
+                192,
+                495
+              ],
+              [
+                256,
+                184
+              ],
+              [
+                257,
+                63
+              ],
+              [
+                258,
+                424
+              ],
+              [
+                260,
+                98
+              ],
+              [
+                264,
+                67
+              ],
+              [
+                272,
+                451
+              ],
+              [
+                288,
+                487
+              ],
+              [
+                320,
+                421
+              ]
+            ],
+            "inverse_cost_a2": 9,
+            "label": "all_independent_weights_optimum",
+            "nonzero_missed_seed_values": 287,
+            "output_span_dimension": 3,
+            "seed_degree": 2,
+            "successful_seed_values": 224,
+            "weights": [
+              1,
+              19,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "all_weight_search_excluded_caps": [
+          {
+            "D": 0,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 1,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 2,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 3,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 4,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 5,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 6,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 7,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 8,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          },
+          {
+            "D": 9,
+            "field_rank": 2,
+            "reason": "inconsistent field equations"
+          }
+        ],
+        "b": 10,
+        "factor_masks": [
+          14,
+          22,
+          7,
+          16,
+          5,
+          25
+        ],
+        "factor_span_dimension": 5,
+        "flat_component_inverse_cost_a2": 11,
+        "rank_three_lower_bound_a2": 9,
+        "residual_support_density": "9/16",
+        "seed_modulus": 1033,
+        "variants": [
+          {
+            "canonical_coefficients": [
+              [
+                1,
+                502
+              ],
+              [
+                2,
+                423
+              ],
+              [
+                3,
+                955
+              ],
+              [
+                4,
+                693
+              ],
+              [
+                5,
+                658
+              ],
+              [
+                6,
+                777
+              ],
+              [
+                8,
+                207
+              ],
+              [
+                9,
+                72
+              ],
+              [
+                10,
+                447
+              ],
+              [
+                12,
+                1018
+              ],
+              [
+                16,
+                980
+              ],
+              [
+                17,
+                881
+              ],
+              [
+                18,
+                915
+              ],
+              [
+                20,
+                697
+              ],
+              [
+                24,
+                469
+              ],
+              [
+                32,
+                118
+              ],
+              [
+                33,
+                966
+              ],
+              [
+                34,
+                1011
+              ],
+              [
+                36,
+                941
+              ],
+              [
+                40,
+                261
+              ],
+              [
+                48,
+                976
+              ],
+              [
+                64,
+                529
+              ],
+              [
+                65,
+                655
+              ],
+              [
+                66,
+                822
+              ],
+              [
+                68,
+                392
+              ],
+              [
+                72,
+                643
+              ],
+              [
+                80,
+                586
+              ],
+              [
+                96,
+                766
+              ],
+              [
+                128,
+                834
+              ],
+              [
+                129,
+                72
+              ],
+              [
+                130,
+                968
+              ],
+              [
+                132,
+                771
+              ],
+              [
+                136,
+                941
+              ],
+              [
+                144,
+                458
+              ],
+              [
+                160,
+                1001
+              ],
+              [
+                192,
+                993
+              ],
+              [
+                256,
+                485
+              ],
+              [
+                257,
+                46
+              ],
+              [
+                258,
+                323
+              ],
+              [
+                260,
+                366
+              ],
+              [
+                264,
+                281
+              ],
+              [
+                272,
+                937
+              ],
+              [
+                288,
+                49
+              ],
+              [
+                320,
+                24
+              ],
+              [
+                384,
+                419
+              ],
+              [
+                512,
+                311
+              ],
+              [
+                513,
+                991
+              ],
+              [
+                514,
+                835
+              ],
+              [
+                516,
+                977
+              ],
+              [
+                520,
+                792
+              ],
+              [
+                528,
+                747
+              ],
+              [
+                544,
+                565
+              ],
+              [
+                576,
+                478
+              ],
+              [
+                640,
+                588
+              ],
+              [
+                768,
+                549
+              ]
+            ],
+            "inverse_cost_a2": 11,
+            "label": "unchanged_weights",
+            "nonzero_missed_seed_values": 575,
+            "output_span_dimension": 3,
+            "seed_degree": 2,
+            "successful_seed_values": 448,
+            "weights": [
+              1,
+              3,
+              9
+            ]
+          },
+          {
+            "canonical_coefficients": [
+              [
+                1,
+                650
+              ],
+              [
+                2,
+                92
+              ],
+              [
+                3,
+                765
+              ],
+              [
+                4,
+                736
+              ],
+              [
+                5,
+                156
+              ],
+              [
+                6,
+                192
+              ],
+              [
+                8,
+                38
+              ],
+              [
+                9,
+                339
+              ],
+              [
+                10,
+                976
+              ],
+              [
+                12,
+                367
+              ],
+              [
+                16,
+                670
+              ],
+              [
+                17,
+                480
+              ],
+              [
+                18,
+                774
+              ],
+              [
+                20,
+                408
+              ],
+              [
+                24,
+                446
+              ],
+              [
+                32,
+                612
+              ],
+              [
+                33,
+                720
+              ],
+              [
+                34,
+                81
+              ],
+              [
+                36,
+                811
+              ],
+              [
+                40,
+                152
+              ],
+              [
+                48,
+                523
+              ],
+              [
+                64,
+                952
+              ],
+              [
+                65,
+                112
+              ],
+              [
+                66,
+                754
+              ],
+              [
+                68,
+                35
+              ],
+              [
+                72,
+                217
+              ],
+              [
+                80,
+                487
+              ],
+              [
+                96,
+                600
+              ],
+              [
+                128,
+                822
+              ],
+              [
+                129,
+                41
+              ],
+              [
+                130,
+                225
+              ],
+              [
+                132,
+                575
+              ],
+              [
+                136,
+                416
+              ],
+              [
+                144,
+                340
+              ],
+              [
+                160,
+                131
+              ],
+              [
+                192,
+                916
+              ],
+              [
+                256,
+                176
+              ],
+              [
+                257,
+                1008
+              ],
+              [
+                258,
+                672
+              ],
+              [
+                260,
+                276
+              ],
+              [
+                264,
+                362
+              ],
+              [
+                272,
+                581
+              ],
+              [
+                288,
+                463
+              ],
+              [
+                320,
+                469
+              ],
+              [
+                384,
+                612
+              ],
+              [
+                512,
+                215
+              ],
+              [
+                513,
+                902
+              ],
+              [
+                514,
+                758
+              ],
+              [
+                516,
+                217
+              ],
+              [
+                520,
+                598
+              ],
+              [
+                528,
+                886
+              ],
+              [
+                544,
+                364
+              ],
+              [
+                576,
+                932
+              ],
+              [
+                640,
+                818
+              ]
+            ],
+            "inverse_cost_a2": 10,
+            "label": "all_independent_weights_optimum",
+            "nonzero_missed_seed_values": 575,
+            "output_span_dimension": 3,
+            "seed_degree": 2,
+            "successful_seed_values": 448,
+            "weights": [
+              1,
+              202,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "scope": "fixed coordinate padding and every independent output-weight pair in GF(2^b); not every orientation or ambient-field weight pair"
+  },
+  "dependent_product_attacks": {
+    "dependent_amplitude_trials": 496,
+    "dependent_factor_trials": 841,
+    "equality_examples": [
+      {
+        "a": 2,
+        "b": 2,
+        "factor_span": 2,
+        "inverse_cost": 3,
+        "nonzero_weighted_products": 1,
+        "output_bits": 2,
+        "output_weight_span": 1
+      },
+      {
+        "a": 2,
+        "b": 2,
+        "factor_span": 2,
+        "inverse_cost": 3,
+        "nonzero_weighted_products": 1,
+        "output_bits": 2,
+        "output_weight_span": 1
+      },
+      {
+        "a": 2,
+        "b": 2,
+        "factor_span": 2,
+        "inverse_cost": 3,
+        "nonzero_weighted_products": 1,
+        "output_bits": 2,
+        "output_weight_span": 1
+      },
+      {
+        "a": 3,
+        "b": 2,
+        "factor_span": 2,
+        "inverse_cost": 5,
+        "nonzero_weighted_products": 1,
+        "output_bits": 2,
+        "output_weight_span": 1
+      },
+      {
+        "a": 2,
+        "b": 3,
+        "factor_span": 2,
+        "inverse_cost": 4,
+        "nonzero_weighted_products": 1,
+        "output_bits": 3,
+        "output_weight_span": 1
+      },
+      {
+        "a": 3,
+        "b": 3,
+        "factor_span": 2,
+        "inverse_cost": 6,
+        "nonzero_weighted_products": 1,
+        "output_bits": 3,
+        "output_weight_span": 1
+      },
+      {
+        "a": 3,
+        "b": 3,
+        "factor_span": 2,
+        "inverse_cost": 6,
+        "nonzero_weighted_products": 1,
+        "output_bits": 3,
+        "output_weight_span": 1
+      },
+      {
+        "a": 3,
+        "b": 3,
+        "factor_span": 2,
+        "inverse_cost": 6,
+        "nonzero_weighted_products": 1,
+        "output_bits": 3,
+        "output_weight_span": 1
+      },
+      {
+        "a": 3,
+        "b": 3,
+        "factor_span": 2,
+        "inverse_cost": 6,
+        "nonzero_weighted_products": 1,
+        "output_bits": 3,
+        "output_weight_span": 1
+      },
+      {
+        "a": 2,
+        "b": 4,
+        "factor_span": 2,
+        "inverse_cost": 5,
+        "nonzero_weighted_products": 1,
+        "output_bits": 4,
+        "output_weight_span": 1
+      },
+      {
+        "a": 2,
+        "b": 4,
+        "factor_span": 2,
+        "inverse_cost": 5,
+        "nonzero_weighted_products": 1,
+        "output_bits": 4,
+        "output_weight_span": 1
+      },
+      {
+        "a": 2,
+        "b": 4,
+        "factor_span": 2,
+        "inverse_cost": 5,
+        "nonzero_weighted_products": 1,
+        "output_bits": 4,
+        "output_weight_span": 1
+      }
+    ],
+    "full_interpolation_checks": 44,
+    "independent_factor_trials": 119,
+    "nonzero_quadratic_guard_mutant": {
+      "a": 2,
+      "actual_inverse_cost": 1,
+      "b": 5,
+      "products": 2,
+      "quadratic_part_nonzero": false,
+      "remaining_seed": "Y",
+      "same_product": "l_1*l_2 twice with weight1",
+      "unguarded_claimed_lower_bound": 5
+    },
+    "nonzero_quadratic_trials": 736,
+    "quadratic_part_vanished": 224,
+    "random_seed": 6002026,
+    "trials": 960
+  },
+  "direct_norm_lifts": [
+    {
+      "a": 2,
+      "ambient_modulus": 1033,
+      "b": 5,
+      "flag_degree": 4,
+      "inputs_evaluated": 1024,
+      "inverse_degree": 4,
+      "joint_nonzero_misses": 561,
+      "variant": "unchanged_weights"
+    },
+    {
+      "a": 2,
+      "ambient_modulus": 1033,
+      "b": 5,
+      "flag_degree": 4,
+      "inputs_evaluated": 1024,
+      "inverse_degree": 4,
+      "joint_nonzero_misses": 561,
+      "variant": "all_independent_weights_optimum"
+    },
+    {
+      "a": 2,
+      "ambient_modulus": 4105,
+      "b": 6,
+      "flag_degree": 4,
+      "inputs_evaluated": 4096,
+      "inverse_degree": 7,
+      "joint_nonzero_misses": 2275,
+      "variant": "unchanged_weights"
+    },
+    {
+      "a": 2,
+      "ambient_modulus": 4105,
+      "b": 6,
+      "flag_degree": 4,
+      "inputs_evaluated": 4096,
+      "inverse_degree": 6,
+      "joint_nonzero_misses": 2275,
+      "variant": "all_independent_weights_optimum"
+    }
+  ],
+  "field_fixtures": [
+    {
+      "bits": 2,
+      "generator": 2,
+      "modulus": 7,
+      "multiplication_controls": 16
+    },
+    {
+      "bits": 3,
+      "generator": 2,
+      "modulus": 11,
+      "multiplication_controls": 64
+    },
+    {
+      "bits": 4,
+      "generator": 2,
+      "modulus": 19,
+      "multiplication_controls": 256
+    },
+    {
+      "bits": 5,
+      "generator": 2,
+      "modulus": 37,
+      "multiplication_controls": 128
+    },
+    {
+      "bits": 6,
+      "generator": 2,
+      "modulus": 67,
+      "multiplication_controls": 128
+    },
+    {
+      "bits": 7,
+      "generator": 2,
+      "modulus": 131,
+      "multiplication_controls": 128
+    },
+    {
+      "bits": 8,
+      "generator": 3,
+      "modulus": 283,
+      "multiplication_controls": 128
+    },
+    {
+      "bits": 9,
+      "generator": 7,
+      "modulus": 515,
+      "multiplication_controls": 128
+    },
+    {
+      "bits": 10,
+      "generator": 2,
+      "modulus": 1033,
+      "multiplication_controls": 128
+    },
+    {
+      "bits": 12,
+      "generator": 3,
+      "modulus": 4105,
+      "multiplication_controls": 128
+    },
+    {
+      "bits": 15,
+      "generator": 2,
+      "modulus": 32771,
+      "multiplication_controls": 128
+    }
+  ],
+  "known_quadratic_bent_family": {
+    "cases": [
+      {
+        "affine_coefficients": [
+          1,
+          1
+        ],
+        "b": 2,
+        "binary_products": 1,
+        "costs": [
+          {
+            "a": 2,
+            "flag_cost": 4,
+            "inverse_cost": 3,
+            "joint_cost": 4,
+            "product_bound": 3
+          },
+          {
+            "a": 3,
+            "flag_cost": 6,
+            "inverse_cost": 5,
+            "joint_cost": 6,
+            "product_bound": 5
+          }
+        ],
+        "factor_masks": [
+          1,
+          2
+        ],
+        "h": 1,
+        "missed_nonzero_seed_values": 0,
+        "output_span_dimension": 1,
+        "polar_rank": 2,
+        "seed_modulus": 7,
+        "successful_seed_values": 3,
+        "trace_weight": 1
+      },
+      {
+        "affine_coefficients": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "b": 4,
+        "binary_products": 2,
+        "costs": [
+          {
+            "a": 2,
+            "flag_cost": 4,
+            "inverse_cost": 4,
+            "joint_cost": 4,
+            "product_bound": 4
+          },
+          {
+            "a": 3,
+            "flag_cost": 6,
+            "inverse_cost": 6,
+            "joint_cost": 6,
+            "product_bound": 6
+          }
+        ],
+        "factor_masks": [
+          7,
+          8,
+          2,
+          4
+        ],
+        "h": 2,
+        "missed_nonzero_seed_values": 5,
+        "output_span_dimension": 1,
+        "polar_rank": 4,
+        "seed_modulus": 19,
+        "successful_seed_values": 10,
+        "trace_weight": 1
+      },
+      {
+        "affine_coefficients": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "b": 4,
+        "binary_products": 2,
+        "costs": [
+          {
+            "a": 2,
+            "flag_cost": 4,
+            "inverse_cost": 4,
+            "joint_cost": 4,
+            "product_bound": 4
+          },
+          {
+            "a": 3,
+            "flag_cost": 6,
+            "inverse_cost": 6,
+            "joint_cost": 6,
+            "product_bound": 6
+          }
+        ],
+        "factor_masks": [
+          13,
+          6,
+          4,
+          8
+        ],
+        "h": 2,
+        "missed_nonzero_seed_values": 5,
+        "output_span_dimension": 1,
+        "polar_rank": 4,
+        "seed_modulus": 19,
+        "successful_seed_values": 10,
+        "trace_weight": 6
+      },
+      {
+        "affine_coefficients": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "b": 4,
+        "binary_products": 2,
+        "costs": [
+          {
+            "a": 2,
+            "flag_cost": 4,
+            "inverse_cost": 4,
+            "joint_cost": 4,
+            "product_bound": 4
+          },
+          {
+            "a": 3,
+            "flag_cost": 6,
+            "inverse_cost": 6,
+            "joint_cost": 6,
+            "product_bound": 6
+          }
+        ],
+        "factor_masks": [
+          1,
+          14,
+          4,
+          8
+        ],
+        "h": 2,
+        "missed_nonzero_seed_values": 5,
+        "output_span_dimension": 1,
+        "polar_rank": 4,
+        "seed_modulus": 19,
+        "successful_seed_values": 10,
+        "trace_weight": 7
+      },
+      {
+        "affine_coefficients": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "b": 6,
+        "binary_products": 3,
+        "costs": [
+          {
+            "a": 2,
+            "flag_cost": 4,
+            "inverse_cost": 5,
+            "joint_cost": 5,
+            "product_bound": 5
+          },
+          {
+            "a": 3,
+            "flag_cost": 6,
+            "inverse_cost": 7,
+            "joint_cost": 7,
+            "product_bound": 7
+          }
+        ],
+        "factor_masks": [
+          29,
+          32,
+          18,
+          12,
+          8,
+          16
+        ],
+        "h": 3,
+        "missed_nonzero_seed_values": 27,
+        "output_span_dimension": 1,
+        "polar_rank": 6,
+        "seed_modulus": 67,
+        "successful_seed_values": 36,
+        "trace_weight": 1
+      },
+      {
+        "affine_coefficients": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "b": 6,
+        "binary_products": 3,
+        "costs": [
+          {
+            "a": 2,
+            "flag_cost": 4,
+            "inverse_cost": 5,
+            "joint_cost": 5,
+            "product_bound": 5
+          },
+          {
+            "a": 3,
+            "flag_cost": 6,
+            "inverse_cost": 7,
+            "joint_cost": 7,
+            "product_bound": 7
+          }
+        ],
+        "factor_masks": [
+          27,
+          28,
+          18,
+          40,
+          16,
+          32
+        ],
+        "h": 3,
+        "missed_nonzero_seed_values": 27,
+        "output_span_dimension": 1,
+        "polar_rank": 6,
+        "seed_modulus": 67,
+        "successful_seed_values": 36,
+        "trace_weight": 14
+      },
+      {
+        "affine_coefficients": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "b": 6,
+        "binary_products": 3,
+        "costs": [
+          {
+            "a": 2,
+            "flag_cost": 4,
+            "inverse_cost": 5,
+            "joint_cost": 5,
+            "product_bound": 5
+          },
+          {
+            "a": 3,
+            "flag_cost": 6,
+            "inverse_cost": 7,
+            "joint_cost": 7,
+            "product_bound": 7
+          }
+        ],
+        "factor_masks": [
+          41,
+          60,
+          34,
+          56,
+          16,
+          32
+        ],
+        "h": 3,
+        "missed_nonzero_seed_values": 27,
+        "output_span_dimension": 1,
+        "polar_rank": 6,
+        "seed_modulus": 67,
+        "successful_seed_values": 36,
+        "trace_weight": 15
+      },
+      {
+        "affine_coefficients": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "b": 6,
+        "binary_products": 3,
+        "costs": [
+          {
+            "a": 2,
+            "flag_cost": 4,
+            "inverse_cost": 5,
+            "joint_cost": 5,
+            "product_bound": 5
+          },
+          {
+            "a": 3,
+            "flag_cost": 6,
+            "inverse_cost": 7,
+            "joint_cost": 7,
+            "product_bound": 7
+          }
+        ],
+        "factor_masks": [
+          13,
+          26,
+          44,
+          48,
+          8,
+          32
+        ],
+        "h": 3,
+        "missed_nonzero_seed_values": 27,
+        "output_span_dimension": 1,
+        "polar_rank": 6,
+        "seed_modulus": 67,
+        "successful_seed_values": 36,
+        "trace_weight": 22
+      },
+      {
+        "affine_coefficients": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "b": 6,
+        "binary_products": 3,
+        "costs": [
+          {
+            "a": 2,
+            "flag_cost": 4,
+            "inverse_cost": 5,
+            "joint_cost": 5,
+            "product_bound": 5
+          },
+          {
+            "a": 3,
+            "flag_cost": 6,
+            "inverse_cost": 7,
+            "joint_cost": 7,
+            "product_bound": 7
+          }
+        ],
+        "factor_masks": [
+          1,
+          58,
+          36,
+          24,
+          16,
+          32
+        ],
+        "h": 3,
+        "missed_nonzero_seed_values": 27,
+        "output_span_dimension": 1,
+        "polar_rank": 6,
+        "seed_modulus": 67,
+        "successful_seed_values": 36,
+        "trace_weight": 23
+      },
+      {
+        "affine_coefficients": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "b": 6,
+        "binary_products": 3,
+        "costs": [
+          {
+            "a": 2,
+            "flag_cost": 4,
+            "inverse_cost": 5,
+            "joint_cost": 5,
+            "product_bound": 5
+          },
+          {
+            "a": 3,
+            "flag_cost": 6,
+            "inverse_cost": 7,
+            "joint_cost": 7,
+            "product_bound": 7
+          }
+        ],
+        "factor_masks": [
+          57,
+          6,
+          20,
+          8,
+          16,
+          32
+        ],
+        "h": 3,
+        "missed_nonzero_seed_values": 27,
+        "output_span_dimension": 1,
+        "polar_rank": 6,
+        "seed_modulus": 67,
+        "successful_seed_values": 36,
+        "trace_weight": 24
+      },
+      {
+        "affine_coefficients": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "b": 6,
+        "binary_products": 3,
+        "costs": [
+          {
+            "a": 2,
+            "flag_cost": 4,
+            "inverse_cost": 5,
+            "joint_cost": 5,
+            "product_bound": 5
+          },
+          {
+            "a": 3,
+            "flag_cost": 6,
+            "inverse_cost": 7,
+            "joint_cost": 7,
+            "product_bound": 7
+          }
+        ],
+        "factor_masks": [
+          53,
+          38,
+          44,
+          16,
+          8,
+          32
+        ],
+        "h": 3,
+        "missed_nonzero_seed_values": 27,
+        "output_span_dimension": 1,
+        "polar_rank": 6,
+        "seed_modulus": 67,
+        "successful_seed_values": 36,
+        "trace_weight": 25
+      },
+      {
+        "affine_coefficients": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "b": 8,
+        "binary_products": 4,
+        "costs": [
+          {
+            "a": 2,
+            "flag_cost": 4,
+            "inverse_cost": 6,
+            "joint_cost": 6,
+            "product_bound": 6
+          },
+          {
+            "a": 3,
+            "flag_cost": 6,
+            "inverse_cost": 8,
+            "joint_cost": 8,
+            "product_bound": 8
+          }
+        ],
+        "factor_masks": [
+          215,
+          160,
+          218,
+          92,
+          24,
+          128,
+          16,
+          64
+        ],
+        "h": 4,
+        "missed_nonzero_seed_values": 119,
+        "output_span_dimension": 1,
+        "polar_rank": 8,
+        "seed_modulus": 283,
+        "successful_seed_values": 136,
+        "trace_weight": 1
+      },
+      {
+        "affine_coefficients": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "b": 8,
+        "binary_products": 4,
+        "costs": [
+          {
+            "a": 2,
+            "flag_cost": 4,
+            "inverse_cost": 6,
+            "joint_cost": 6,
+            "product_bound": 6
+          },
+          {
+            "a": 3,
+            "flag_cost": 6,
+            "inverse_cost": 8,
+            "joint_cost": 8,
+            "product_bound": 8
+          }
+        ],
+        "factor_masks": [
+          49,
+          124,
+          194,
+          224,
+          72,
+          208,
+          64,
+          128
+        ],
+        "h": 4,
+        "missed_nonzero_seed_values": 119,
+        "output_span_dimension": 1,
+        "polar_rank": 8,
+        "seed_modulus": 283,
+        "successful_seed_values": 136,
+        "trace_weight": 12
+      },
+      {
+        "affine_coefficients": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "b": 8,
+        "binary_products": 4,
+        "costs": [
+          {
+            "a": 2,
+            "flag_cost": 4,
+            "inverse_cost": 6,
+            "joint_cost": 6,
+            "product_bound": 6
+          },
+          {
+            "a": 3,
+            "flag_cost": 6,
+            "inverse_cost": 8,
+            "joint_cost": 8,
+            "product_bound": 8
+          }
+        ],
+        "factor_masks": [
+          75,
+          220,
+          170,
+          192,
+          168,
+          176,
+          32,
+          128
+        ],
+        "h": 4,
+        "missed_nonzero_seed_values": 119,
+        "output_span_dimension": 1,
+        "polar_rank": 8,
+        "seed_modulus": 283,
+        "successful_seed_values": 136,
+        "trace_weight": 13
+      },
+      {
+        "affine_coefficients": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "b": 8,
+        "binary_products": 4,
+        "costs": [
+          {
+            "a": 2,
+            "flag_cost": 4,
+            "inverse_cost": 6,
+            "joint_cost": 6,
+            "product_bound": 6
+          },
+          {
+            "a": 3,
+            "flag_cost": 6,
+            "inverse_cost": 8,
+            "joint_cost": 8,
+            "product_bound": 8
+          }
+        ],
+        "factor_masks": [
+          33,
+          208,
+          138,
+          228,
+          8,
+          96,
+          64,
+          128
+        ],
+        "h": 4,
+        "missed_nonzero_seed_values": 119,
+        "output_span_dimension": 1,
+        "polar_rank": 8,
+        "seed_modulus": 283,
+        "successful_seed_values": 136,
+        "trace_weight": 80
+      },
+      {
+        "affine_coefficients": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "b": 8,
+        "binary_products": 4,
+        "costs": [
+          {
+            "a": 2,
+            "flag_cost": 4,
+            "inverse_cost": 6,
+            "joint_cost": 6,
+            "product_bound": 6
+          },
+          {
+            "a": 3,
+            "flag_cost": 6,
+            "inverse_cost": 8,
+            "joint_cost": 8,
+            "product_bound": 8
+          }
+        ],
+        "factor_masks": [
+          199,
+          112,
+          130,
+          104,
+          36,
+          128,
+          32,
+          64
+        ],
+        "h": 4,
+        "missed_nonzero_seed_values": 119,
+        "output_span_dimension": 1,
+        "polar_rank": 8,
+        "seed_modulus": 283,
+        "successful_seed_values": 136,
+        "trace_weight": 81
+      },
+      {
+        "affine_coefficients": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "b": 8,
+        "binary_products": 4,
+        "costs": [
+          {
+            "a": 2,
+            "flag_cost": 4,
+            "inverse_cost": 6,
+            "joint_cost": 6,
+            "product_bound": 6
+          },
+          {
+            "a": 3,
+            "flag_cost": 6,
+            "inverse_cost": 8,
+            "joint_cost": 8,
+            "product_bound": 8
+          }
+        ],
+        "factor_masks": [
+          187,
+          172,
+          114,
+          168,
+          16,
+          32,
+          64,
+          128
+        ],
+        "h": 4,
+        "missed_nonzero_seed_values": 119,
+        "output_span_dimension": 1,
+        "polar_rank": 8,
+        "seed_modulus": 283,
+        "successful_seed_values": 136,
+        "trace_weight": 92
+      },
+      {
+        "affine_coefficients": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "b": 8,
+        "binary_products": 4,
+        "costs": [
+          {
+            "a": 2,
+            "flag_cost": 4,
+            "inverse_cost": 6,
+            "joint_cost": 6,
+            "product_bound": 6
+          },
+          {
+            "a": 3,
+            "flag_cost": 6,
+            "inverse_cost": 8,
+            "joint_cost": 8,
+            "product_bound": 8
+          }
+        ],
+        "factor_masks": [
+          193,
+          12,
+          162,
+          248,
+          80,
+          96,
+          64,
+          128
+        ],
+        "h": 4,
+        "missed_nonzero_seed_values": 119,
+        "output_span_dimension": 1,
+        "polar_rank": 8,
+        "seed_modulus": 283,
+        "successful_seed_values": 136,
+        "trace_weight": 93
+      },
+      {
+        "affine_coefficients": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "b": 8,
+        "binary_products": 4,
+        "costs": [
+          {
+            "a": 2,
+            "flag_cost": 4,
+            "inverse_cost": 6,
+            "joint_cost": 6,
+            "product_bound": 6
+          },
+          {
+            "a": 3,
+            "flag_cost": 6,
+            "inverse_cost": 8,
+            "joint_cost": 8,
+            "product_bound": 8
+          }
+        ],
+        "factor_masks": [
+          93,
+          2,
+          236,
+          176,
+          200,
+          160,
+          64,
+          128
+        ],
+        "h": 4,
+        "missed_nonzero_seed_values": 119,
+        "output_span_dimension": 1,
+        "polar_rank": 8,
+        "seed_modulus": 283,
+        "successful_seed_values": 136,
+        "trace_weight": 176
+      },
+      {
+        "affine_coefficients": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "b": 8,
+        "binary_products": 4,
+        "costs": [
+          {
+            "a": 2,
+            "flag_cost": 4,
+            "inverse_cost": 6,
+            "joint_cost": 6,
+            "product_bound": 6
+          },
+          {
+            "a": 3,
+            "flag_cost": 6,
+            "inverse_cost": 8,
+            "joint_cost": 8,
+            "product_bound": 8
+          }
+        ],
+        "factor_masks": [
+          161,
+          162,
+          20,
+          200,
+          176,
+          192,
+          32,
+          128
+        ],
+        "h": 4,
+        "missed_nonzero_seed_values": 119,
+        "output_span_dimension": 1,
+        "polar_rank": 8,
+        "seed_modulus": 283,
+        "successful_seed_values": 136,
+        "trace_weight": 177
+      },
+      {
+        "affine_coefficients": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "b": 8,
+        "binary_products": 4,
+        "costs": [
+          {
+            "a": 2,
+            "flag_cost": 4,
+            "inverse_cost": 6,
+            "joint_cost": 6,
+            "product_bound": 6
+          },
+          {
+            "a": 3,
+            "flag_cost": 6,
+            "inverse_cost": 8,
+            "joint_cost": 8,
+            "product_bound": 8
+          }
+        ],
+        "factor_masks": [
+          189,
+          126,
+          36,
+          64,
+          40,
+          48,
+          32,
+          128
+        ],
+        "h": 4,
+        "missed_nonzero_seed_values": 119,
+        "output_span_dimension": 1,
+        "polar_rank": 8,
+        "seed_modulus": 283,
+        "successful_seed_values": 136,
+        "trace_weight": 188
+      },
+      {
+        "affine_coefficients": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "b": 8,
+        "binary_products": 4,
+        "costs": [
+          {
+            "a": 2,
+            "flag_cost": 4,
+            "inverse_cost": 6,
+            "joint_cost": 6,
+            "product_bound": 6
+          },
+          {
+            "a": 3,
+            "flag_cost": 6,
+            "inverse_cost": 8,
+            "joint_cost": 8,
+            "product_bound": 8
+          }
+        ],
+        "factor_masks": [
+          65,
+          222,
+          180,
+          184,
+          48,
+          64,
+          32,
+          128
+        ],
+        "h": 4,
+        "missed_nonzero_seed_values": 119,
+        "output_span_dimension": 1,
+        "polar_rank": 8,
+        "seed_modulus": 283,
+        "successful_seed_values": 136,
+        "trace_weight": 189
+      },
+      {
+        "affine_coefficients": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "b": 8,
+        "binary_products": 4,
+        "costs": [
+          {
+            "a": 2,
+            "flag_cost": 4,
+            "inverse_cost": 6,
+            "joint_cost": 6,
+            "product_bound": 6
+          },
+          {
+            "a": 3,
+            "flag_cost": 6,
+            "inverse_cost": 8,
+            "joint_cost": 8,
+            "product_bound": 8
+          }
+        ],
+        "factor_masks": [
+          185,
+          210,
+          68,
+          56,
+          80,
+          224,
+          64,
+          128
+        ],
+        "h": 4,
+        "missed_nonzero_seed_values": 119,
+        "output_span_dimension": 1,
+        "polar_rank": 8,
+        "seed_modulus": 283,
+        "successful_seed_values": 136,
+        "trace_weight": 224
+      },
+      {
+        "affine_coefficients": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "b": 8,
+        "binary_products": 4,
+        "costs": [
+          {
+            "a": 2,
+            "flag_cost": 4,
+            "inverse_cost": 6,
+            "joint_cost": 6,
+            "product_bound": 6
+          },
+          {
+            "a": 3,
+            "flag_cost": 6,
+            "inverse_cost": 8,
+            "joint_cost": 8,
+            "product_bound": 8
+          }
+        ],
+        "factor_masks": [
+          69,
+          114,
+          108,
+          48,
+          8,
+          160,
+          64,
+          128
+        ],
+        "h": 4,
+        "missed_nonzero_seed_values": 119,
+        "output_span_dimension": 1,
+        "polar_rank": 8,
+        "seed_modulus": 283,
+        "successful_seed_values": 136,
+        "trace_weight": 225
+      },
+      {
+        "affine_coefficients": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "b": 8,
+        "binary_products": 4,
+        "costs": [
+          {
+            "a": 2,
+            "flag_cost": 4,
+            "inverse_cost": 6,
+            "joint_cost": 6,
+            "product_bound": 6
+          },
+          {
+            "a": 3,
+            "flag_cost": 6,
+            "inverse_cost": 8,
+            "joint_cost": 8,
+            "product_bound": 8
+          }
+        ],
+        "factor_masks": [
+          89,
+          174,
+          100,
+          80,
+          8,
+          128,
+          32,
+          64
+        ],
+        "h": 4,
+        "missed_nonzero_seed_values": 119,
+        "output_span_dimension": 1,
+        "polar_rank": 8,
+        "seed_modulus": 283,
+        "successful_seed_values": 136,
+        "trace_weight": 236
+      },
+      {
+        "affine_coefficients": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "b": 8,
+        "binary_products": 4,
+        "costs": [
+          {
+            "a": 2,
+            "flag_cost": 4,
+            "inverse_cost": 6,
+            "joint_cost": 6,
+            "product_bound": 6
+          },
+          {
+            "a": 3,
+            "flag_cost": 6,
+            "inverse_cost": 8,
+            "joint_cost": 8,
+            "product_bound": 8
+          }
+        ],
+        "factor_masks": [
+          165,
+          14,
+          212,
+          216,
+          144,
+          32,
+          64,
+          128
+        ],
+        "h": 4,
+        "missed_nonzero_seed_values": 119,
+        "output_span_dimension": 1,
+        "polar_rank": 8,
+        "seed_modulus": 283,
+        "successful_seed_values": 136,
+        "trace_weight": 237
+      }
+    ],
+    "cases_checked": 26,
+    "scope": "known quadratic trace/norm family, all nonzero subfield weights for h=1..4"
+  },
+  "linearized_projection_sharpness": {
+    "cases": [
+      {
+        "b": 2,
+        "costs": [
+          {
+            "G_cost": 2,
+            "a": 2,
+            "gain": 0,
+            "projected_cost": 2
+          },
+          {
+            "G_cost": 3,
+            "a": 3,
+            "gain": 0,
+            "projected_cost": 3
+          }
+        ],
+        "kernel_basis": [
+          1
+        ],
+        "output_scale": 1,
+        "r": 1,
+        "successful_seed_values": 2
+      },
+      {
+        "b": 2,
+        "costs": [
+          {
+            "G_cost": 2,
+            "a": 2,
+            "gain": 0,
+            "projected_cost": 2
+          },
+          {
+            "G_cost": 3,
+            "a": 3,
+            "gain": 0,
+            "projected_cost": 3
+          }
+        ],
+        "kernel_basis": [
+          2
+        ],
+        "output_scale": 2,
+        "r": 1,
+        "successful_seed_values": 2
+      },
+      {
+        "b": 2,
+        "costs": [
+          {
+            "G_cost": 1,
+            "a": 2,
+            "gain": 1,
+            "projected_cost": 2
+          },
+          {
+            "G_cost": 2,
+            "a": 3,
+            "gain": 1,
+            "projected_cost": 3
+          }
+        ],
+        "kernel_basis": [],
+        "output_scale": 1,
+        "r": 2,
+        "successful_seed_values": 1
+      },
+      {
+        "b": 3,
+        "costs": [
+          {
+            "G_cost": 3,
+            "a": 2,
+            "gain": 0,
+            "projected_cost": 3
+          },
+          {
+            "G_cost": 4,
+            "a": 3,
+            "gain": 0,
+            "projected_cost": 4
+          }
+        ],
+        "kernel_basis": [
+          1,
+          2
+        ],
+        "output_scale": 6,
+        "r": 1,
+        "successful_seed_values": 4
+      },
+      {
+        "b": 3,
+        "costs": [
+          {
+            "G_cost": 3,
+            "a": 2,
+            "gain": 0,
+            "projected_cost": 3
+          },
+          {
+            "G_cost": 4,
+            "a": 3,
+            "gain": 0,
+            "projected_cost": 4
+          }
+        ],
+        "kernel_basis": [
+          2,
+          4
+        ],
+        "output_scale": 1,
+        "r": 1,
+        "successful_seed_values": 4
+      },
+      {
+        "b": 3,
+        "costs": [
+          {
+            "G_cost": 2,
+            "a": 2,
+            "gain": 1,
+            "projected_cost": 3
+          },
+          {
+            "G_cost": 3,
+            "a": 3,
+            "gain": 1,
+            "projected_cost": 4
+          }
+        ],
+        "kernel_basis": [
+          1
+        ],
+        "output_scale": 3,
+        "r": 2,
+        "successful_seed_values": 2
+      },
+      {
+        "b": 3,
+        "costs": [
+          {
+            "G_cost": 2,
+            "a": 2,
+            "gain": 1,
+            "projected_cost": 3
+          },
+          {
+            "G_cost": 3,
+            "a": 3,
+            "gain": 1,
+            "projected_cost": 4
+          }
+        ],
+        "kernel_basis": [
+          2
+        ],
+        "output_scale": 6,
+        "r": 2,
+        "successful_seed_values": 2
+      },
+      {
+        "b": 3,
+        "costs": [
+          {
+            "G_cost": 1,
+            "a": 2,
+            "gain": 2,
+            "projected_cost": 3
+          },
+          {
+            "G_cost": 2,
+            "a": 3,
+            "gain": 2,
+            "projected_cost": 4
+          }
+        ],
+        "kernel_basis": [],
+        "output_scale": 1,
+        "r": 3,
+        "successful_seed_values": 1
+      },
+      {
+        "b": 4,
+        "costs": [
+          {
+            "G_cost": 4,
+            "a": 2,
+            "gain": 0,
+            "projected_cost": 4
+          },
+          {
+            "G_cost": 5,
+            "a": 3,
+            "gain": 0,
+            "projected_cost": 5
+          }
+        ],
+        "kernel_basis": [
+          1,
+          2,
+          4
+        ],
+        "output_scale": 1,
+        "r": 1,
+        "successful_seed_values": 8
+      },
+      {
+        "b": 4,
+        "costs": [
+          {
+            "G_cost": 4,
+            "a": 2,
+            "gain": 0,
+            "projected_cost": 4
+          },
+          {
+            "G_cost": 5,
+            "a": 3,
+            "gain": 0,
+            "projected_cost": 5
+          }
+        ],
+        "kernel_basis": [
+          2,
+          4,
+          8
+        ],
+        "output_scale": 11,
+        "r": 1,
+        "successful_seed_values": 8
+      },
+      {
+        "b": 4,
+        "costs": [
+          {
+            "G_cost": 3,
+            "a": 2,
+            "gain": 1,
+            "projected_cost": 4
+          },
+          {
+            "G_cost": 4,
+            "a": 3,
+            "gain": 1,
+            "projected_cost": 5
+          }
+        ],
+        "kernel_basis": [
+          1,
+          2
+        ],
+        "output_scale": 6,
+        "r": 2,
+        "successful_seed_values": 4
+      },
+      {
+        "b": 4,
+        "costs": [
+          {
+            "G_cost": 3,
+            "a": 2,
+            "gain": 1,
+            "projected_cost": 4
+          },
+          {
+            "G_cost": 4,
+            "a": 3,
+            "gain": 1,
+            "projected_cost": 5
+          }
+        ],
+        "kernel_basis": [
+          2,
+          4
+        ],
+        "output_scale": 5,
+        "r": 2,
+        "successful_seed_values": 4
+      },
+      {
+        "b": 4,
+        "costs": [
+          {
+            "G_cost": 2,
+            "a": 2,
+            "gain": 2,
+            "projected_cost": 4
+          },
+          {
+            "G_cost": 3,
+            "a": 3,
+            "gain": 2,
+            "projected_cost": 5
+          }
+        ],
+        "kernel_basis": [
+          1
+        ],
+        "output_scale": 7,
+        "r": 3,
+        "successful_seed_values": 2
+      },
+      {
+        "b": 4,
+        "costs": [
+          {
+            "G_cost": 2,
+            "a": 2,
+            "gain": 2,
+            "projected_cost": 4
+          },
+          {
+            "G_cost": 3,
+            "a": 3,
+            "gain": 2,
+            "projected_cost": 5
+          }
+        ],
+        "kernel_basis": [
+          2
+        ],
+        "output_scale": 14,
+        "r": 3,
+        "successful_seed_values": 2
+      },
+      {
+        "b": 4,
+        "costs": [
+          {
+            "G_cost": 1,
+            "a": 2,
+            "gain": 3,
+            "projected_cost": 4
+          },
+          {
+            "G_cost": 2,
+            "a": 3,
+            "gain": 3,
+            "projected_cost": 5
+          }
+        ],
+        "kernel_basis": [],
+        "output_scale": 1,
+        "r": 4,
+        "successful_seed_values": 1
+      },
+      {
+        "b": 5,
+        "costs": [
+          {
+            "G_cost": 5,
+            "a": 2,
+            "gain": 0,
+            "projected_cost": 5
+          },
+          {
+            "G_cost": 6,
+            "a": 3,
+            "gain": 0,
+            "projected_cost": 6
+          }
+        ],
+        "kernel_basis": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "output_scale": 9,
+        "r": 1,
+        "successful_seed_values": 16
+      },
+      {
+        "b": 5,
+        "costs": [
+          {
+            "G_cost": 5,
+            "a": 2,
+            "gain": 0,
+            "projected_cost": 5
+          },
+          {
+            "G_cost": 6,
+            "a": 3,
+            "gain": 0,
+            "projected_cost": 6
+          }
+        ],
+        "kernel_basis": [
+          2,
+          4,
+          8,
+          16
+        ],
+        "output_scale": 28,
+        "r": 1,
+        "successful_seed_values": 16
+      },
+      {
+        "b": 5,
+        "costs": [
+          {
+            "G_cost": 4,
+            "a": 2,
+            "gain": 1,
+            "projected_cost": 5
+          },
+          {
+            "G_cost": 5,
+            "a": 3,
+            "gain": 1,
+            "projected_cost": 6
+          }
+        ],
+        "kernel_basis": [
+          1,
+          2,
+          4
+        ],
+        "output_scale": 11,
+        "r": 2,
+        "successful_seed_values": 8
+      },
+      {
+        "b": 5,
+        "costs": [
+          {
+            "G_cost": 4,
+            "a": 2,
+            "gain": 1,
+            "projected_cost": 5
+          },
+          {
+            "G_cost": 5,
+            "a": 3,
+            "gain": 1,
+            "projected_cost": 6
+          }
+        ],
+        "kernel_basis": [
+          2,
+          4,
+          8
+        ],
+        "output_scale": 8,
+        "r": 2,
+        "successful_seed_values": 8
+      },
+      {
+        "b": 5,
+        "costs": [
+          {
+            "G_cost": 3,
+            "a": 2,
+            "gain": 2,
+            "projected_cost": 5
+          },
+          {
+            "G_cost": 4,
+            "a": 3,
+            "gain": 2,
+            "projected_cost": 6
+          }
+        ],
+        "kernel_basis": [
+          1,
+          2
+        ],
+        "output_scale": 25,
+        "r": 3,
+        "successful_seed_values": 4
+      },
+      {
+        "b": 5,
+        "costs": [
+          {
+            "G_cost": 3,
+            "a": 2,
+            "gain": 2,
+            "projected_cost": 5
+          },
+          {
+            "G_cost": 4,
+            "a": 3,
+            "gain": 2,
+            "projected_cost": 6
+          }
+        ],
+        "kernel_basis": [
+          2,
+          4
+        ],
+        "output_scale": 22,
+        "r": 3,
+        "successful_seed_values": 4
+      },
+      {
+        "b": 5,
+        "costs": [
+          {
+            "G_cost": 2,
+            "a": 2,
+            "gain": 3,
+            "projected_cost": 5
+          },
+          {
+            "G_cost": 3,
+            "a": 3,
+            "gain": 3,
+            "projected_cost": 6
+          }
+        ],
+        "kernel_basis": [
+          1
+        ],
+        "output_scale": 14,
+        "r": 4,
+        "successful_seed_values": 2
+      },
+      {
+        "b": 5,
+        "costs": [
+          {
+            "G_cost": 2,
+            "a": 2,
+            "gain": 3,
+            "projected_cost": 5
+          },
+          {
+            "G_cost": 3,
+            "a": 3,
+            "gain": 3,
+            "projected_cost": 6
+          }
+        ],
+        "kernel_basis": [
+          2
+        ],
+        "output_scale": 28,
+        "r": 4,
+        "successful_seed_values": 2
+      },
+      {
+        "b": 5,
+        "costs": [
+          {
+            "G_cost": 1,
+            "a": 2,
+            "gain": 4,
+            "projected_cost": 5
+          },
+          {
+            "G_cost": 2,
+            "a": 3,
+            "gain": 4,
+            "projected_cost": 6
+          }
+        ],
+        "kernel_basis": [],
+        "output_scale": 1,
+        "r": 5,
+        "successful_seed_values": 1
+      },
+      {
+        "b": 6,
+        "costs": [
+          {
+            "G_cost": 6,
+            "a": 2,
+            "gain": 0,
+            "projected_cost": 6
+          },
+          {
+            "G_cost": 7,
+            "a": 3,
+            "gain": 0,
+            "projected_cost": 7
+          }
+        ],
+        "kernel_basis": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "output_scale": 1,
+        "r": 1,
+        "successful_seed_values": 32
+      },
+      {
+        "b": 6,
+        "costs": [
+          {
+            "G_cost": 6,
+            "a": 2,
+            "gain": 0,
+            "projected_cost": 6
+          },
+          {
+            "G_cost": 7,
+            "a": 3,
+            "gain": 0,
+            "projected_cost": 7
+          }
+        ],
+        "kernel_basis": [
+          2,
+          4,
+          8,
+          16,
+          32
+        ],
+        "output_scale": 37,
+        "r": 1,
+        "successful_seed_values": 32
+      },
+      {
+        "b": 6,
+        "costs": [
+          {
+            "G_cost": 5,
+            "a": 2,
+            "gain": 1,
+            "projected_cost": 6
+          },
+          {
+            "G_cost": 6,
+            "a": 3,
+            "gain": 1,
+            "projected_cost": 7
+          }
+        ],
+        "kernel_basis": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "output_scale": 26,
+        "r": 2,
+        "successful_seed_values": 16
+      },
+      {
+        "b": 6,
+        "costs": [
+          {
+            "G_cost": 5,
+            "a": 2,
+            "gain": 1,
+            "projected_cost": 6
+          },
+          {
+            "G_cost": 6,
+            "a": 3,
+            "gain": 1,
+            "projected_cost": 7
+          }
+        ],
+        "kernel_basis": [
+          2,
+          4,
+          8,
+          16
+        ],
+        "output_scale": 2,
+        "r": 2,
+        "successful_seed_values": 16
+      },
+      {
+        "b": 6,
+        "costs": [
+          {
+            "G_cost": 4,
+            "a": 2,
+            "gain": 2,
+            "projected_cost": 6
+          },
+          {
+            "G_cost": 5,
+            "a": 3,
+            "gain": 2,
+            "projected_cost": 7
+          }
+        ],
+        "kernel_basis": [
+          1,
+          2,
+          4
+        ],
+        "output_scale": 32,
+        "r": 3,
+        "successful_seed_values": 8
+      },
+      {
+        "b": 6,
+        "costs": [
+          {
+            "G_cost": 4,
+            "a": 2,
+            "gain": 2,
+            "projected_cost": 6
+          },
+          {
+            "G_cost": 5,
+            "a": 3,
+            "gain": 2,
+            "projected_cost": 7
+          }
+        ],
+        "kernel_basis": [
+          2,
+          4,
+          8
+        ],
+        "output_scale": 5,
+        "r": 3,
+        "successful_seed_values": 8
+      },
+      {
+        "b": 6,
+        "costs": [
+          {
+            "G_cost": 3,
+            "a": 2,
+            "gain": 3,
+            "projected_cost": 6
+          },
+          {
+            "G_cost": 4,
+            "a": 3,
+            "gain": 3,
+            "projected_cost": 7
+          }
+        ],
+        "kernel_basis": [
+          1,
+          2
+        ],
+        "output_scale": 19,
+        "r": 4,
+        "successful_seed_values": 4
+      },
+      {
+        "b": 6,
+        "costs": [
+          {
+            "G_cost": 3,
+            "a": 2,
+            "gain": 3,
+            "projected_cost": 6
+          },
+          {
+            "G_cost": 4,
+            "a": 3,
+            "gain": 3,
+            "projected_cost": 7
+          }
+        ],
+        "kernel_basis": [
+          2,
+          4
+        ],
+        "output_scale": 30,
+        "r": 4,
+        "successful_seed_values": 4
+      },
+      {
+        "b": 6,
+        "costs": [
+          {
+            "G_cost": 2,
+            "a": 2,
+            "gain": 4,
+            "projected_cost": 6
+          },
+          {
+            "G_cost": 3,
+            "a": 3,
+            "gain": 4,
+            "projected_cost": 7
+          }
+        ],
+        "kernel_basis": [
+          1
+        ],
+        "output_scale": 31,
+        "r": 5,
+        "successful_seed_values": 2
+      },
+      {
+        "b": 6,
+        "costs": [
+          {
+            "G_cost": 2,
+            "a": 2,
+            "gain": 4,
+            "projected_cost": 6
+          },
+          {
+            "G_cost": 3,
+            "a": 3,
+            "gain": 4,
+            "projected_cost": 7
+          }
+        ],
+        "kernel_basis": [
+          2
+        ],
+        "output_scale": 62,
+        "r": 5,
+        "successful_seed_values": 2
+      },
+      {
+        "b": 6,
+        "costs": [
+          {
+            "G_cost": 1,
+            "a": 2,
+            "gain": 5,
+            "projected_cost": 6
+          },
+          {
+            "G_cost": 2,
+            "a": 3,
+            "gain": 5,
+            "projected_cost": 7
+          }
+        ],
+        "kernel_basis": [],
+        "output_scale": 1,
+        "r": 6,
+        "successful_seed_values": 1
+      },
+      {
+        "b": 7,
+        "costs": [
+          {
+            "G_cost": 7,
+            "a": 2,
+            "gain": 0,
+            "projected_cost": 7
+          },
+          {
+            "G_cost": 8,
+            "a": 3,
+            "gain": 0,
+            "projected_cost": 8
+          }
+        ],
+        "kernel_basis": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32
+        ],
+        "output_scale": 18,
+        "r": 1,
+        "successful_seed_values": 64
+      },
+      {
+        "b": 7,
+        "costs": [
+          {
+            "G_cost": 7,
+            "a": 2,
+            "gain": 0,
+            "projected_cost": 7
+          },
+          {
+            "G_cost": 8,
+            "a": 3,
+            "gain": 0,
+            "projected_cost": 8
+          }
+        ],
+        "kernel_basis": [
+          2,
+          4,
+          8,
+          16,
+          32,
+          64
+        ],
+        "output_scale": 1,
+        "r": 1,
+        "successful_seed_values": 64
+      },
+      {
+        "b": 7,
+        "costs": [
+          {
+            "G_cost": 6,
+            "a": 2,
+            "gain": 1,
+            "projected_cost": 7
+          },
+          {
+            "G_cost": 7,
+            "a": 3,
+            "gain": 1,
+            "projected_cost": 8
+          }
+        ],
+        "kernel_basis": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "output_scale": 88,
+        "r": 2,
+        "successful_seed_values": 32
+      },
+      {
+        "b": 7,
+        "costs": [
+          {
+            "G_cost": 6,
+            "a": 2,
+            "gain": 1,
+            "projected_cost": 7
+          },
+          {
+            "G_cost": 7,
+            "a": 3,
+            "gain": 1,
+            "projected_cost": 8
+          }
+        ],
+        "kernel_basis": [
+          2,
+          4,
+          8,
+          16,
+          32
+        ],
+        "output_scale": 36,
+        "r": 2,
+        "successful_seed_values": 32
+      },
+      {
+        "b": 7,
+        "costs": [
+          {
+            "G_cost": 5,
+            "a": 2,
+            "gain": 2,
+            "projected_cost": 7
+          },
+          {
+            "G_cost": 6,
+            "a": 3,
+            "gain": 2,
+            "projected_cost": 8
+          }
+        ],
+        "kernel_basis": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "output_scale": 115,
+        "r": 3,
+        "successful_seed_values": 16
+      },
+      {
+        "b": 7,
+        "costs": [
+          {
+            "G_cost": 5,
+            "a": 2,
+            "gain": 2,
+            "projected_cost": 7
+          },
+          {
+            "G_cost": 6,
+            "a": 3,
+            "gain": 2,
+            "projected_cost": 8
+          }
+        ],
+        "kernel_basis": [
+          2,
+          4,
+          8,
+          16
+        ],
+        "output_scale": 116,
+        "r": 3,
+        "successful_seed_values": 16
+      },
+      {
+        "b": 7,
+        "costs": [
+          {
+            "G_cost": 4,
+            "a": 2,
+            "gain": 3,
+            "projected_cost": 7
+          },
+          {
+            "G_cost": 5,
+            "a": 3,
+            "gain": 3,
+            "projected_cost": 8
+          }
+        ],
+        "kernel_basis": [
+          1,
+          2,
+          4
+        ],
+        "output_scale": 52,
+        "r": 4,
+        "successful_seed_values": 8
+      },
+      {
+        "b": 7,
+        "costs": [
+          {
+            "G_cost": 4,
+            "a": 2,
+            "gain": 3,
+            "projected_cost": 7
+          },
+          {
+            "G_cost": 5,
+            "a": 3,
+            "gain": 3,
+            "projected_cost": 8
+          }
+        ],
+        "kernel_basis": [
+          2,
+          4,
+          8
+        ],
+        "output_scale": 92,
+        "r": 4,
+        "successful_seed_values": 8
+      },
+      {
+        "b": 7,
+        "costs": [
+          {
+            "G_cost": 3,
+            "a": 2,
+            "gain": 4,
+            "projected_cost": 7
+          },
+          {
+            "G_cost": 4,
+            "a": 3,
+            "gain": 4,
+            "projected_cost": 8
+          }
+        ],
+        "kernel_basis": [
+          1,
+          2
+        ],
+        "output_scale": 31,
+        "r": 5,
+        "successful_seed_values": 4
+      },
+      {
+        "b": 7,
+        "costs": [
+          {
+            "G_cost": 3,
+            "a": 2,
+            "gain": 4,
+            "projected_cost": 7
+          },
+          {
+            "G_cost": 4,
+            "a": 3,
+            "gain": 4,
+            "projected_cost": 8
+          }
+        ],
+        "kernel_basis": [
+          2,
+          4
+        ],
+        "output_scale": 123,
+        "r": 5,
+        "successful_seed_values": 4
+      },
+      {
+        "b": 7,
+        "costs": [
+          {
+            "G_cost": 2,
+            "a": 2,
+            "gain": 5,
+            "projected_cost": 7
+          },
+          {
+            "G_cost": 3,
+            "a": 3,
+            "gain": 5,
+            "projected_cost": 8
+          }
+        ],
+        "kernel_basis": [
+          1
+        ],
+        "output_scale": 63,
+        "r": 6,
+        "successful_seed_values": 2
+      },
+      {
+        "b": 7,
+        "costs": [
+          {
+            "G_cost": 2,
+            "a": 2,
+            "gain": 5,
+            "projected_cost": 7
+          },
+          {
+            "G_cost": 3,
+            "a": 3,
+            "gain": 5,
+            "projected_cost": 8
+          }
+        ],
+        "kernel_basis": [
+          2
+        ],
+        "output_scale": 126,
+        "r": 6,
+        "successful_seed_values": 2
+      },
+      {
+        "b": 7,
+        "costs": [
+          {
+            "G_cost": 1,
+            "a": 2,
+            "gain": 6,
+            "projected_cost": 7
+          },
+          {
+            "G_cost": 2,
+            "a": 3,
+            "gain": 6,
+            "projected_cost": 8
+          }
+        ],
+        "kernel_basis": [],
+        "output_scale": 1,
+        "r": 7,
+        "successful_seed_values": 1
+      },
+      {
+        "b": 8,
+        "costs": [
+          {
+            "G_cost": 8,
+            "a": 2,
+            "gain": 0,
+            "projected_cost": 8
+          },
+          {
+            "G_cost": 9,
+            "a": 3,
+            "gain": 0,
+            "projected_cost": 9
+          }
+        ],
+        "kernel_basis": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64
+        ],
+        "output_scale": 246,
+        "r": 1,
+        "successful_seed_values": 128
+      },
+      {
+        "b": 8,
+        "costs": [
+          {
+            "G_cost": 8,
+            "a": 2,
+            "gain": 0,
+            "projected_cost": 8
+          },
+          {
+            "G_cost": 9,
+            "a": 3,
+            "gain": 0,
+            "projected_cost": 9
+          }
+        ],
+        "kernel_basis": [
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128
+        ],
+        "output_scale": 43,
+        "r": 1,
+        "successful_seed_values": 128
+      },
+      {
+        "b": 8,
+        "costs": [
+          {
+            "G_cost": 7,
+            "a": 2,
+            "gain": 1,
+            "projected_cost": 8
+          },
+          {
+            "G_cost": 8,
+            "a": 3,
+            "gain": 1,
+            "projected_cost": 9
+          }
+        ],
+        "kernel_basis": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32
+        ],
+        "output_scale": 85,
+        "r": 2,
+        "successful_seed_values": 64
+      },
+      {
+        "b": 8,
+        "costs": [
+          {
+            "G_cost": 7,
+            "a": 2,
+            "gain": 1,
+            "projected_cost": 8
+          },
+          {
+            "G_cost": 8,
+            "a": 3,
+            "gain": 1,
+            "projected_cost": 9
+          }
+        ],
+        "kernel_basis": [
+          2,
+          4,
+          8,
+          16,
+          32,
+          64
+        ],
+        "output_scale": 12,
+        "r": 2,
+        "successful_seed_values": 64
+      },
+      {
+        "b": 8,
+        "costs": [
+          {
+            "G_cost": 6,
+            "a": 2,
+            "gain": 2,
+            "projected_cost": 8
+          },
+          {
+            "G_cost": 7,
+            "a": 3,
+            "gain": 2,
+            "projected_cost": 9
+          }
+        ],
+        "kernel_basis": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "output_scale": 170,
+        "r": 3,
+        "successful_seed_values": 32
+      },
+      {
+        "b": 8,
+        "costs": [
+          {
+            "G_cost": 6,
+            "a": 2,
+            "gain": 2,
+            "projected_cost": 8
+          },
+          {
+            "G_cost": 7,
+            "a": 3,
+            "gain": 2,
+            "projected_cost": 9
+          }
+        ],
+        "kernel_basis": [
+          2,
+          4,
+          8,
+          16,
+          32
+        ],
+        "output_scale": 190,
+        "r": 3,
+        "successful_seed_values": 32
+      },
+      {
+        "b": 8,
+        "costs": [
+          {
+            "G_cost": 5,
+            "a": 2,
+            "gain": 3,
+            "projected_cost": 8
+          },
+          {
+            "G_cost": 6,
+            "a": 3,
+            "gain": 3,
+            "projected_cost": 9
+          }
+        ],
+        "kernel_basis": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "output_scale": 42,
+        "r": 4,
+        "successful_seed_values": 16
+      },
+      {
+        "b": 8,
+        "costs": [
+          {
+            "G_cost": 5,
+            "a": 2,
+            "gain": 3,
+            "projected_cost": 8
+          },
+          {
+            "G_cost": 6,
+            "a": 3,
+            "gain": 3,
+            "projected_cost": 9
+          }
+        ],
+        "kernel_basis": [
+          2,
+          4,
+          8,
+          16
+        ],
+        "output_scale": 170,
+        "r": 4,
+        "successful_seed_values": 16
+      },
+      {
+        "b": 8,
+        "costs": [
+          {
+            "G_cost": 4,
+            "a": 2,
+            "gain": 4,
+            "projected_cost": 8
+          },
+          {
+            "G_cost": 5,
+            "a": 3,
+            "gain": 4,
+            "projected_cost": 9
+          }
+        ],
+        "kernel_basis": [
+          1,
+          2,
+          4
+        ],
+        "output_scale": 16,
+        "r": 5,
+        "successful_seed_values": 8
+      },
+      {
+        "b": 8,
+        "costs": [
+          {
+            "G_cost": 4,
+            "a": 2,
+            "gain": 4,
+            "projected_cost": 8
+          },
+          {
+            "G_cost": 5,
+            "a": 3,
+            "gain": 4,
+            "projected_cost": 9
+          }
+        ],
+        "kernel_basis": [
+          2,
+          4,
+          8
+        ],
+        "output_scale": 216,
+        "r": 5,
+        "successful_seed_values": 8
+      },
+      {
+        "b": 8,
+        "costs": [
+          {
+            "G_cost": 3,
+            "a": 2,
+            "gain": 5,
+            "projected_cost": 8
+          },
+          {
+            "G_cost": 4,
+            "a": 3,
+            "gain": 5,
+            "projected_cost": 9
+          }
+        ],
+        "kernel_basis": [
+          1,
+          2
+        ],
+        "output_scale": 133,
+        "r": 6,
+        "successful_seed_values": 4
+      },
+      {
+        "b": 8,
+        "costs": [
+          {
+            "G_cost": 3,
+            "a": 2,
+            "gain": 5,
+            "projected_cost": 8
+          },
+          {
+            "G_cost": 4,
+            "a": 3,
+            "gain": 5,
+            "projected_cost": 9
+          }
+        ],
+        "kernel_basis": [
+          2,
+          4
+        ],
+        "output_scale": 68,
+        "r": 6,
+        "successful_seed_values": 4
+      },
+      {
+        "b": 8,
+        "costs": [
+          {
+            "G_cost": 2,
+            "a": 2,
+            "gain": 6,
+            "projected_cost": 8
+          },
+          {
+            "G_cost": 3,
+            "a": 3,
+            "gain": 6,
+            "projected_cost": 9
+          }
+        ],
+        "kernel_basis": [
+          1
+        ],
+        "output_scale": 123,
+        "r": 7,
+        "successful_seed_values": 2
+      },
+      {
+        "b": 8,
+        "costs": [
+          {
+            "G_cost": 2,
+            "a": 2,
+            "gain": 6,
+            "projected_cost": 8
+          },
+          {
+            "G_cost": 3,
+            "a": 3,
+            "gain": 6,
+            "projected_cost": 9
+          }
+        ],
+        "kernel_basis": [
+          2
+        ],
+        "output_scale": 246,
+        "r": 7,
+        "successful_seed_values": 2
+      },
+      {
+        "b": 8,
+        "costs": [
+          {
+            "G_cost": 1,
+            "a": 2,
+            "gain": 7,
+            "projected_cost": 8
+          },
+          {
+            "G_cost": 2,
+            "a": 3,
+            "gain": 7,
+            "projected_cost": 9
+          }
+        ],
+        "kernel_basis": [],
+        "output_scale": 1,
+        "r": 8,
+        "successful_seed_values": 1
+      }
+    ],
+    "cases_checked": 63,
+    "scope": "representative kernels in b=2..8; every rank1..b"
+  },
+  "prefix_gap_minimum": {
+    "a_values": [
+      2,
+      3,
+      4
+    ],
+    "cases": [
+      {
+        "a": 2,
+        "attaining_exponent": 2,
+        "b": 2,
+        "minimum_boolean_orbit_cost": 2,
+        "s": 1
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 3,
+        "b": 2,
+        "minimum_boolean_orbit_cost": 3,
+        "s": 2
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 2,
+        "b": 2,
+        "minimum_boolean_orbit_cost": 3,
+        "s": 1
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 3,
+        "b": 2,
+        "minimum_boolean_orbit_cost": 5,
+        "s": 2
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 2,
+        "b": 2,
+        "minimum_boolean_orbit_cost": 4,
+        "s": 1
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 3,
+        "b": 2,
+        "minimum_boolean_orbit_cost": 7,
+        "s": 2
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 4,
+        "b": 3,
+        "minimum_boolean_orbit_cost": 3,
+        "s": 1
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 6,
+        "b": 3,
+        "minimum_boolean_orbit_cost": 4,
+        "s": 2
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 7,
+        "b": 3,
+        "minimum_boolean_orbit_cost": 5,
+        "s": 3
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 4,
+        "b": 3,
+        "minimum_boolean_orbit_cost": 4,
+        "s": 1
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 6,
+        "b": 3,
+        "minimum_boolean_orbit_cost": 6,
+        "s": 2
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 7,
+        "b": 3,
+        "minimum_boolean_orbit_cost": 8,
+        "s": 3
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 4,
+        "b": 3,
+        "minimum_boolean_orbit_cost": 5,
+        "s": 1
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 6,
+        "b": 3,
+        "minimum_boolean_orbit_cost": 8,
+        "s": 2
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 7,
+        "b": 3,
+        "minimum_boolean_orbit_cost": 11,
+        "s": 3
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 8,
+        "b": 4,
+        "minimum_boolean_orbit_cost": 4,
+        "s": 1
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 12,
+        "b": 4,
+        "minimum_boolean_orbit_cost": 5,
+        "s": 2
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 14,
+        "b": 4,
+        "minimum_boolean_orbit_cost": 6,
+        "s": 3
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 15,
+        "b": 4,
+        "minimum_boolean_orbit_cost": 7,
+        "s": 4
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 8,
+        "b": 4,
+        "minimum_boolean_orbit_cost": 5,
+        "s": 1
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 12,
+        "b": 4,
+        "minimum_boolean_orbit_cost": 7,
+        "s": 2
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 14,
+        "b": 4,
+        "minimum_boolean_orbit_cost": 9,
+        "s": 3
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 15,
+        "b": 4,
+        "minimum_boolean_orbit_cost": 11,
+        "s": 4
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 8,
+        "b": 4,
+        "minimum_boolean_orbit_cost": 6,
+        "s": 1
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 12,
+        "b": 4,
+        "minimum_boolean_orbit_cost": 9,
+        "s": 2
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 14,
+        "b": 4,
+        "minimum_boolean_orbit_cost": 12,
+        "s": 3
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 15,
+        "b": 4,
+        "minimum_boolean_orbit_cost": 15,
+        "s": 4
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 16,
+        "b": 5,
+        "minimum_boolean_orbit_cost": 5,
+        "s": 1
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 24,
+        "b": 5,
+        "minimum_boolean_orbit_cost": 6,
+        "s": 2
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 28,
+        "b": 5,
+        "minimum_boolean_orbit_cost": 7,
+        "s": 3
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 30,
+        "b": 5,
+        "minimum_boolean_orbit_cost": 8,
+        "s": 4
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 31,
+        "b": 5,
+        "minimum_boolean_orbit_cost": 9,
+        "s": 5
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 16,
+        "b": 5,
+        "minimum_boolean_orbit_cost": 6,
+        "s": 1
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 24,
+        "b": 5,
+        "minimum_boolean_orbit_cost": 8,
+        "s": 2
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 28,
+        "b": 5,
+        "minimum_boolean_orbit_cost": 10,
+        "s": 3
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 30,
+        "b": 5,
+        "minimum_boolean_orbit_cost": 12,
+        "s": 4
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 31,
+        "b": 5,
+        "minimum_boolean_orbit_cost": 14,
+        "s": 5
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 16,
+        "b": 5,
+        "minimum_boolean_orbit_cost": 7,
+        "s": 1
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 24,
+        "b": 5,
+        "minimum_boolean_orbit_cost": 10,
+        "s": 2
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 28,
+        "b": 5,
+        "minimum_boolean_orbit_cost": 13,
+        "s": 3
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 30,
+        "b": 5,
+        "minimum_boolean_orbit_cost": 16,
+        "s": 4
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 31,
+        "b": 5,
+        "minimum_boolean_orbit_cost": 19,
+        "s": 5
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 36,
+        "b": 6,
+        "minimum_boolean_orbit_cost": 5,
+        "s": 1
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 48,
+        "b": 6,
+        "minimum_boolean_orbit_cost": 7,
+        "s": 2
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 56,
+        "b": 6,
+        "minimum_boolean_orbit_cost": 8,
+        "s": 3
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 60,
+        "b": 6,
+        "minimum_boolean_orbit_cost": 9,
+        "s": 4
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 62,
+        "b": 6,
+        "minimum_boolean_orbit_cost": 10,
+        "s": 5
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 63,
+        "b": 6,
+        "minimum_boolean_orbit_cost": 11,
+        "s": 6
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 32,
+        "b": 6,
+        "minimum_boolean_orbit_cost": 7,
+        "s": 1
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 48,
+        "b": 6,
+        "minimum_boolean_orbit_cost": 9,
+        "s": 2
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 56,
+        "b": 6,
+        "minimum_boolean_orbit_cost": 11,
+        "s": 3
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 60,
+        "b": 6,
+        "minimum_boolean_orbit_cost": 13,
+        "s": 4
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 62,
+        "b": 6,
+        "minimum_boolean_orbit_cost": 15,
+        "s": 5
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 63,
+        "b": 6,
+        "minimum_boolean_orbit_cost": 17,
+        "s": 6
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 32,
+        "b": 6,
+        "minimum_boolean_orbit_cost": 8,
+        "s": 1
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 48,
+        "b": 6,
+        "minimum_boolean_orbit_cost": 11,
+        "s": 2
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 56,
+        "b": 6,
+        "minimum_boolean_orbit_cost": 14,
+        "s": 3
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 60,
+        "b": 6,
+        "minimum_boolean_orbit_cost": 17,
+        "s": 4
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 62,
+        "b": 6,
+        "minimum_boolean_orbit_cost": 20,
+        "s": 5
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 63,
+        "b": 6,
+        "minimum_boolean_orbit_cost": 23,
+        "s": 6
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 68,
+        "b": 7,
+        "minimum_boolean_orbit_cost": 6,
+        "s": 1
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 100,
+        "b": 7,
+        "minimum_boolean_orbit_cost": 7,
+        "s": 2
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 112,
+        "b": 7,
+        "minimum_boolean_orbit_cost": 9,
+        "s": 3
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 120,
+        "b": 7,
+        "minimum_boolean_orbit_cost": 10,
+        "s": 4
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 124,
+        "b": 7,
+        "minimum_boolean_orbit_cost": 11,
+        "s": 5
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 126,
+        "b": 7,
+        "minimum_boolean_orbit_cost": 12,
+        "s": 6
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 127,
+        "b": 7,
+        "minimum_boolean_orbit_cost": 13,
+        "s": 7
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 64,
+        "b": 7,
+        "minimum_boolean_orbit_cost": 8,
+        "s": 1
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 96,
+        "b": 7,
+        "minimum_boolean_orbit_cost": 10,
+        "s": 2
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 112,
+        "b": 7,
+        "minimum_boolean_orbit_cost": 12,
+        "s": 3
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 120,
+        "b": 7,
+        "minimum_boolean_orbit_cost": 14,
+        "s": 4
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 124,
+        "b": 7,
+        "minimum_boolean_orbit_cost": 16,
+        "s": 5
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 126,
+        "b": 7,
+        "minimum_boolean_orbit_cost": 18,
+        "s": 6
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 127,
+        "b": 7,
+        "minimum_boolean_orbit_cost": 20,
+        "s": 7
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 64,
+        "b": 7,
+        "minimum_boolean_orbit_cost": 9,
+        "s": 1
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 96,
+        "b": 7,
+        "minimum_boolean_orbit_cost": 12,
+        "s": 2
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 112,
+        "b": 7,
+        "minimum_boolean_orbit_cost": 15,
+        "s": 3
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 120,
+        "b": 7,
+        "minimum_boolean_orbit_cost": 18,
+        "s": 4
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 124,
+        "b": 7,
+        "minimum_boolean_orbit_cost": 21,
+        "s": 5
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 126,
+        "b": 7,
+        "minimum_boolean_orbit_cost": 24,
+        "s": 6
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 127,
+        "b": 7,
+        "minimum_boolean_orbit_cost": 27,
+        "s": 7
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 136,
+        "b": 8,
+        "minimum_boolean_orbit_cost": 6,
+        "s": 1
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 196,
+        "b": 8,
+        "minimum_boolean_orbit_cost": 8,
+        "s": 2
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 228,
+        "b": 8,
+        "minimum_boolean_orbit_cost": 9,
+        "s": 3
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 240,
+        "b": 8,
+        "minimum_boolean_orbit_cost": 11,
+        "s": 4
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 248,
+        "b": 8,
+        "minimum_boolean_orbit_cost": 12,
+        "s": 5
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 252,
+        "b": 8,
+        "minimum_boolean_orbit_cost": 13,
+        "s": 6
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 254,
+        "b": 8,
+        "minimum_boolean_orbit_cost": 14,
+        "s": 7
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 255,
+        "b": 8,
+        "minimum_boolean_orbit_cost": 15,
+        "s": 8
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 136,
+        "b": 8,
+        "minimum_boolean_orbit_cost": 8,
+        "s": 1
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 192,
+        "b": 8,
+        "minimum_boolean_orbit_cost": 11,
+        "s": 2
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 224,
+        "b": 8,
+        "minimum_boolean_orbit_cost": 13,
+        "s": 3
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 240,
+        "b": 8,
+        "minimum_boolean_orbit_cost": 15,
+        "s": 4
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 248,
+        "b": 8,
+        "minimum_boolean_orbit_cost": 17,
+        "s": 5
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 252,
+        "b": 8,
+        "minimum_boolean_orbit_cost": 19,
+        "s": 6
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 254,
+        "b": 8,
+        "minimum_boolean_orbit_cost": 21,
+        "s": 7
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 255,
+        "b": 8,
+        "minimum_boolean_orbit_cost": 23,
+        "s": 8
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 128,
+        "b": 8,
+        "minimum_boolean_orbit_cost": 10,
+        "s": 1
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 192,
+        "b": 8,
+        "minimum_boolean_orbit_cost": 13,
+        "s": 2
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 224,
+        "b": 8,
+        "minimum_boolean_orbit_cost": 16,
+        "s": 3
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 240,
+        "b": 8,
+        "minimum_boolean_orbit_cost": 19,
+        "s": 4
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 248,
+        "b": 8,
+        "minimum_boolean_orbit_cost": 22,
+        "s": 5
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 252,
+        "b": 8,
+        "minimum_boolean_orbit_cost": 25,
+        "s": 6
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 254,
+        "b": 8,
+        "minimum_boolean_orbit_cost": 28,
+        "s": 7
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 255,
+        "b": 8,
+        "minimum_boolean_orbit_cost": 31,
+        "s": 8
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 264,
+        "b": 9,
+        "minimum_boolean_orbit_cost": 7,
+        "s": 1
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 392,
+        "b": 9,
+        "minimum_boolean_orbit_cost": 8,
+        "s": 2
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 452,
+        "b": 9,
+        "minimum_boolean_orbit_cost": 10,
+        "s": 3
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 484,
+        "b": 9,
+        "minimum_boolean_orbit_cost": 11,
+        "s": 4
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 496,
+        "b": 9,
+        "minimum_boolean_orbit_cost": 13,
+        "s": 5
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 504,
+        "b": 9,
+        "minimum_boolean_orbit_cost": 14,
+        "s": 6
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 508,
+        "b": 9,
+        "minimum_boolean_orbit_cost": 15,
+        "s": 7
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 510,
+        "b": 9,
+        "minimum_boolean_orbit_cost": 16,
+        "s": 8
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 511,
+        "b": 9,
+        "minimum_boolean_orbit_cost": 17,
+        "s": 9
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 264,
+        "b": 9,
+        "minimum_boolean_orbit_cost": 9,
+        "s": 1
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 392,
+        "b": 9,
+        "minimum_boolean_orbit_cost": 11,
+        "s": 2
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 448,
+        "b": 9,
+        "minimum_boolean_orbit_cost": 14,
+        "s": 3
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 480,
+        "b": 9,
+        "minimum_boolean_orbit_cost": 16,
+        "s": 4
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 496,
+        "b": 9,
+        "minimum_boolean_orbit_cost": 18,
+        "s": 5
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 504,
+        "b": 9,
+        "minimum_boolean_orbit_cost": 20,
+        "s": 6
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 508,
+        "b": 9,
+        "minimum_boolean_orbit_cost": 22,
+        "s": 7
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 510,
+        "b": 9,
+        "minimum_boolean_orbit_cost": 24,
+        "s": 8
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 511,
+        "b": 9,
+        "minimum_boolean_orbit_cost": 26,
+        "s": 9
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 256,
+        "b": 9,
+        "minimum_boolean_orbit_cost": 11,
+        "s": 1
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 384,
+        "b": 9,
+        "minimum_boolean_orbit_cost": 14,
+        "s": 2
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 448,
+        "b": 9,
+        "minimum_boolean_orbit_cost": 17,
+        "s": 3
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 480,
+        "b": 9,
+        "minimum_boolean_orbit_cost": 20,
+        "s": 4
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 496,
+        "b": 9,
+        "minimum_boolean_orbit_cost": 23,
+        "s": 5
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 504,
+        "b": 9,
+        "minimum_boolean_orbit_cost": 26,
+        "s": 6
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 508,
+        "b": 9,
+        "minimum_boolean_orbit_cost": 29,
+        "s": 7
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 510,
+        "b": 9,
+        "minimum_boolean_orbit_cost": 32,
+        "s": 8
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 511,
+        "b": 9,
+        "minimum_boolean_orbit_cost": 35,
+        "s": 9
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 528,
+        "b": 10,
+        "minimum_boolean_orbit_cost": 7,
+        "s": 1
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 776,
+        "b": 10,
+        "minimum_boolean_orbit_cost": 9,
+        "s": 2
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 904,
+        "b": 10,
+        "minimum_boolean_orbit_cost": 10,
+        "s": 3
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 964,
+        "b": 10,
+        "minimum_boolean_orbit_cost": 12,
+        "s": 4
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 996,
+        "b": 10,
+        "minimum_boolean_orbit_cost": 13,
+        "s": 5
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 1008,
+        "b": 10,
+        "minimum_boolean_orbit_cost": 15,
+        "s": 6
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 1016,
+        "b": 10,
+        "minimum_boolean_orbit_cost": 16,
+        "s": 7
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 1020,
+        "b": 10,
+        "minimum_boolean_orbit_cost": 17,
+        "s": 8
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 1022,
+        "b": 10,
+        "minimum_boolean_orbit_cost": 18,
+        "s": 9
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 1023,
+        "b": 10,
+        "minimum_boolean_orbit_cost": 19,
+        "s": 10
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 528,
+        "b": 10,
+        "minimum_boolean_orbit_cost": 9,
+        "s": 1
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 776,
+        "b": 10,
+        "minimum_boolean_orbit_cost": 12,
+        "s": 2
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 904,
+        "b": 10,
+        "minimum_boolean_orbit_cost": 14,
+        "s": 3
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 960,
+        "b": 10,
+        "minimum_boolean_orbit_cost": 17,
+        "s": 4
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 992,
+        "b": 10,
+        "minimum_boolean_orbit_cost": 19,
+        "s": 5
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 1008,
+        "b": 10,
+        "minimum_boolean_orbit_cost": 21,
+        "s": 6
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 1016,
+        "b": 10,
+        "minimum_boolean_orbit_cost": 23,
+        "s": 7
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 1020,
+        "b": 10,
+        "minimum_boolean_orbit_cost": 25,
+        "s": 8
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 1022,
+        "b": 10,
+        "minimum_boolean_orbit_cost": 27,
+        "s": 9
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 1023,
+        "b": 10,
+        "minimum_boolean_orbit_cost": 29,
+        "s": 10
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 528,
+        "b": 10,
+        "minimum_boolean_orbit_cost": 11,
+        "s": 1
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 768,
+        "b": 10,
+        "minimum_boolean_orbit_cost": 15,
+        "s": 2
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 896,
+        "b": 10,
+        "minimum_boolean_orbit_cost": 18,
+        "s": 3
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 960,
+        "b": 10,
+        "minimum_boolean_orbit_cost": 21,
+        "s": 4
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 992,
+        "b": 10,
+        "minimum_boolean_orbit_cost": 24,
+        "s": 5
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 1008,
+        "b": 10,
+        "minimum_boolean_orbit_cost": 27,
+        "s": 6
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 1016,
+        "b": 10,
+        "minimum_boolean_orbit_cost": 30,
+        "s": 7
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 1020,
+        "b": 10,
+        "minimum_boolean_orbit_cost": 33,
+        "s": 8
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 1022,
+        "b": 10,
+        "minimum_boolean_orbit_cost": 36,
+        "s": 9
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 1023,
+        "b": 10,
+        "minimum_boolean_orbit_cost": 39,
+        "s": 10
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 1040,
+        "b": 11,
+        "minimum_boolean_orbit_cost": 8,
+        "s": 1
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 1552,
+        "b": 11,
+        "minimum_boolean_orbit_cost": 9,
+        "s": 2
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 1800,
+        "b": 11,
+        "minimum_boolean_orbit_cost": 11,
+        "s": 3
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 1928,
+        "b": 11,
+        "minimum_boolean_orbit_cost": 12,
+        "s": 4
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 1988,
+        "b": 11,
+        "minimum_boolean_orbit_cost": 14,
+        "s": 5
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 2020,
+        "b": 11,
+        "minimum_boolean_orbit_cost": 15,
+        "s": 6
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 2032,
+        "b": 11,
+        "minimum_boolean_orbit_cost": 17,
+        "s": 7
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 2040,
+        "b": 11,
+        "minimum_boolean_orbit_cost": 18,
+        "s": 8
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 2044,
+        "b": 11,
+        "minimum_boolean_orbit_cost": 19,
+        "s": 9
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 2046,
+        "b": 11,
+        "minimum_boolean_orbit_cost": 20,
+        "s": 10
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 2047,
+        "b": 11,
+        "minimum_boolean_orbit_cost": 21,
+        "s": 11
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 1040,
+        "b": 11,
+        "minimum_boolean_orbit_cost": 10,
+        "s": 1
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 1552,
+        "b": 11,
+        "minimum_boolean_orbit_cost": 12,
+        "s": 2
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 1800,
+        "b": 11,
+        "minimum_boolean_orbit_cost": 15,
+        "s": 3
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 1928,
+        "b": 11,
+        "minimum_boolean_orbit_cost": 17,
+        "s": 4
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 1984,
+        "b": 11,
+        "minimum_boolean_orbit_cost": 20,
+        "s": 5
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 2016,
+        "b": 11,
+        "minimum_boolean_orbit_cost": 22,
+        "s": 6
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 2032,
+        "b": 11,
+        "minimum_boolean_orbit_cost": 24,
+        "s": 7
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 2040,
+        "b": 11,
+        "minimum_boolean_orbit_cost": 26,
+        "s": 8
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 2044,
+        "b": 11,
+        "minimum_boolean_orbit_cost": 28,
+        "s": 9
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 2046,
+        "b": 11,
+        "minimum_boolean_orbit_cost": 30,
+        "s": 10
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 2047,
+        "b": 11,
+        "minimum_boolean_orbit_cost": 32,
+        "s": 11
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 1040,
+        "b": 11,
+        "minimum_boolean_orbit_cost": 12,
+        "s": 1
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 1552,
+        "b": 11,
+        "minimum_boolean_orbit_cost": 15,
+        "s": 2
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 1792,
+        "b": 11,
+        "minimum_boolean_orbit_cost": 19,
+        "s": 3
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 1920,
+        "b": 11,
+        "minimum_boolean_orbit_cost": 22,
+        "s": 4
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 1984,
+        "b": 11,
+        "minimum_boolean_orbit_cost": 25,
+        "s": 5
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 2016,
+        "b": 11,
+        "minimum_boolean_orbit_cost": 28,
+        "s": 6
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 2032,
+        "b": 11,
+        "minimum_boolean_orbit_cost": 31,
+        "s": 7
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 2040,
+        "b": 11,
+        "minimum_boolean_orbit_cost": 34,
+        "s": 8
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 2044,
+        "b": 11,
+        "minimum_boolean_orbit_cost": 37,
+        "s": 9
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 2046,
+        "b": 11,
+        "minimum_boolean_orbit_cost": 40,
+        "s": 10
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 2047,
+        "b": 11,
+        "minimum_boolean_orbit_cost": 43,
+        "s": 11
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 2080,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 8,
+        "s": 1
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 3088,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 10,
+        "s": 2
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 3600,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 11,
+        "s": 3
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 3848,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 13,
+        "s": 4
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 3976,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 14,
+        "s": 5
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 4036,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 16,
+        "s": 6
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 4068,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 17,
+        "s": 7
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 4080,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 19,
+        "s": 8
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 4088,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 20,
+        "s": 9
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 4092,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 21,
+        "s": 10
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 4094,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 22,
+        "s": 11
+      },
+      {
+        "a": 2,
+        "attaining_exponent": 4095,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 23,
+        "s": 12
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 2080,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 10,
+        "s": 1
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 3088,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 13,
+        "s": 2
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 3600,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 15,
+        "s": 3
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 3848,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 18,
+        "s": 4
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 3976,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 20,
+        "s": 5
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 4032,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 23,
+        "s": 6
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 4064,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 25,
+        "s": 7
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 4080,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 27,
+        "s": 8
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 4088,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 29,
+        "s": 9
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 4092,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 31,
+        "s": 10
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 4094,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 33,
+        "s": 11
+      },
+      {
+        "a": 3,
+        "attaining_exponent": 4095,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 35,
+        "s": 12
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 2080,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 12,
+        "s": 1
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 3088,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 16,
+        "s": 2
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 3600,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 19,
+        "s": 3
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 3840,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 23,
+        "s": 4
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 3968,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 26,
+        "s": 5
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 4032,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 29,
+        "s": 6
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 4064,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 32,
+        "s": 7
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 4080,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 35,
+        "s": 8
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 4088,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 38,
+        "s": 9
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 4092,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 41,
+        "s": 10
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 4094,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 44,
+        "s": 11
+      },
+      {
+        "a": 4,
+        "attaining_exponent": 4095,
+        "b": 12,
+        "minimum_boolean_orbit_cost": 47,
+        "s": 12
+      }
+    ],
+    "exponents_checked_with_parameter_multiplicity": 24531,
+    "max_b": 12,
+    "parameter_cases": 231
+  },
+  "projection_exhaustion": {
+    "active_recurrence_positions_checked": 12014,
+    "additional_ambient_fixtures": [
+      {
+        "G_values": [
+          0,
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          3
+        ],
+        "inverse_cost": 5,
+        "maximum_projection_gain": 0,
+        "output_span_dimension": 6
+      },
+      {
+        "G_values": [
+          0,
+          1,
+          2,
+          4,
+          8,
+          16,
+          3,
+          7
+        ],
+        "inverse_cost": 5,
+        "maximum_projection_gain": 0,
+        "output_span_dimension": 5
+      }
+    ],
+    "functional_checks": 61440,
+    "input_bits": 2,
+    "max_gain_by_rank": {
+      "1": 0,
+      "2": 1,
+      "3": 0
+    },
+    "max_gain_examples": {
+      "1": {
+        "G_values": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "functional_mask": 1,
+        "inverse_cost": 3,
+        "projected_inverse_cost": 3
+      },
+      "2": {
+        "G_values": [
+          0,
+          1,
+          6,
+          7
+        ],
+        "functional_mask": 1,
+        "inverse_cost": 1,
+        "projected_inverse_cost": 2
+      },
+      "3": {
+        "G_values": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "functional_mask": 1,
+        "inverse_cost": 3,
+        "projected_inverse_cost": 3
+      }
+    },
+    "nonzero_projection_checks": 53760,
+    "output_bits": 4,
+    "output_rank_histogram": {
+      "0": 1,
+      "1": 105,
+      "2": 1470,
+      "3": 2520
+    },
+    "pinned_tables": 4096
+  },
+  "scope": "finite exact controls and fixed-layout weight optima; no asymptotic inference or Lean claim"
+}

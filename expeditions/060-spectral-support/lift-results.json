@@ -1,0 +1,122 @@
+{
+  "dependent_amplitude_guard": {
+    "a": 3,
+    "actual_inverse_degree": 4,
+    "b": 3,
+    "each_flat_codimension": 2,
+    "false_independence_free_bound": 5,
+    "output_rank": 1,
+    "product_count": 2
+  },
+  "exhaustive_GF4_to_GF16": {
+    "ambient_bits": 4,
+    "ambient_modulus": 19,
+    "embedding_root": 6,
+    "largest_loss_witness": {
+      "inverse_degree": 1,
+      "mask": 1,
+      "projected_degree": 2,
+      "rank": 2,
+      "seed": [
+        0,
+        1,
+        6,
+        7
+      ]
+    },
+    "nonzero_projection_count": 53760,
+    "output_rank_histogram": {
+      "0": 1,
+      "1": 105,
+      "2": 1470,
+      "3": 2520
+    },
+    "projection_degree_loss_histogram": {
+      "-1": 20160,
+      "0": 33420,
+      "1": 180
+    },
+    "seed_bits": 2,
+    "seed_count": 4096,
+    "success_preserving_projection_count": 28672
+  },
+  "field_valued_factor_guard": {
+    "a": 2,
+    "actual_inverse_degree": 3,
+    "b": 5,
+    "false_one_binary_product_bound": 6,
+    "seed": "Y^3 = Y * Y^2"
+  },
+  "random_seed": 60017,
+  "sampled_GF8_to_GF64": {
+    "ambient_bits": 6,
+    "ambient_modulus": 67,
+    "embedding_root": 14,
+    "largest_loss_witness": {
+      "inverse_degree": 5,
+      "mask": 4,
+      "projected_degree": 5,
+      "rank": 5,
+      "seed": [
+        0,
+        48,
+        61,
+        61,
+        39,
+        17,
+        20,
+        62
+      ]
+    },
+    "nonzero_projection_count": 19817,
+    "output_rank_histogram": {
+      "1": 12,
+      "2": 13,
+      "3": 12,
+      "4": 26,
+      "5": 118,
+      "6": 147
+    },
+    "projection_degree_loss_histogram": {
+      "-2": 1041,
+      "-1": 8072,
+      "0": 10704
+    },
+    "seed_bits": 3,
+    "seed_count": 328,
+    "success_preserving_projection_count": 10059
+  },
+  "scope": "Finite actual ambient ANF controls; not a general proof or global optimum search",
+  "three_flat_actual_lifts": [
+    {
+      "actual_ambient_inverse_degree": 4,
+      "ambient_modulus": 1033,
+      "b": 5,
+      "component_supports": [
+        8,
+        8,
+        8
+      ],
+      "embedding_root": 314,
+      "nonzero_failed_addresses": 561,
+      "nonzero_failed_fibers": 17,
+      "rank": 3,
+      "seed_boolean_degree": 2
+    },
+    {
+      "actual_ambient_inverse_degree": 7,
+      "ambient_modulus": 4179,
+      "b": 6,
+      "component_supports": [
+        16,
+        16,
+        16
+      ],
+      "embedding_root": 197,
+      "nonzero_failed_addresses": 2275,
+      "nonzero_failed_fibers": 35,
+      "rank": 3,
+      "seed_boolean_degree": 2
+    }
+  ]
+}
