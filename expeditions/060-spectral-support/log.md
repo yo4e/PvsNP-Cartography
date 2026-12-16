@@ -113,3 +113,44 @@ evidence will be appended after those operations finish.
 The next entry is an increasing-product or higher-degree mechanism with
 controlled support and weighted spectrum. Issues 8 and 15 remain unchanged.
 This session grants no standing authorization for a later nightly cycle.
+
+## Publication completed — December 17, 2026 JST
+
+The authenticated GitHub connection published
+[research commit 539f194](https://github.com/yo4e/PvsNP-Cartography/commit/539f194fae7555ec00f6c66bc679527291a11961),
+tree `9373d8599e677d5b8c08b50b1cc553c577c05a4a`, with parent
+`9dca803e816103a8ceb688977104fb30ea7e92b9`. This Git tree exactly matches
+the locally reviewed and staged tree. Main was advanced without force,
+using the expected previous head, and then read back at the new commit.
+
+All 15 changed files were fetched through GitHub at that immutable research
+commit. Their full text, Git-blob SHAs, and SHA-256 hashes matched the
+reviewed snapshot. The retrieved files were written into a separate replay
+directory; neither program imported source from the working checkout.
+
+At 00:54 JST the published-file replay completed in Python 3.12.16:
+
+| Retrieved program | Ordinary run | Optimized run | Archived output |
+|---|---|---|---|
+| `experiment.py` | Exit 0, empty stderr | Exit 0, empty stderr | Byte-identical in both modes |
+| `verify_lifts.py` | Exit 0, empty stderr | Exit 0, empty stderr | Byte-identical in both modes |
+
+Both output digests match the values in the local-execution section.
+This reproduced the exhaustive map/projection controls, the bounded
+sharpness and sampled-product fixtures, fixed-layout optima, prefix-gap
+cases, known norm-trace family, actual ambient inverse degrees, and the
+missing-hypothesis counterexamples. Their scopes did not change on replay.
+
+Issue 40's body now contains the 060 frontier and preserves all preceding
+records. It remains open. The body and
+[published replay comment](https://github.com/yo4e/PvsNP-Cartography/issues/40#issuecomment-7776959204)
+were independently fetched after writing and matched the intended text.
+Issues 8 and 15 were not changed. The completion record is appended in a
+documentation-only commit; the tested source and output bytes are unchanged.
+
+There is no pending research patch or publication blocker. The shell TLS
+failure was an environment-specific transport limitation; TLS verification
+was kept enabled and the authorized GitHub connection completed the work.
+Novelty, formal verification, external review, and the larger compiler
+questions retain the limits stated above. This completes the one approved
+session; a subsequent night's research requires fresh approval.

@@ -53,3 +53,24 @@ Issues 8 and 15 and the larger verifier/machine-image obligations are unchanged.
 [Execution, review, and publication record](../expeditions/060-spectral-support/log.md)
 
 This records one approved session, not permission for another nightly cycle.
+
+## Publication completed — December 17, 2026 JST
+
+[Research commit 539f194](https://github.com/yo4e/PvsNP-Cartography/commit/539f194fae7555ec00f6c66bc679527291a11961)
+was published to main without force and with an expected-head check.
+Its tree `9373d8599e677d5b8c08b50b1cc553c577c05a4a` exactly matched the
+reviewed local tree. All 15 changed files were then fetched at the immutable
+commit and matched in text, Git-blob SHA, and SHA-256.
+
+At 00:54 JST, both retrieved Python programs completed in ordinary and
+optimized modes with exit zero, empty stderr, and output byte-identical to
+their committed JSON. The actual proof and finite scopes are unchanged.
+Issue 40's replacement body and
+[replay evidence comment](https://github.com/yo4e/PvsNP-Cartography/issues/40#issuecomment-7776959204)
+were re-fetched and matched; the issue remains open and retains its history.
+The [detailed log](../expeditions/060-spectral-support/log.md) records the
+commit, checks, output digests, and unchanged scientific limits.
+
+The initially recorded shell TLS problem did not block publication through
+the authenticated GitHub connection. No reviewed research patch remains
+unapplied. This completes the approved night and grants no standing approval.
