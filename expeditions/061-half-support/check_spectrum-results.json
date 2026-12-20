@@ -1,0 +1,414 @@
+{
+  "ambient": [
+    {
+      "b": 2,
+      "generator": 2,
+      "modulus": 19,
+      "results": {
+        "flat_s1": {
+          "degrees": [
+            2,
+            2
+          ],
+          "joint_errors": 5,
+          "seed_successes": 2
+        },
+        "single_orbit": {
+          "degrees": [
+            3,
+            4
+          ],
+          "joint_errors": 0,
+          "seed_successes": 3
+        }
+      }
+    },
+    {
+      "b": 3,
+      "generator": 2,
+      "modulus": 67,
+      "results": {
+        "flat_s1": {
+          "degrees": [
+            3,
+            2
+          ],
+          "joint_errors": 27,
+          "seed_successes": 4
+        },
+        "flat_s2": {
+          "degrees": [
+            4,
+            4
+          ],
+          "joint_errors": 9,
+          "seed_successes": 6
+        },
+        "single_orbit": {
+          "degrees": [
+            4,
+            4
+          ],
+          "joint_errors": 27,
+          "seed_successes": 4
+        }
+      }
+    },
+    {
+      "b": 4,
+      "generator": 3,
+      "modulus": 283,
+      "results": {
+        "flat_s1": {
+          "degrees": [
+            4,
+            2
+          ],
+          "joint_errors": 119,
+          "seed_successes": 8
+        },
+        "flat_s2": {
+          "degrees": [
+            5,
+            4
+          ],
+          "joint_errors": 51,
+          "seed_successes": 12
+        },
+        "flat_s3": {
+          "degrees": [
+            6,
+            6
+          ],
+          "joint_errors": 17,
+          "seed_successes": 14
+        },
+        "single_orbit": {
+          "degrees": [
+            4,
+            4
+          ],
+          "joint_errors": 85,
+          "seed_successes": 10
+        }
+      }
+    },
+    {
+      "b": 5,
+      "generator": 2,
+      "modulus": 1033,
+      "results": {
+        "flat_s1": {
+          "degrees": [
+            5,
+            2
+          ],
+          "joint_errors": 495,
+          "seed_successes": 16
+        },
+        "flat_s2": {
+          "degrees": [
+            6,
+            4
+          ],
+          "joint_errors": 231,
+          "seed_successes": 24
+        },
+        "flat_s3": {
+          "degrees": [
+            7,
+            6
+          ],
+          "joint_errors": 99,
+          "seed_successes": 28
+        },
+        "flat_s4": {
+          "degrees": [
+            8,
+            8
+          ],
+          "joint_errors": 33,
+          "seed_successes": 30
+        },
+        "single_orbit": {
+          "degrees": [
+            5,
+            4
+          ],
+          "joint_errors": 495,
+          "seed_successes": 16
+        }
+      }
+    },
+    {
+      "b": 6,
+      "generator": 3,
+      "modulus": 4105,
+      "results": {
+        "flat_s1": {
+          "degrees": [
+            6,
+            2
+          ],
+          "joint_errors": 2015,
+          "seed_successes": 32
+        },
+        "flat_s2": {
+          "degrees": [
+            7,
+            4
+          ],
+          "joint_errors": 975,
+          "seed_successes": 48
+        },
+        "flat_s3": {
+          "degrees": [
+            8,
+            6
+          ],
+          "joint_errors": 455,
+          "seed_successes": 56
+        },
+        "flat_s4": {
+          "degrees": [
+            9,
+            8
+          ],
+          "joint_errors": 195,
+          "seed_successes": 60
+        },
+        "flat_s5": {
+          "degrees": [
+            10,
+            10
+          ],
+          "joint_errors": 65,
+          "seed_successes": 62
+        },
+        "single_orbit": {
+          "degrees": [
+            5,
+            4
+          ],
+          "joint_errors": 1755,
+          "seed_successes": 36
+        }
+      }
+    },
+    {
+      "b": 7,
+      "generator": 7,
+      "modulus": 16417,
+      "results": {
+        "flat_s1": {
+          "degrees": [
+            7,
+            2
+          ],
+          "joint_errors": 8127,
+          "seed_successes": 64
+        },
+        "flat_s2": {
+          "degrees": [
+            8,
+            4
+          ],
+          "joint_errors": 3999,
+          "seed_successes": 96
+        },
+        "flat_s3": {
+          "degrees": [
+            9,
+            6
+          ],
+          "joint_errors": 1935,
+          "seed_successes": 112
+        },
+        "flat_s4": {
+          "degrees": [
+            10,
+            8
+          ],
+          "joint_errors": 903,
+          "seed_successes": 120
+        },
+        "flat_s5": {
+          "degrees": [
+            11,
+            10
+          ],
+          "joint_errors": 387,
+          "seed_successes": 124
+        },
+        "flat_s6": {
+          "degrees": [
+            12,
+            12
+          ],
+          "joint_errors": 129,
+          "seed_successes": 126
+        },
+        "single_orbit": {
+          "degrees": [
+            6,
+            4
+          ],
+          "joint_errors": 8127,
+          "seed_successes": 64
+        }
+      }
+    },
+    {
+      "b": 8,
+      "generator": 3,
+      "modulus": 65579,
+      "results": {
+        "flat_s1": {
+          "degrees": [
+            8,
+            2
+          ],
+          "joint_errors": 32639,
+          "seed_successes": 128
+        },
+        "flat_s2": {
+          "degrees": [
+            9,
+            4
+          ],
+          "joint_errors": 16191,
+          "seed_successes": 192
+        },
+        "flat_s3": {
+          "degrees": [
+            10,
+            6
+          ],
+          "joint_errors": 7967,
+          "seed_successes": 224
+        },
+        "flat_s4": {
+          "degrees": [
+            11,
+            8
+          ],
+          "joint_errors": 3855,
+          "seed_successes": 240
+        },
+        "flat_s5": {
+          "degrees": [
+            12,
+            10
+          ],
+          "joint_errors": 1799,
+          "seed_successes": 248
+        },
+        "flat_s6": {
+          "degrees": [
+            13,
+            12
+          ],
+          "joint_errors": 771,
+          "seed_successes": 252
+        },
+        "flat_s7": {
+          "degrees": [
+            14,
+            14
+          ],
+          "joint_errors": 257,
+          "seed_successes": 254
+        },
+        "single_orbit": {
+          "degrees": [
+            6,
+            4
+          ],
+          "joint_errors": 30583,
+          "seed_successes": 136
+        }
+      }
+    }
+  ],
+  "interpolation": [
+    {
+      "b": 3,
+      "full_column_rank": {
+        "triangle_d2": 12
+      },
+      "generator": 2,
+      "modulus": 11
+    },
+    {
+      "b": 4,
+      "full_column_rank": {
+        "cross_d2": 12,
+        "triangle_d2": 12,
+        "triangle_d3": 12
+      },
+      "generator": 2,
+      "modulus": 19
+    },
+    {
+      "b": 5,
+      "full_column_rank": {
+        "cross_d2": 12,
+        "cross_d3": 12,
+        "triangle_d2": 12,
+        "triangle_d3": 12,
+        "triangle_d4": 12
+      },
+      "generator": 2,
+      "modulus": 37
+    },
+    {
+      "b": 6,
+      "full_column_rank": {
+        "cross_d2": 12,
+        "cross_d3": 12,
+        "cross_d4": 12,
+        "triangle_d2": 12,
+        "triangle_d3": 12,
+        "triangle_d4": 12,
+        "triangle_d5": 12
+      },
+      "generator": 2,
+      "modulus": 67
+    },
+    {
+      "b": 7,
+      "full_column_rank": {
+        "cross_d2": 12,
+        "cross_d3": 12,
+        "cross_d4": 12,
+        "cross_d5": 12,
+        "triangle_d2": 12,
+        "triangle_d3": 12,
+        "triangle_d4": 12,
+        "triangle_d5": 12,
+        "triangle_d6": 12
+      },
+      "generator": 2,
+      "modulus": 131
+    },
+    {
+      "b": 8,
+      "full_column_rank": {
+        "cross_d2": 12,
+        "cross_d3": 12,
+        "cross_d4": 12,
+        "cross_d5": 12,
+        "cross_d6": 12,
+        "triangle_d2": 12,
+        "triangle_d3": 12,
+        "triangle_d4": 12,
+        "triangle_d5": 12,
+        "triangle_d6": 12,
+        "triangle_d7": 12
+      },
+      "generator": 3,
+      "modulus": 283
+    }
+  ],
+  "random_seed": 612020
+}

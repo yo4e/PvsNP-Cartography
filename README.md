@@ -169,6 +169,8 @@ The most valuable file in a research session may be the one explaining why the i
 
 ## Research documents
 
+- [Expedition 061](expeditions/061-half-support/conclusion.md) determines the exact degree on complete norm-fiber covers for b−s ≤ 2a and identifies the first sharp exception using the support geometry of Reed–Muller subcodes.
+
 - [Expedition 060](expeditions/060-spectral-support/conclusion.md) bounds the degree benefit of low output rank and proves that a fixed number of weighted binary quadratic products cannot scale the degree-four witness, even with dependent factors and amplitudes.
 
 - [Expedition 059](expeditions/059-separated-errors/conclusion.md) closes the first separated-error norm gap, determines the exact degree-four optimum, and identifies when a zero flag is available at no additional degree.
@@ -241,6 +243,10 @@ The most valuable file in a research session may be the one explaining why the i
 - [Current status](docs/CURRENT_STATUS.md): the earliest unblocked task and exact evidence boundaries.
 
 ## Status
+
+The [December 20 checkpoint](docs/CURRENT_STATUS.md) extends the region where a flat failure set has optimal degree. With nonzero error at most 2^(−s) charged by complete norm fibers, the inverse and joint minimum are both as+b−s−1 for b−s ≤ 2a. The known trace of a nested norm saves one degree just outside this range at s=1. [Proof](expeditions/061-half-support/spectrum.md) · [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40)
+
+### Earlier finite checkpoint
 
 The [December 12 checkpoint](docs/CURRENT_STATUS.md) closes the first nonlinear norm-cover gap. At a=2,b=5, degree four has exactly 14 successful nonzero fibers out of 31, even with separately supported inverse and zero-flag errors; half-error precision therefore needs degree five. Two exhaustive implementations and full-field attaining certificates support this finite optimum. A general projection lemma makes the flag free at every degree cap D not congruent to a−1 modulo a. The full aligned-chain proof from 055 remains O(k^(3/4) log k). [Derivation and limits](expeditions/059-separated-errors/conclusion.md) · [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40)
 

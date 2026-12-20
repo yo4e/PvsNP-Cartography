@@ -1,0 +1,24 @@
+{
+  "field": "binary affine six-space",
+  "flats": 11160,
+  "qualified": {
+    "direction_intersection_0_disjoint_0": {},
+    "direction_intersection_1_disjoint_0": {
+      "cross": 27
+    },
+    "direction_intersection_1_disjoint_1": {},
+    "direction_intersection_2_disjoint_0": {
+      "contained": 27,
+      "cross": 432,
+      "triangle": 36
+    },
+    "direction_intersection_2_disjoint_1": {
+      "triangle": 4
+    },
+    "direction_intersection_3_disjoint_1": {
+      "contained": 28
+    }
+  },
+  "scope": "one representative per ordered pair orbit, every affine 3-flat as third word",
+  "third_words_scanned": 66960
+}

@@ -1,4 +1,12 @@
-# Current checkpoint — output rank and the cost of dependent quadratic products
+# Current checkpoint — a sharp uniform range for norm-cover optimality
+
+December 20, 2026 JST. [Expedition 061](../expeditions/061-half-support/conclusion.md) gives D ≥ as+min(b−s,2a)−1 for the pinned inverse on complete norm-fiber covers at nonzero error at most 2^(−s), a,b≥2 and 1≤s<b. Both inverse-only and joint minima are as+b−s−1 whenever b−s≤2a. At s=1,b=2a+2 the known nested norm gives the exact smaller minimum 3a−1. At half error the optimum for seed degree at most two is min(a+b−2,2a+ceil(b/2)−2), without any product count restriction. [Derivation](../expeditions/061-half-support/spectrum.md)
+
+Any gain below the flat construction using seed degree at most s+1 requires Boolean output. A binary Reed–Muller subcode supported on at most twice the ambient Reed–Muller minimum distance must fit inside a codimension-(d−1) flat for dimension at least four, where d is the order of the ambient code. The two rank-three exceptions still have costly top coefficients in any orientation. [Support lemma](../expeditions/061-half-support/twice-minimum.md) · [Census and checks](../expeditions/061-half-support/finite.md)
+
+At a=v,b=v³,s=v² and v≥3 the inverse lower bound rises to v³+2v−1. The full 055 bound, general converse and machine-image question retain their previous status. Next resolve the one-degree gap at b−s=2a+1 for s≥2, keeping the scalar and higher-degree cases distinct. These are internally reviewed deductions with novelty unknown. No new Lean or external acceptance. [Session record](../logs/2026-12-20-half-support.md) · [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40)
+
+# Previous checkpoint — output rank and the cost of dependent quadratic products
 
 December 16 scheduled night, freshly approved and executed December 17, 2026 JST. [Expedition 060](../expeditions/060-spectral-support/conclusion.md) closes the fixed-three-product scaling route from 059. For a nonzero quadratic norm seed represented by t weighted products of binary-affine forms plus an arbitrary affine correction, inverse degree satisfies D≥max(2a−1,2a+b−t−2). Factors and amplitudes may be dependent. At a=2,D=4 this requires t≥b−2, so three products cannot retain degree four beyond b=5. The known norm-trace quadratic family attains the bound with b=2h,t=h,D=2a+h−2; it is an older nested-norm construction, not a new upper bound.
 
