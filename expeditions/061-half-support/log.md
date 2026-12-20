@@ -64,3 +64,21 @@ and [finite checks](finite.md) for scope and commands.
 The stopping point is the exact range and the sharp first outside
 example. [Conclusion and next question](conclusion.md). This records
 one approved session only.
+
+## Publication and verification on December 20 JST
+
+[Research commit 2c674b2](https://github.com/yo4e/PvsNP-Cartography/commit/2c674b2780be01bf0ebf46e15e1b4d3a752e4338)
+has tree `d9704ceba4c6a50047bd88b0fc8d83ac761d66f4` and parent
+`9579a28d46d3fef3604b286e08dc2991df33d298`. The published tree matched
+the reviewed local tree. Main advanced without force against the expected
+head. All 20 changed files were retrieved at this immutable commit.
+Their full contents, Git blob IDs and SHA-256 values matched.
+
+In an isolated copy of those retrieved files, the C++20 census rebuilt
+at -O3 with warnings treated as errors. Both Python scripts ran normally
+and with -O. All five runs exited zero with empty stderr and reproduced
+the committed JSON exactly. The [Issue 40 replay record](https://github.com/yo4e/PvsNP-Cartography/issues/40#issuecomment-7887716541)
+includes the output hashes. The updated issue body and comment were
+read back and matched. Issue 40 remains open with the earlier checkpoints
+retained. Issues 8 and 15 were unchanged. This follow-up changes only
+the two logs. No publication blocker remains.
