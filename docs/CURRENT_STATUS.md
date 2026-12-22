@@ -1,4 +1,14 @@
-# Current checkpoint — a sharp uniform range for norm-cover optimality
+# Current checkpoint — parity at the first open norm split
+
+December 22 night, completed December 23, 2026 JST. [Expedition 062](../expeditions/062-odd-top/conclusion.md) studies a≥2 and b=s+2a+1 under complete norm-fiber covers with nonzero error at most 2^(−s). For every odd s both the inverse and joint minimum equal a(s+2)−1. For even s the flat cost a(s+2) is optimal for Boolean seeds and for all outputs through binary seed degree s+1. Each unrestricted even-s minimum is still one of these two costs. [Exact scopes and converse](../expeditions/062-odd-top/parity.md)
+
+The [moment calculation](../expeditions/062-odd-top/power-sums.md) places every Boolean gain for s≥2 strictly below twice the minimum Reed–Muller weight. A containing-space interpolation then forces alternating rank s−1. [Construction](../expeditions/062-odd-top/scalar.md) · [Known rank formula and count](../expeditions/062-odd-top/source-audit.md) · [Wider restricted range](../expeditions/062-odd-top/wider.md)
+
+At a=2,b=8,s=3 the predicted 595 supports match the rank-two census. At a=s=2,b=7 the cap-seven Boolean minimum is 36 against budget 32. [Finite controls](../expeditions/062-odd-top/finite.md). Next test the degree-four vector-valued case there with a potentially different cubic flag. [Period and support restrictions](../expeditions/062-odd-top/geometry.md) · [Quadratic flags](../expeditions/062-odd-top/quadratic.md)
+
+Internal deductions, novelty unknown. No new formal verification, independent external review, full verifier bound or machine-image result. [Session record](../logs/2026-12-22-odd-top.md) · [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40)
+
+# Previous checkpoint — a sharp uniform range for norm-cover optimality
 
 December 20, 2026 JST. [Expedition 061](../expeditions/061-half-support/conclusion.md) gives D ≥ as+min(b−s,2a)−1 for the pinned inverse on complete norm-fiber covers at nonzero error at most 2^(−s), a,b≥2 and 1≤s<b. Both inverse-only and joint minima are as+b−s−1 whenever b−s≤2a. At s=1,b=2a+2 the known nested norm gives the exact smaller minimum 3a−1. At half error the optimum for seed degree at most two is min(a+b−2,2a+ceil(b/2)−2), without any product count restriction. [Derivation](../expeditions/061-half-support/spectrum.md)
 

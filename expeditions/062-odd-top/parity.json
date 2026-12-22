@@ -1,0 +1,350 @@
+{
+  "controls": {
+    "cap": 7,
+    "odd_top_cost": 9,
+    "odd_top_support": 24,
+    "punctured_support": 15
+  },
+  "rank_two": {
+    "distinct_supports": 595,
+    "maps": 595,
+    "planes": 10795
+  },
+  "windows": {
+    "cases": 28,
+    "indices": 705132
+  },
+  "witnesses": [
+    {
+      "a": 2,
+      "ambient": {
+        "flag": 4,
+        "inverse": 5,
+        "joint_misses": 1755,
+        "modulus": 4105,
+        "root": 3459
+      },
+      "b": 6,
+      "choices": [],
+      "coefficients": [
+        0,
+        0,
+        1
+      ],
+      "generator": 2,
+      "inverse": 5,
+      "modulus": 67,
+      "s": 1,
+      "support": 28
+    },
+    {
+      "a": 2,
+      "ambient": {
+        "flag": 8,
+        "inverse": 9,
+        "joint_misses": 6939,
+        "modulus": 65579,
+        "root": 55560
+      },
+      "b": 8,
+      "choices": [
+        1,
+        1
+      ],
+      "coefficients": [
+        1,
+        0,
+        1
+      ],
+      "formula_count": 595,
+      "generator": 3,
+      "inverse": 9,
+      "modulus": 283,
+      "s": 3,
+      "support": 28
+    },
+    {
+      "a": 2,
+      "ambient": {
+        "flag": 8,
+        "inverse": 9,
+        "joint_misses": 6939,
+        "modulus": 65579,
+        "root": 55560
+      },
+      "b": 8,
+      "choices": [
+        240,
+        254
+      ],
+      "coefficients": [
+        16,
+        97,
+        145
+      ],
+      "formula_count": 595,
+      "generator": 3,
+      "inverse": 9,
+      "modulus": 283,
+      "s": 3,
+      "support": 28
+    },
+    {
+      "a": 3,
+      "b": 8,
+      "choices": [],
+      "coefficients": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "generator": 3,
+      "inverse": 8,
+      "modulus": 283,
+      "s": 1,
+      "support": 120
+    },
+    {
+      "a": 2,
+      "b": 10,
+      "choices": [
+        2,
+        1
+      ],
+      "coefficients": [
+        573,
+        543,
+        2
+      ],
+      "formula_count": 40579,
+      "generator": 2,
+      "inverse": 13,
+      "modulus": 1033,
+      "s": 5,
+      "support": 28
+    },
+    {
+      "a": 2,
+      "b": 10,
+      "choices": [
+        1019,
+        1020
+      ],
+      "coefficients": [
+        738,
+        648,
+        345
+      ],
+      "formula_count": 40579,
+      "generator": 2,
+      "inverse": 13,
+      "modulus": 1033,
+      "s": 5,
+      "support": 28
+    },
+    {
+      "a": 3,
+      "b": 10,
+      "choices": [
+        2,
+        1,
+        22
+      ],
+      "coefficients": [
+        421,
+        442,
+        992,
+        44
+      ],
+      "formula_count": 5115,
+      "generator": 2,
+      "inverse": 14,
+      "modulus": 1033,
+      "s": 3,
+      "support": 120
+    },
+    {
+      "a": 3,
+      "b": 10,
+      "choices": [
+        1019,
+        1020,
+        1020
+      ],
+      "coefficients": [
+        112,
+        344,
+        171,
+        605
+      ],
+      "formula_count": 5115,
+      "generator": 2,
+      "inverse": 14,
+      "modulus": 1033,
+      "s": 3,
+      "support": 120
+    },
+    {
+      "a": 4,
+      "b": 10,
+      "choices": [],
+      "coefficients": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "generator": 2,
+      "inverse": 11,
+      "modulus": 1033,
+      "s": 1,
+      "support": 496
+    },
+    {
+      "a": 2,
+      "b": 12,
+      "choices": [
+        1,
+        2
+      ],
+      "coefficients": [
+        4,
+        33,
+        2
+      ],
+      "formula_count": 2637635,
+      "generator": 3,
+      "inverse": 17,
+      "modulus": 4105,
+      "s": 7,
+      "support": 28
+    },
+    {
+      "a": 2,
+      "b": 12,
+      "choices": [
+        4093,
+        4071
+      ],
+      "coefficients": [
+        1866,
+        2966,
+        1341
+      ],
+      "formula_count": 2637635,
+      "generator": 3,
+      "inverse": 17,
+      "modulus": 4105,
+      "s": 7,
+      "support": 28
+    },
+    {
+      "a": 3,
+      "b": 12,
+      "choices": [
+        1,
+        2,
+        26
+      ],
+      "coefficients": [
+        523,
+        3531,
+        26,
+        52
+      ],
+      "formula_count": 1396395,
+      "generator": 3,
+      "inverse": 20,
+      "modulus": 4105,
+      "s": 5,
+      "support": 120
+    },
+    {
+      "a": 3,
+      "b": 12,
+      "choices": [
+        4093,
+        4071,
+        4037
+      ],
+      "coefficients": [
+        2820,
+        3918,
+        3705,
+        209
+      ],
+      "formula_count": 1396395,
+      "generator": 3,
+      "inverse": 20,
+      "modulus": 4105,
+      "s": 5,
+      "support": 120
+    },
+    {
+      "a": 4,
+      "b": 12,
+      "choices": [
+        1,
+        2,
+        26,
+        16
+      ],
+      "coefficients": [
+        1602,
+        3459,
+        52,
+        1982,
+        832
+      ],
+      "formula_count": 42315,
+      "generator": 3,
+      "inverse": 19,
+      "modulus": 4105,
+      "s": 3,
+      "support": 496
+    },
+    {
+      "a": 4,
+      "b": 12,
+      "choices": [
+        4093,
+        4071,
+        4037,
+        3716
+      ],
+      "coefficients": [
+        833,
+        2600,
+        0,
+        156,
+        1924
+      ],
+      "formula_count": 42315,
+      "generator": 3,
+      "inverse": 19,
+      "modulus": 4105,
+      "s": 3,
+      "support": 496
+    },
+    {
+      "a": 5,
+      "b": 12,
+      "choices": [],
+      "coefficients": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "generator": 3,
+      "inverse": 14,
+      "modulus": 4105,
+      "s": 1,
+      "support": 2016
+    }
+  ]
+}

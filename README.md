@@ -169,6 +169,8 @@ The most valuable file in a research session may be the one explaining why the i
 
 ## Research documents
 
+- [Expedition 062](expeditions/062-odd-top/conclusion.md) resolves the first open norm split for odd precision, proves the Boolean converse, and isolates the surviving field-valued case for even precision.
+
 - [Expedition 061](expeditions/061-half-support/conclusion.md) determines the exact degree on complete norm-fiber covers for b−s ≤ 2a and identifies the first sharp exception using the support geometry of Reed–Muller subcodes.
 
 - [Expedition 060](expeditions/060-spectral-support/conclusion.md) bounds the degree benefit of low output rank and proves that a fixed number of weighted binary quadratic products cannot scale the degree-four witness, even with dependent factors and amplitudes.
@@ -243,6 +245,10 @@ The most valuable file in a research session may be the one explaining why the i
 - [Current status](docs/CURRENT_STATUS.md): the earliest unblocked task and exact evidence boundaries.
 
 ## Status
+
+The [December 22 night checkpoint](docs/CURRENT_STATUS.md) determines both minima at b−s=2a+1 for odd s. The inverse and joint degree are a(s+2)−1. For even s they equal a(s+2) among seeds of degree ≤s+1. A gain in the remaining case would require degree s+2 and an aperiodic cover. [Derivation](expeditions/062-odd-top/parity.md) · [Session](logs/2026-12-22-odd-top.md) · [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40)
+
+### Previous norm checkpoint
 
 The [December 20 checkpoint](docs/CURRENT_STATUS.md) extends the region where a flat failure set has optimal degree. With nonzero error at most 2^(−s) charged by complete norm fibers, the inverse and joint minimum are both as+b−s−1 for b−s ≤ 2a. The known trace of a nested norm saves one degree just outside this range at s=1. [Proof](expeditions/061-half-support/spectrum.md) · [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40)
 
