@@ -169,6 +169,8 @@ The most valuable file in a research session may be the one explaining why the i
 
 ## Research documents
 
+- [Expedition 063](expeditions/063-flat-flag/conclusion.md) attains degree seven with a flat flag in the first even case and carries the gain to infinitely many precisions by subfield extension.
+
 - [Expedition 062](expeditions/062-odd-top/conclusion.md) resolves the first open norm split for odd precision, proves the Boolean converse, and isolates the surviving field-valued case for even precision.
 
 - [Expedition 061](expeditions/061-half-support/conclusion.md) determines the exact degree on complete norm-fiber covers for b−s ≤ 2a and identifies the first sharp exception using the support geometry of Reed–Muller subcodes.
@@ -245,6 +247,10 @@ The most valuable file in a research session may be the one explaining why the i
 - [Current status](docs/CURRENT_STATUS.md): the earliest unblocked task and exact evidence boundaries.
 
 ## Status
+
+The [December 25 checkpoint](docs/CURRENT_STATUS.md) settles the first even norm split at a=s=2, b=7. A field-valued residual on 28 points and a separate 16-point flag have union 31 including zero. Both degree minima are seven. The same one-degree saving holds for a=2, s=b−5 whenever b is divisible by 7, 9, 11, 13 or 15. [Construction](expeditions/063-flat-flag/discovery.md) · [Transfer](expeditions/063-flat-flag/transport.md) · [Session](logs/2026-12-25-flat-flag.md) · [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40)
+
+### Previous parity checkpoint
 
 The [December 22 night checkpoint](docs/CURRENT_STATUS.md) determines both minima at b−s=2a+1 for odd s. The inverse and joint degree are a(s+2)−1. For even s they equal a(s+2) among seeds of degree ≤s+1. A gain in the remaining case would require degree s+2 and an aperiodic cover. [Derivation](expeditions/062-odd-top/parity.md) · [Session](logs/2026-12-22-odd-top.md) · [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40)
 

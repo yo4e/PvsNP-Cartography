@@ -1,0 +1,11 @@
+{
+  "intersections": {
+    "4": 32,
+    "8": 82,
+    "16": 13
+  },
+  "linked": 127,
+  "planes": 296,
+  "quadratic_rank": 24,
+  "size": 32
+}

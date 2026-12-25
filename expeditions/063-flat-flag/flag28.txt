@@ -1,0 +1,4 @@
+masks 32768, weight-28 representatives 13888
+check rank 32, on-flag rank 26, quotient rank 6
+triples 99160320, quadruples 818072640
+dependent off-flag sets of size 1..4: 0

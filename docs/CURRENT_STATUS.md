@@ -1,4 +1,33 @@
-# Current checkpoint — parity at the first open norm split
+# Current checkpoint — field-valued gain at even precision
+
+December 25, 2026 JST. [Expedition 063](../expeditions/063-flat-flag/conclusion.md)
+settles the first even case left by 062. At a=s=2, b=7 with complete
+norm fibers and error ≤1/4 on nonzero inputs, the unrestricted inverse
+and joint degree minima are **seven**. The Boolean minimum remains eight.
+The 16-point averaged flag is necessary at degree seven. Its support is
+a four-space. One inverse residual has 28 points with union 31 including
+zero, giving 3,870 joint misses on 16,383 nonzero inputs. No optimality
+claim for these miss counts.
+
+[Interpolation on nine blocks](../expeditions/063-flat-flag/discovery.md)
+and [five finite bases](../expeditions/063-flat-flag/finite.md) give
+both minima **2b−7** for a=2, s=b−5 and b in {7,9,11,13,15}.
+[Subfield transport](../expeditions/063-flat-flag/transport.md) extends
+the conclusion to every positive multiple of any of those b. For even s
+this separates the field-valued and Boolean optima. For odd s use 062
+for the whole boundary. [Flag classification](../expeditions/063-flat-flag/flags.md)
+· [Scope](../expeditions/063-flat-flag/barrier-audit.md)
+· [Session](../logs/2026-12-25-flat-flag.md).
+
+Next derive a uniform existence criterion for the simultaneous block
+erasures over odd b, or isolate an obstruction to this construction.
+The first uncovered odd b at a=2 is 17. The even-s boundary at a≥3,
+the full 055 verifier bound, general converse and machine-image problem
+retain their previous status. Internal deductions and finite witnesses,
+novelty unknown. No new Lean or independent external review.
+[Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40) stays open.
+
+# Previous checkpoint — parity at the first open norm split
 
 December 22 night, completed December 23, 2026 JST. [Expedition 062](../expeditions/062-odd-top/conclusion.md) studies a≥2 and b=s+2a+1 under complete norm-fiber covers with nonzero error at most 2^(−s). For every odd s both the inverse and joint minimum equal a(s+2)−1. For even s the flat cost a(s+2) is optimal for Boolean seeds and for all outputs through binary seed degree s+1. Each unrestricted even-s minimum is still one of these two costs. [Exact scopes and converse](../expeditions/062-odd-top/parity.md)
 
