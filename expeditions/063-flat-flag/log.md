@@ -53,3 +53,28 @@ local execution, with no new CI or proof-assistant acceptance.
 The mathematical conclusion and remaining choices are in
 [conclusion.md](conclusion.md). This session confers no permission
 for another night.
+
+## Published replay — December 25, 2026 JST
+
+[Research commit d36af7b](https://github.com/yo4e/PvsNP-Cartography/commit/d36af7b45f30c16801b9ff5208d66d4328992630)
+has parent `6dce2babd1fe66841b9969e1a685a3db041babf7` and tree
+`d29e9aa004859ff4d493a5e4d83883a41c534dbe`. Main advanced without force
+against the expected parent. The changed tree matched the 38 reviewed
+paths. All 38 were fetched at the immutable commit, materialized in
+a separate directory and matched in content, Git blob ID and SHA-256.
+
+From the retrieved files the C++20 build passed with warnings fatal.
+All eight Python checks passed in ordinary and optimized modes and the
+C++ control passed. All 17 results matched the archived bytes with
+exit zero and empty stderr. No GitHub Actions or Lean run is implied.
+
+The direction of transport in the short commit title merits clarification.
+The base field sits as a subfield of a larger seed field. Extend the
+residual **from that subfield to the larger field** by zero, then use
+the larger norm. No restriction from larger to smaller is asserted.
+
+[Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40)
+and the [replay comment](https://github.com/yo4e/PvsNP-Cartography/issues/40#issuecomment-8067747332)
+were re-fetched and matched the submitted texts. The issue remains
+open and earlier checkpoints are preserved. Issues 8 and 15 were
+left unchanged. This follow-up records the replay only.
