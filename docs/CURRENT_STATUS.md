@@ -1,4 +1,27 @@
-# Current checkpoint — field-valued gain at even precision
+# Current checkpoint — every dimension for a=2 at b=s+5
+
+December 26, 2026 JST. [Expedition 064](../expeditions/064-erasure-curve/conclusion.md)
+gives minimum binary degree **2b−7** for both the inverse alone
+and the joint pair for all b≥7, s=b−5. Charge complete norm fibers
+at nonzero error ≤2^(−s). Even s saves one degree over the Boolean
+optimum. The [five-erasure construction](../expeditions/064-erasure-curve/five.md)
+has 31 charged positions including zero. This support size is
+optimal only under the [specified block and flag restrictions](../expeditions/064-erasure-curve/block-obstruction.md).
+The [curve argument](../expeditions/064-erasure-curve/count.md)
+applies from b=22, and [finite checks](../expeditions/064-erasure-curve/finite.md)
+cover 7 through 33. The earlier subfield restriction is removed.
+
+Next test a=3, s=2, b=9 at cost 11 and budget 128. On a fixed
+eight-space, use the [51-term basis](../expeditions/064-erasure-curve/space.md)
+and avoid [single-slope blocks of dimension three or more](../expeditions/064-erasure-curve/obstruction.md).
+No reduction of all supports to eight-spaces is known here.
+Even precision for a≥3 and the full verifier, general converse
+and machine-image goals in [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40)
+remain open. Internal written arguments and finite evidence,
+novelty unknown. [Session](../logs/2026-12-26-erasure-curve.md)
+· [Attack](../attacks/064-erasure-curve-attack-01.md).
+
+# Previous checkpoint — field-valued gain at even precision
 
 December 25, 2026 JST. [Expedition 063](../expeditions/063-flat-flag/conclusion.md)
 settles the first even case left by 062. At a=s=2, b=7 with complete

@@ -1,0 +1,20 @@
+ok find.py points.json
+ok -O find.py points.json
+ok cover.py cover.json
+ok -O cover.py cover.json
+ok special.py special.json
+ok -O special.py special.json
+ok residue.py residue.txt
+ok -O residue.py residue.txt
+ok check.py points.json four.json
+ok -O check.py points.json four.json
+ok check.py cover.json five.json
+ok -O check.py cover.json five.json
+ok space.py space.json
+ok -O space.py space.json
+ok blocks.py blocks.json
+ok -O blocks.py blocks.json
+rejected points.json y bad elementary coefficients
+rejected cover.json roots wrong L roots
+rejected points.json modulus reducible modulus
+rejected cover.json modulus reducible modulus
