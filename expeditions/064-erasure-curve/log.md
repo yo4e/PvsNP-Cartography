@@ -68,3 +68,25 @@ There is no claim of a Lean check, CI run or novelty.
 
 [Conclusion](conclusion.md) · [Adversarial review](../../attacks/064-erasure-curve-attack-01.md)
 · [Session](../../logs/2026-12-26-erasure-curve.md).
+
+## Immutable replay
+
+The [research commit](https://github.com/yo4e/PvsNP-Cartography/commit/af348876269bc38419aa0f994007752a778d104a)
+has parent 6e33fdcc96409b9d3d5a3fc17c47ce12a3a3506f
+and tree 230f43a39d119bfaf4d372fa9f2f20662e66cbae. The branch update
+used the expected head without force. The changed tree contained
+exactly the 36 reviewed paths. The commit and all 36 files were
+retrieved by immutable ID in a separate copy. Git blob IDs, text
+and local SHA-256 digests agreed for every file.
+
+From that copy, `python3 -B replay.py` exited zero with empty stderr
+and matched [replay.txt](replay.txt) byte for byte. All 16 runs
+matched the saved results, and four intentional corruptions were
+rejected with the expected diagnostics. This verifies reproducibility
+of the finite computations. No theorem-prover or external check
+is implied.
+
+The open [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40)
+retains its previous checkpoints. The body and [replay comment](https://github.com/yo4e/PvsNP-Cartography/issues/40#issuecomment-8082043535)
+were re-fetched and matched the submitted text. Issues 8 and 15
+were left unchanged. This follow-up changes only the two logs.

@@ -27,3 +27,12 @@ all eight-space supports would still leave spanning supports.
 [Reproduction](../expeditions/064-erasure-curve/log.md).
 Internal deductions and finite computations. Novelty unknown,
 no Lean or external acceptance. The other open gates are unchanged.
+
+## Repository record
+
+[Research commit af348876](https://github.com/yo4e/PvsNP-Cartography/commit/af348876269bc38419aa0f994007752a778d104a)
+was retrieved with all 36 changed files. Git IDs, contents and SHA-256
+digests matched. The replay on that copy reproduced all saved outputs
+in normal and optimized modes and rejected the four malformed inputs.
+[Issue 40 and the replay comment](https://github.com/yo4e/PvsNP-Cartography/issues/40#issuecomment-8082043535)
+were re-read after updating and matched. [Full record](../expeditions/064-erasure-curve/log.md).
