@@ -68,3 +68,22 @@ orbit search are separate. No raw coefficients are moved between
 them. These records validate finite cases and arithmetic. They do
 not mechanically check the written implications or all parameters.
 [Conclusion](conclusion.md) · [attack](../../attacks/065-slice-gap-attack-01.md).
+
+## Read-back at the research commit
+
+[d1ecccf](https://github.com/yo4e/PvsNP-Cartography/commit/d1ecccf70f9967433dbb17564b80713e35e8fead)
+has parent 2e66c9f5b34a8edd582fbe1b7bf9baa353eb6417 and tree
+2dc682589c26bd14fbaf77a7c9108afc0b6091e5. Checked the recursive
+difference against the parent, then fetched the commit and all
+40 changed files by commit ID. Contents, Git blob IDs and
+SHA-256 matched the staged files. Ran python3 -B replay.py on the
+retrieved copy with exit zero and empty stderr. The output matched
+[replay.txt](https://github.com/yo4e/PvsNP-Cartography/blob/d1ecccf70f9967433dbb17564b80713e35e8fead/expeditions/065-slice-gap/replay.txt)
+byte for byte, SHA-256
+b89b8b2737e1fd7f52cded992d633d3934f5a21c378949b6d9b4abf6cc5bb24c.
+
+Updated the frontier of [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40),
+retaining the prior entries. Read back the full body and the
+[replay comment](https://github.com/yo4e/PvsNP-Cartography/issues/40#issuecomment-8121927597).
+Issue 40 remained open. This addendum and the session link are
+recorded separately from the replayed commit.
