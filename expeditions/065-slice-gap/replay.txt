@@ -1,0 +1,13 @@
+ok C++20 orbit.cpp orbit.txt
+ok cuts.py cuts.json
+ok -O cuts.py cuts.json
+ok flag_checks.py flag_checks.json
+ok -O flag_checks.py flag_checks.json
+ok flat_checks.py flat_checks.json
+ok -O flat_checks.py flat_checks.json
+ok lines.py lines.txt
+ok -O lines.py lines.txt
+ok orbit_check.py orbit_check.json
+ok -O orbit_check.py orbit_check.json
+rejected orbit.txt term 0 1 -> term 0 2
+rejected lines.py (0, 1, 0) -> (0, 1, 73)

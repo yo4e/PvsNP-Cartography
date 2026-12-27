@@ -1,0 +1,54 @@
+six orbit sets 19094
+eight orbit sets 8
+eight plus triple 1
+nine orbit sets 0
+maximum threshold 80
+largest zero count 80
+term 1 508
+term 2 509
+term 4 337
+term 5 509
+term 6 1
+term 8 336
+term 9 1
+term 10 337
+term 11 337
+term 12 336
+term 16 336
+term 17 508
+term 18 172
+term 19 172
+term 21 173
+term 25 172
+term 32 1
+term 33 172
+term 34 337
+term 35 172
+term 36 1
+term 37 173
+term 40 1
+term 41 509
+term 49 1
+term 64 336
+term 65 337
+term 66 336
+term 67 337
+term 68 337
+term 69 173
+term 72 337
+term 73 173
+term 81 1
+term 97 336
+term 129 509
+term 130 336
+term 132 1
+term 137 508
+term 145 1
+term 161 1
+term 193 337
+term 0 1
+dimension 0 13058
+dimension 1 4984
+dimension 2 358
+dimension 3 671
+dimension 4 23

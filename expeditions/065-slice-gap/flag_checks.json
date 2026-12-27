@@ -1,0 +1,36 @@
+{
+  "forbidden_moments": 570,
+  "four_flats": {
+    "direction_spaces": 200787,
+    "groups": [
+      {
+        "cubic_restrictions": 1,
+        "flats": 6480,
+        "radical_directions": 1
+      },
+      {
+        "cubic_restrictions": 8,
+        "flats": 945,
+        "radical_directions": 3
+      }
+    ],
+    "singular_affine_flats": 7425
+  },
+  "wedge": [
+    {
+      "combinations": 2048,
+      "minimum_common_radical": 3,
+      "rank": 2
+    },
+    {
+      "combinations": 32,
+      "minimum_common_radical": 3,
+      "rank": 4
+    },
+    {
+      "combinations": 2,
+      "minimum_common_radical": 1,
+      "rank": 6
+    }
+  ]
+}

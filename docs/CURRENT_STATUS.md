@@ -1,4 +1,30 @@
-# Current checkpoint — every dimension for a=2 at b=s+5
+# Current checkpoint — the joint degree at the first norm split
+
+December 27, 2026 JST. [Expedition 065](../expeditions/065-slice-gap/conclusion.md)
+finds the following joint minimum for the inverse and Boolean flag.
+Take a≥2, s≥1, b=s+2a+1, L=a(s+2), and charge complete norm
+fibers at nonzero error ≤2^(−s).
+
+| Parameters | Inverse alone | Joint |
+|---|---:|---:|
+| Odd s or a=2 | L−1 | L−1 |
+| Even s and a≥3 | L−1 or L | L |
+
+The new joint exclusion combines a [slice gap](../expeditions/065-slice-gap/gap.md)
+with a [change of flag at equality](../expeditions/065-slice-gap/endpoint.md).
+At a=3 and even s the [eight-space argument](../expeditions/065-slice-gap/seven.md)
+excludes the 51-term construction even for the inverse alone.
+
+**Next on [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40).**
+At a=3, s=2, b=9, decide whether the inverse alone attains 11.
+Any witness requires full span, 106–128 positions including zero
+and 48–80 per half. Try the [column and cut constraints](../expeditions/065-slice-gap/frontier.md)
+on partial subfield lines. The full verifier, general converse and
+machine-image problems remain open. Internal arguments and finite
+checks, novelty unknown. [Session](../logs/2026-12-27-slice-gap.md)
+· [Attack](../attacks/065-slice-gap-attack-01.md).
+
+# Previous checkpoint — every dimension for a=2 at b=s+5
 
 December 26, 2026 JST. [Expedition 064](../expeditions/064-erasure-curve/conclusion.md)
 gives minimum binary degree **2b−7** for both the inverse alone

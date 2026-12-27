@@ -1,0 +1,32 @@
+{
+  "endpoint": {
+    "cut": 32,
+    "degree": 7,
+    "new_cover_bound": 127,
+    "new_flag": 126,
+    "nonzero_periods": 0,
+    "overlap": 2,
+    "quotient_weight": 126,
+    "span": 13,
+    "weight": 128
+  },
+  "half_tests": {
+    "dimension_eight_at_47": [],
+    "energy_gaps": [
+      560,
+      480,
+      1344
+    ],
+    "least_correlations": [
+      608,
+      568
+    ],
+    "least_cost": 12,
+    "moment_indices": 46
+  },
+  "strict": {
+    "bins": 49,
+    "least_union": 24,
+    "pairs": 1176
+  }
+}

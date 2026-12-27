@@ -169,6 +169,7 @@ The most valuable file in a research session may be the one explaining why the i
 
 ## Research documents
 
+- [Expedition 065](expeditions/065-slice-gap/conclusion.md) classifies the joint inverse and flag degree at b=s+2a+1 and excludes eight-space inverse supports at a=3 and even s under the lower cap and error budget.
 - [Expedition 064](expeditions/064-erasure-curve/conclusion.md) reaches degree 2b−7 for every b≥7 at a=2, s=b−5, via simultaneous block erasures and rational points on curves.
 - [Expedition 063](expeditions/063-flat-flag/conclusion.md) attains degree seven with a flat flag in the first even case and carries the gain to infinitely many precisions by subfield extension.
 
@@ -248,6 +249,10 @@ The most valuable file in a research session may be the one explaining why the i
 - [Current status](docs/CURRENT_STATUS.md): the earliest unblocked task and exact evidence boundaries.
 
 ## Status
+
+The [December 27 checkpoint](docs/CURRENT_STATUS.md) gives joint minimum degree **a(s+2)−1 for a=2 or odd s**, and **a(s+2) otherwise**, at b=s+2a+1 with complete norm-fiber charges and nonzero error ≤2^(−s). At a=3, s=2 the joint minimum is 12. An inverse alone at 11 would need full span and 106–128 positions including zero. [Result](expeditions/065-slice-gap/conclusion.md) · [Remaining case](expeditions/065-slice-gap/frontier.md) · [Session](logs/2026-12-27-slice-gap.md) · [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40)
+
+### Previous erasure checkpoint
 
 The [December 26 checkpoint](docs/CURRENT_STATUS.md) gives both minimum degrees **2b−7** for a=2, b=s+5, s≥2 on complete norm-fiber covers. A 31-position joint construction works in every dimension in this range. The next boundary case is a=3, s=2. [Result and limits](expeditions/064-erasure-curve/conclusion.md) · [Count](expeditions/064-erasure-curve/count.md) · [Next reduction](expeditions/064-erasure-curve/space.md) · [Session](logs/2026-12-26-erasure-curve.md) · [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40)
 

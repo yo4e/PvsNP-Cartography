@@ -1,0 +1,8 @@
+pivots (55,) rank at least 26
+pivots (56, 37) rank at least 26
+pivots (56, 38) rank at least 26
+pivots (56, 39) rank at least 26
+pivots (56, 40) rank at least 26
+pivots (56, 46) rank at least 26
+pivots (56, 47) rank at least 26
+pivots (56, 55) rank at least 26
