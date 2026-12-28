@@ -169,6 +169,7 @@ The most valuable file in a research session may be the one explaining why the i
 
 ## Research documents
 
+- [Expedition 066](expeditions/066-maximal-flats/conclusion.md) determines the inverse degree at b=s+2a+1 and matches the next joint and inverse bounds using maximal empty flats and a quadratic construction.
 - [Expedition 065](expeditions/065-slice-gap/conclusion.md) classifies the joint inverse and flag degree at b=s+2a+1 and excludes eight-space inverse supports at a=3 and even s under the lower cap and error budget.
 - [Expedition 064](expeditions/064-erasure-curve/conclusion.md) reaches degree 2b−7 for every b≥7 at a=2, s=b−5, via simultaneous block erasures and rational points on curves.
 - [Expedition 063](expeditions/063-flat-flag/conclusion.md) attains degree seven with a flat flag in the first even case and carries the gain to infinitely many precisions by subfield extension.
@@ -249,6 +250,10 @@ The most valuable file in a research session may be the one explaining why the i
 - [Current status](docs/CURRENT_STATUS.md): the earliest unblocked task and exact evidence boundaries.
 
 ## Status
+
+The [December 28 checkpoint](docs/CURRENT_STATUS.md) gives the same minimum degree for the inverse alone and with a flag at b=s+2a+1 under complete norm-fiber charges at nonzero error ≤2^(−s). It is **a(s+2)−1 for a=2 or odd s** and **a(s+2) otherwise**. For a≥3 both minima are **a(s+2)** also at b=s+2a+2 and at b=s+2a+3 with odd s. At a=3, s=2 this settles b=9 and 10 at 12. The question moves to b=11, degree 12 versus 13. [Result](expeditions/066-maximal-flats/conclusion.md) · [Next case](expeditions/066-maximal-flats/frontier.md) · [Session](logs/2026-12-28-maximal-flats.md) · [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40)
+
+### Previous joint checkpoint
 
 The [December 27 checkpoint](docs/CURRENT_STATUS.md) gives joint minimum degree **a(s+2)−1 for a=2 or odd s**, and **a(s+2) otherwise**, at b=s+2a+1 with complete norm-fiber charges and nonzero error ≤2^(−s). At a=3, s=2 the joint minimum is 12. An inverse alone at 11 would need full span and 106–128 positions including zero. [Result](expeditions/065-slice-gap/conclusion.md) · [Remaining case](expeditions/065-slice-gap/frontier.md) · [Session](logs/2026-12-27-slice-gap.md) · [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40)
 

@@ -1,0 +1,16 @@
+{
+  "at_13": [
+    1120,
+    1184,
+    1312,
+    1568
+  ],
+  "degree": 3,
+  "inverse_cost": 13,
+  "joint_cost": 13,
+  "mask": 1,
+  "modulus": 2053,
+  "positive_terms": 121,
+  "support": 496,
+  "trace_zeros": 1024
+}

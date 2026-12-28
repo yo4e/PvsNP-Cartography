@@ -1,4 +1,33 @@
-# Current checkpoint — the joint degree at the first norm split
+# Current checkpoint — inverse and flag agree through the next split
+
+December 28, 2026 JST session. [Expedition 066](../expeditions/066-maximal-flats/conclusion.md)
+uses m=b−s, s≥1, L=a(s+2). Charge complete norm fibers at nonzero
+error ≤2^(−s), taking the union for the joint objective.
+
+| Parameters | Inverse alone | Joint |
+|---|---:|---:|
+| m=2a+1, a≥2, either a=2 or odd s | L−1 | L−1 |
+| m=2a+1, a≥3, even s | L | L |
+| m=2a+2, a≥3 | L | L |
+| m=2a+3, a≥3, odd s | L | L |
+| m=2a+3, a≥3, even s | L or L+1 | L or L+1 |
+
+[Moments across the slices](../expeditions/066-maximal-flats/deep-cuts.md)
+of a largest empty affine flat and the [cubic case](../expeditions/066-maximal-flats/small.md)
+give the inverse lower bound L for a≥3 at all m≥2a+2 and at m=2a+1 with even s.
+The [quadratic lift](../expeditions/066-maximal-flats/construction.md)
+improves on the flat cost for every m≥2a+2 in this range.
+
+**Next on [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40).**
+At a=3, s=2, b=11, [test a ten-dimensional support span](../expeditions/066-maximal-flats/frontier.md)
+at cost 12, then consider full span. A witness must be nonbinary and
+have at least one of 84 specified exponents. A degree-13 example
+uses 496 of 512 positions. The full verifier, the general converse
+and the machine image remain open. Internal deductions and finite
+checks, novelty unknown. [Session](../logs/2026-12-28-maximal-flats.md)
+· [Attack](../attacks/066-maximal-flats-attack-01.md).
+
+# Previous checkpoint — the joint degree at the first norm split
 
 December 27, 2026 JST. [Expedition 065](../expeditions/065-slice-gap/conclusion.md)
 finds the following joint minimum for the inverse and Boolean flag.

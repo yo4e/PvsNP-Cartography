@@ -1,0 +1,12 @@
+ok deep_checks.py deep_checks.json
+ok -O deep_checks.py deep_checks.json
+ok edge_checks.py edge_checks.json
+ok -O edge_checks.py edge_checks.json
+ok next.py next.json
+ok -O next.py next.json
+ok eleven.py eleven.json
+ok -O eleven.py eleven.json
+rejected deep_checks first[j][z] = total -> first[j][z] = 0
+rejected edge_checks e%4 == 2 -> e%4 == 1
+rejected next if bit(x) == 0 -> if bit(x) == 1
+rejected eleven not x & 1 -> not x & 2

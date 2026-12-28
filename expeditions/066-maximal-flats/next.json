@@ -1,0 +1,269 @@
+[
+  {
+    "a": 3,
+    "b": 9,
+    "cost": 9,
+    "degree": 2,
+    "hyperplane_mask": null,
+    "kernel": 512,
+    "modulus": 529,
+    "nonconstant_terms": 9,
+    "paired_coefficients": [],
+    "proper_cuts": {},
+    "s": 1,
+    "shift": 1,
+    "stages": [],
+    "support": 256,
+    "zeros": 256
+  },
+  {
+    "a": 3,
+    "b": 10,
+    "cost": 12,
+    "degree": 3,
+    "hyperplane_mask": 1,
+    "kernel": 1024,
+    "modulus": 1033,
+    "nonconstant_terms": 65,
+    "paired_coefficients": [
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "proper_cuts": {
+      "240": 495,
+      "256": 528
+    },
+    "s": 2,
+    "shift": null,
+    "stages": [],
+    "support": 256,
+    "zeros": 496
+  },
+  {
+    "a": 3,
+    "b": 11,
+    "cost": 15,
+    "degree": 4,
+    "hyperplane_mask": null,
+    "kernel": 512,
+    "modulus": 2053,
+    "nonconstant_terms": 374,
+    "paired_coefficients": [
+      1853,
+      1749,
+      1958,
+      1868,
+      725
+    ],
+    "proper_cuts": {},
+    "s": 3,
+    "shift": 1706,
+    "stages": [
+      2,
+      1,
+      38,
+      44
+    ],
+    "support": 256,
+    "zeros": 256
+  },
+  {
+    "a": 3,
+    "b": 12,
+    "cost": 18,
+    "degree": 5,
+    "hyperplane_mask": 1,
+    "kernel": 1024,
+    "modulus": 4179,
+    "nonconstant_terms": 1285,
+    "paired_coefficients": [
+      3084,
+      2383,
+      3889,
+      9,
+      3833
+    ],
+    "proper_cuts": {
+      "240": 495,
+      "256": 528
+    },
+    "s": 4,
+    "shift": null,
+    "stages": [
+      1,
+      26,
+      174,
+      141
+    ],
+    "support": 240,
+    "zeros": 496
+  },
+  {
+    "a": 3,
+    "b": 13,
+    "cost": 21,
+    "degree": 6,
+    "hyperplane_mask": null,
+    "kernel": 512,
+    "modulus": 8219,
+    "nonconstant_terms": 3627,
+    "paired_coefficients": [
+      3295,
+      6823,
+      2655,
+      6306,
+      432
+    ],
+    "proper_cuts": {},
+    "s": 5,
+    "shift": 2077,
+    "stages": [
+      6,
+      6,
+      14,
+      2
+    ],
+    "support": 256,
+    "zeros": 256
+  },
+  {
+    "a": 4,
+    "b": 11,
+    "cost": 12,
+    "degree": 2,
+    "hyperplane_mask": null,
+    "kernel": 2048,
+    "modulus": 2053,
+    "nonconstant_terms": 11,
+    "paired_coefficients": [],
+    "proper_cuts": {},
+    "s": 1,
+    "shift": 1,
+    "stages": [],
+    "support": 1024,
+    "zeros": 1024
+  },
+  {
+    "a": 4,
+    "b": 12,
+    "cost": 16,
+    "degree": 3,
+    "hyperplane_mask": 1,
+    "kernel": 4096,
+    "modulus": 4179,
+    "nonconstant_terms": 90,
+    "paired_coefficients": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "proper_cuts": {
+      "992": 2015,
+      "1024": 2080
+    },
+    "s": 2,
+    "shift": null,
+    "stages": [],
+    "support": 992,
+    "zeros": 2016
+  },
+  {
+    "a": 4,
+    "b": 13,
+    "cost": 20,
+    "degree": 4,
+    "hyperplane_mask": null,
+    "kernel": 2048,
+    "modulus": 8219,
+    "nonconstant_terms": 689,
+    "paired_coefficients": [
+      948,
+      447,
+      7681,
+      2254,
+      6011,
+      7377
+    ],
+    "proper_cuts": {},
+    "s": 3,
+    "shift": 2610,
+    "stages": [
+      6,
+      6,
+      14,
+      2,
+      191
+    ],
+    "support": 1024,
+    "zeros": 1024
+  },
+  {
+    "a": 4,
+    "b": 14,
+    "cost": 24,
+    "degree": 5,
+    "hyperplane_mask": 1,
+    "kernel": 4096,
+    "modulus": 16427,
+    "nonconstant_terms": 2702,
+    "paired_coefficients": [
+      10906,
+      3419,
+      15846,
+      10570,
+      2735,
+      12977
+    ],
+    "proper_cuts": {
+      "992": 2015,
+      "1024": 2080
+    },
+    "s": 4,
+    "shift": null,
+    "stages": [
+      8,
+      1,
+      54,
+      343,
+      4028
+    ],
+    "support": 992,
+    "zeros": 2016
+  },
+  {
+    "a": 4,
+    "b": 15,
+    "cost": 28,
+    "degree": 6,
+    "hyperplane_mask": null,
+    "kernel": 2048,
+    "modulus": 32771,
+    "nonconstant_terms": 8583,
+    "paired_coefficients": [
+      14711,
+      9486,
+      26579,
+      8194,
+      20960,
+      16563
+    ],
+    "proper_cuts": {},
+    "s": 5,
+    "shift": 25114,
+    "stages": [
+      3,
+      16,
+      37,
+      51,
+      45
+    ],
+    "support": 1024,
+    "zeros": 1024
+  }
+]

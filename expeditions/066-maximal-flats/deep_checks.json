@@ -1,0 +1,94 @@
+{
+  "labels": {
+    "minimum_charged": {
+      "8": 133,
+      "16": 260
+    },
+    "sum_free_by_size": {
+      "0": 1,
+      "1": 15,
+      "2": 105,
+      "3": 420,
+      "4": 945,
+      "5": 1008,
+      "6": 420,
+      "7": 120,
+      "8": 15
+    }
+  },
+  "modulus": 529,
+  "moments": [
+    {
+      "first_forms": 7,
+      "k": 2,
+      "kernel_dimension": 1,
+      "tails": 1,
+      "weights": [
+        7,
+        8,
+        8
+      ]
+    },
+    {
+      "first_forms": 15,
+      "k": 3,
+      "kernel_dimension": 1,
+      "tails": 4,
+      "weights": [
+        15,
+        16,
+        16
+      ]
+    },
+    {
+      "first_forms": 31,
+      "k": 4,
+      "kernel_dimension": 1,
+      "tails": 10,
+      "weights": [
+        31,
+        32,
+        32
+      ]
+    },
+    {
+      "first_forms": 63,
+      "k": 5,
+      "kernel_dimension": 1,
+      "tails": 20,
+      "weights": [
+        63,
+        64,
+        64
+      ]
+    },
+    {
+      "first_forms": 127,
+      "k": 6,
+      "kernel_dimension": 1,
+      "tails": 35,
+      "weights": [
+        127,
+        128,
+        128
+      ]
+    }
+  ],
+  "propagation": [
+    [
+      7,
+      2332,
+      620
+    ],
+    [
+      8,
+      10908,
+      2580
+    ],
+    [
+      9,
+      47580,
+      30756
+    ]
+  ]
+}
