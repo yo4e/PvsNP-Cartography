@@ -23,3 +23,20 @@ would require at least one of 84 even top exponents and would
 be nonbinary. Start with support span ten. Internal arguments
 and bounded checks only, novelty unknown. Issues 8 and 15,
 unrestricted verifier questions and P vs NP remain open.
+
+## GitHub replay — December 29 JST
+
+Re-fetched [7fbf381](https://github.com/yo4e/PvsNP-Cartography/commit/7fbf3816bed412de9ad60a7dd6418a6b2214f05b),
+parent `dd89d7d79fbf950e2de096d330193eb0325e25c5`,
+tree `30be3aa07e5122fc364d2a0d213e15b509acac5b`.
+The tree comparison identified exactly 30 changed paths. A fresh
+copy of those files matched the checked input by content, blob ID
+and SHA-256. Running `python3 -B replay.py` there produced empty
+stderr and matched the recorded transcript byte for byte, including
+four rejected mutations. Transcript SHA-256
+`38ee75a0eccb5197cd765efc119a6243dd30814273bc0ad3bdbb95a8fc8d4eee`.
+
+The updated Issue 40 body and [replay comment](https://github.com/yo4e/PvsNP-Cartography/issues/40#issuecomment-8154960396)
+were read back and matched the intended text. The issue remains
+open. This entry records the research commit above and makes no
+claim about its own commit.
