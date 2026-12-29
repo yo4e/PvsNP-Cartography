@@ -1,0 +1,14 @@
+matched checks ordinary
+matched checks optimized
+matched counts ordinary
+matched counts optimized
+matched triangles ordinary
+matched triangles optimized
+matched sections ordinary
+matched sections optimized
+matched compile
+matched direct
+rejected kernel on trace hyperplane
+rejected mixed quarters
+rejected local counterexample
+rejected cut moment

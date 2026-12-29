@@ -1,4 +1,31 @@
-# Current checkpoint — inverse and flag agree through the next split
+# Current checkpoint — 63 nonempty slices in both cases
+
+December 29, 2026 JST. [Expedition 067](../expeditions/067-two-factors/conclusion.md)
+at a=3, s=2, b=11. Nonzero error ≤1/4 charged on complete norm
+fibers, with a union for joint error. The inverse and joint minima
+agree because the trace supplies the flag at 12 and the old control
+works at 13. **Which of 12 and 13 is optimal remains open.**
+
+Assume cost 12, minimize the support span, and take a largest empty
+flat in that span. The remaining possibilities are (10,4) and (11,5)
+for the two dimensions. Each has six label bits. A fixed solution
+needs binary moment rank ≥4. After fixing the empty flat and pin,
+the respective linear families have dimensions 92 and 381 over
+GF(2¹¹). Prescribing compatible moments on a label basis leaves
+50 and 309 before imposing sparsity.
+
+**Next on [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40).**
+[Classify weight eight](../expeditions/067-two-factors/frontier.md)
+on a four-flat with independent products and compare affine offsets.
+[The linear tests](../expeditions/067-two-factors/moments.md)
+alone do not constrain these choices sufficiently.
+[Session](../logs/2026-12-29-two-factors.md) ·
+[Attack](../attacks/067-two-factors-attack-01.md) ·
+[Counterexample](../graveyard/067-two-factors.md). Internal
+candidate, novelty unknown. No new formal verification, independent
+certification, general compiler converse or P versus NP result.
+
+# Previous checkpoint — inverse and flag agree through the next split
 
 December 28, 2026 JST session. [Expedition 066](../expeditions/066-maximal-flats/conclusion.md)
 uses m=b−s, s≥1, L=a(s+2). Charge complete norm fibers at nonzero

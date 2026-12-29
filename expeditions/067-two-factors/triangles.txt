@@ -1,0 +1,3 @@
+normalized spaces 174251
+normalized triangles 2387
+triangles in one hyperplane 21483
