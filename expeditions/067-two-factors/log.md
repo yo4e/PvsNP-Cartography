@@ -63,3 +63,20 @@ change the mixed-mask test, move a root in the local example or
 increase the cut threshold. These runs check implementations and
 finite steps. The written deductions carry the remaining quantifiers.
 No new Lean build or external review.
+
+## GitHub replay — December 29 JST
+
+Re-fetched [f4b1246d](https://github.com/yo4e/PvsNP-Cartography/commit/f4b1246d2db99c2ff0878f6b9766253dc3f50671),
+parent `2cdcf13eedb1065ffc9a93645aa27c46724d959d`,
+tree `a675be473130183cedf20428bd26b779efa3608f`. Comparing the complete
+trees identified 32 changed files. Each was fetched by that immutable
+commit into a fresh directory and matched the staged content, Git
+blob identity and SHA-256. Running `python3 -B replay.py` from that
+copy returned zero with empty stderr and byte-identical output,
+including four rejected mutations. The transcript SHA-256 is
+`902e36e8bb7d489a28242de50e4d5a2ce5541567cbb6c1b7ed0c53ce69e1dcea`.
+
+The open Issue 40 body and [replay comment](https://github.com/yo4e/PvsNP-Cartography/issues/40#issuecomment-8188623179)
+were fetched again and matched the intended text. This is local
+execution from retrieved files, with no new CI or Lean claim.
+This record concerns the research commit above.
