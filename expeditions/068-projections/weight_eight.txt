@@ -1,0 +1,6 @@
+supports [('parallel', 840), ('three-flat', 30), ('unequal', 10080), ('zero forced', 1920)]
+field modulus 2053 basis (1, 2, 4, 8) origin 1024
+r, rank2, rank4 (2, 3, 0) values [513, 513, 1, 1, 1, 1, 0, 0, 513, 513, 0, 0, 0, 0, 0, 0]
+r, rank2, rank4 (3, 7, 0) values [1388, 1388, 1, 1, 2, 2, 0, 0, 1391, 1391, 0, 0, 0, 0, 0, 0]
+r, rank2, rank4 (2, 1, 2) values [54, 55, 55, 54, 1, 1, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0]
+r, rank2, rank4 (3, 5, 2) values [101, 103, 100, 102, 1, 1, 0, 0, 2, 0, 2, 0, 0, 0, 0, 0]

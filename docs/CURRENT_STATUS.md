@@ -1,4 +1,25 @@
-# Current checkpoint — 63 nonempty slices in both cases
+# Current checkpoint — one minimum-span branch
+
+December 30, 2026 JST · [Expedition 068](../expeditions/068-projections/conclusion.md).
+For a=3, b=11, s=2 the common minimum for inverse and joint error
+on whole nonzero norm fibers remains **12 or 13**. At 12 the choice
+of a minimum-span residual forces a ten-dimensional support span
+and a largest internal empty four-flat.
+
+The prior full-span alternative would have [output dimension at most
+four](../expeditions/068-projections/rank.md), while a sparse quartic
+with the required degree pair [needs at least five](../expeditions/068-projections/quartic.md).
+This is an internal candidate with a [finite census](../expeditions/068-projections/census.md)
+and the binary low-weight classification as dependencies.
+
+**Next on [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40).**
+Work on the [ten-space cubic](../expeditions/068-projections/frontier.md).
+The lightest nonzero binary projection has weight 128, 240, 256
+or 264. Try the small slack at 128 and 240 first. The [moment pairs](../expeditions/068-projections/pairs.md)
+are distinct on all 64 labels. Use the [eight-point profiles](../expeditions/068-projections/weight-eight.md)
+when the selected four-direction has independent products.
+
+# Previous checkpoint — 63 nonempty slices in both cases
 
 December 29, 2026 JST. [Expedition 067](../expeditions/067-two-factors/conclusion.md)
 at a=3, s=2, b=11. Nonzero error ≤1/4 charged on complete norm

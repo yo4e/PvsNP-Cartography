@@ -1,0 +1,13 @@
+flat bounds from 6 [20, 46, 100, 212, 440]
+flat bounds from 7 [20, 47, 104, 222, 463]
+zero labels [0, 1, 2, 4, 5, 6, 8, 9, 10, 15] planes 15
+KT flat costs 10 [259, 252, 253, 261, 256, 286]
+KT flat costs 11 [545, 554, 536, 552, 543, 606]
+squared norm gap 256 37671/28672
+squared norm gap 260 165527091/163676500
+squared norm gap 264 476825/32055804
+268 survives norm test alone
+active row patterns 13 after symmetry [[3, 5, 7, 9]]
+unsupported cross-row union 83 + 201 survives support test
+four-label difference sets [(4, 140), (7, 1680)]
+cubic cut totals 499 519 526 503 531

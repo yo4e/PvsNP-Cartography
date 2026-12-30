@@ -1,0 +1,20 @@
+planes through 1 6347715 scaling classes 423181
+survivors 21120 scaling classes 1408
+classes 421773 adjacent masks
+classes 187 adjacent masks 75 77
+classes 209 adjacent masks 83
+classes 187 adjacent masks 89 105
+classes 209 adjacent masks 101
+classes 198 adjacent masks 139 141
+classes 209 adjacent masks 147
+classes 209 adjacent masks 201
+witness 75 1 2 104 948
+witness 77 1 2 104 948
+witness 83 1 2 32 664
+witness 89 1 2 40 904
+witness 101 1 2 88 908
+witness 105 1 2 40 904
+witness 139 1 2 36 1748
+witness 141 1 2 36 1748
+witness 147 1 2 24 320
+witness 201 1 2 20 196

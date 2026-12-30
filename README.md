@@ -169,6 +169,7 @@ The most valuable file in a research session may be the one explaining why the i
 
 ## Research documents
 
+- [Expedition 068](expeditions/068-projections/conclusion.md) uses projection weights and quartic differences to exclude the minimum-span eleven branch and sharpen the ten-space target.
 - [Expedition 067](expeditions/067-two-factors/conclusion.md) reduces cost 12 on eleven bits to two cases, both with 63 nonempty slices, and determines which moment assignments lift linearly.
 - [Expedition 066](expeditions/066-maximal-flats/conclusion.md) determines the inverse degree at b=s+2a+1 and matches the next joint and inverse bounds using maximal empty flats and a quadratic construction.
 - [Expedition 065](expeditions/065-slice-gap/conclusion.md) classifies the joint inverse and flag degree at b=s+2a+1 and excludes eight-space inverse supports at a=3 and even s under the lower cap and error budget.
@@ -251,6 +252,10 @@ The most valuable file in a research session may be the one explaining why the i
 - [Current status](docs/CURRENT_STATUS.md): the earliest unblocked task and exact evidence boundaries.
 
 ## Status
+
+The [December 30 checkpoint](docs/CURRENT_STATUS.md) leaves one minimum-span case at a=3, b=11, s=2. The degree remains **12 or 13** for both objectives on complete norm fibers. A candidate at 12 needs span ten, distinct moment pairs on 64 slices and a lightest binary projection of weight 128, 240, 256 or 264. [Result](expeditions/068-projections/conclusion.md) · [Next cuts](expeditions/068-projections/frontier.md) · [Session](logs/2026-12-30-projections.md) · [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40)
+
+### Previous inverse checkpoint
 
 The [December 29 checkpoint](docs/CURRENT_STATUS.md) reduces the eleven-bit question at a=3, s=2 to **one decision for both objectives**. The minimum is 12 or 13 under the complete norm-fiber budget. A solution of cost 12 chosen with least support span forces one of two configurations, each with 63 nonempty parallel slices. The next problem is to realize small supports simultaneously. [Result](expeditions/067-two-factors/conclusion.md) · [Open cases](expeditions/067-two-factors/frontier.md) · [Session](logs/2026-12-29-two-factors.md) · [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40)
 
