@@ -56,3 +56,17 @@ output must match archived bytes. No randomness or input downloads.
 | [checks.py](checks.py) | [output](checks.txt) | cut arithmetic, sharpness controls for this test, exponent patterns, block counts |
 
 For scope see the [barrier audit](barrier-audit.md).
+
+## Post-push check
+
+Re-fetched [f93567cd73b459b88c07cd846b9b3db73447a138](https://github.com/yo4e/PvsNP-Cartography/commit/f93567cd73b459b88c07cd846b9b3db73447a138)
+after advancing main from 0bc8acc7f79db76d26e4a92cc4c5b50a457d0546.
+The commit, head and tree 953c1ab3d707d662bd14d746922fa83c97937b71 matched.
+All 29 changed files were fetched by commit and compared with the
+staged data by returned blob ID, content, locally recomputed blob ID
+and SHA-256. The pinned revision was materialized in a fresh directory.
+There the command above exited 0, including cmp, with the four
+digests in [the pinned transcript](https://github.com/yo4e/PvsNP-Cartography/blob/f93567cd73b459b88c07cd846b9b3db73447a138/expeditions/068-projections/replay.txt).
+The updated body and [replay comment](https://github.com/yo4e/PvsNP-Cartography/issues/40#issuecomment-8223585558) of open Issue 40
+were retrieved and matched. This entry records that earlier revision.
+It does not retroactively certify the analysis.

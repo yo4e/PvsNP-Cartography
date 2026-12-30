@@ -18,3 +18,8 @@ target](../expeditions/068-projections/frontier.md) is a lightest
 nonzero binary projection of weight 128, 240, 256 or 264.
 Internal candidate with finite checks and an external low-weight
 theorem as input. No formal verification or novelty promotion.
+
+[Research revision](https://github.com/yo4e/PvsNP-Cartography/commit/f93567cd73b459b88c07cd846b9b3db73447a138) · [Issue replay](https://github.com/yo4e/PvsNP-Cartography/issues/40#issuecomment-8223585558).
+The fresh checkout from the GitHub file API matched all 29 changed
+blobs. Rebuilding and replaying from those bytes reproduced the
+archived transcript exactly. Issue 40 remains open.
