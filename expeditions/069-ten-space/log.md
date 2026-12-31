@@ -72,3 +72,16 @@ repository root, these commands each gave identical bytes:
 
 No new formal proof was run. Lean was absent from the executable
 path. No status promotion or independent external review.
+
+## Post-push check on the research revision
+
+Re-fetched [79d8b8985cb9c051082ce573dafc7e92522fa79a](https://github.com/yo4e/PvsNP-Cartography/commit/79d8b8985cb9c051082ce573dafc7e92522fa79a)
+after advancing main from b4fa654ce39d08d992eb09b4ceb78271b42c0b3c.
+The commit, head and tree d5423486126d29eccecfbf85aa7c00a1e78624ad matched.
+All 28 changed files were fetched at this revision and matched
+the staged bytes, returned Git IDs, locally recomputed Git IDs and
+SHA-256 digests. Running the above replay from the fresh copy and
+comparing the [pinned transcript](https://github.com/yo4e/PvsNP-Cartography/blob/79d8b8985cb9c051082ce573dafc7e92522fa79a/expeditions/069-ten-space/replay.txt)
+gave exit code 0, including four rejected mutations. The open
+Issue 40 body and [replay comment](https://github.com/yo4e/PvsNP-Cartography/issues/40#issuecomment-8261159991) were read back and matched.
+This entry refers to that earlier revision and its finite controls.
