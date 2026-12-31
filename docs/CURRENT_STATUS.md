@@ -1,4 +1,28 @@
-# Current checkpoint — one minimum-span branch
+# Current checkpoint — candidate equality 13 at eleven bits
+
+January 1, 2027 JST · [Expedition 069](../expeditions/069-ten-space/conclusion.md).
+
+At a=3, b=11, s=2 with complete norm fibers and nonzero error ≤1/4,
+the proposed minimum degrees for the pinned reciprocal and for the
+joint reciprocal and flag are both **13**. This uses the reductions
+in 058 and 066–068 and the strict binary low-weight classification.
+
+* [Flat bounds](../expeditions/069-ten-space/seven.md) force at least
+  48, 105 and 222 points in dimensions seven, eight and nine.
+* [Projection cuts](../expeditions/069-ten-space/cuts.md) exclude
+  weights 128, 240 and 264. At 256 the [two halves](../expeditions/069-ten-space/opposite.md)
+  force a quadratic cover with an empty five-flat.
+* The [upper control](../expeditions/069-ten-space/upper.txt) charges
+  495 of 2047 nonzero fibers. [Checks and limitations](../expeditions/069-ten-space/log.md).
+  This is an internal candidate, without formal or independent certification.
+
+**Next on [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40).**
+For a=4, b=13, s=2 the comparison is 16 versus 17. Use the
+[separate rank estimate](../expeditions/069-ten-space/extension.md)
+and test where a projection of weight ≤1056 could fit. Spans 12
+and 13 remain. The eleven-bit conclusion does not decide these.
+
+# Previous checkpoint — one minimum-span branch
 
 December 30, 2026 JST · [Expedition 068](../expeditions/068-projections/conclusion.md).
 For a=3, b=11, s=2 the common minimum for inverse and joint error

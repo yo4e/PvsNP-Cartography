@@ -1,0 +1,8 @@
+checks 5c01173b81649798e972d3bff3b93f4fe51078c9debbd113ac2a8e9c04125d62
+geometry 3d9bcc47b878b66a9c0d7f9cd7e5e2aa8121dfa2e3046fbdef72a06adf543164
+upper b163f2daf8a74555dc33f2bc855a0470711cb56f2cfaa097f12d4acde49c7783
+shifts 54f1233a084cc9a3a8e9f77a9595b429055a8abf6407ab20823d475ef9498648
+rejected checks 9:222 -> 9:220
+rejected geometry nullity==holes+affine_dim -> nullity==affine_dim
+rejected upper 33<<i -> 17<<i
+rejected shifts (0,1,6,11) -> (0,1,6,12)

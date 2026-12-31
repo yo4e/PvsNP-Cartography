@@ -1,0 +1,12 @@
+first permitted by characters [46, 48, 104, 222]
+endpoint 20 squares 880 deficit 128 complement 8
+endpoint 104 squares 15808 deficit 512 complement 8
+9 projected and total [(64, 248), (96, 251), (112, 244), (120, 225), (112, 259)]
+10 projected and total [(128, 517), (192, 534), (224, 536), (240, 513), (224, 546)]
+quadratic weights [0, 64, 96, 112, 120, 128, 136, 144, 160, 192, 256]
+quarter partitions and rank triangle 256 [(112, 0, 144, True), (120, 0, 136, True)]
+quarter partitions and rank triangle 264 [(64, 64, 136, False), (120, 0, 144, False)]
+256 signed ratio bounds 1/8 5/32 -3/16
+K dimension 8 excess 128 bad at most 17 failure cost 32
+K dimension 9 excess 128 bad at most 18 failure cost 64
+K dimension 10 excess 128 bad at most 20 failure cost 128

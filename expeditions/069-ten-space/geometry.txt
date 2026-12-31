@@ -1,0 +1,9 @@
+graph polar rank 6 vanishing cubic dimension 10
+graph polar rank 8 vanishing cubic dimension 10
+slope rank 8 offset outside False nullity 12 invisible 2
+slope rank 8 offset outside True nullity 10 invisible 0
+slope rank 9 offset outside False nullity 11 invisible 1
+slope rank 9 offset outside True nullity 10 invisible 0
+rank-four split at 128 [64, 64]
+quarter weights [0, 64, 64, 128] last rank 0
+quarter weights [0, 64, 64, 128] last rank 4

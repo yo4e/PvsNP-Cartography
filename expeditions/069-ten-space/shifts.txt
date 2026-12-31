@@ -1,0 +1,7 @@
+13 adjacent 533 missing unit-step AP4 test 0
+14 adjacent 707 missing unit-step AP4 test 0
+15 adjacent 915 missing unit-step AP4 test 30
+16 adjacent 1160 missing unit-step AP4 test 0
+density 1/7 exception 1/64 margin 15/12544
+density 2/15 exception 1/16 margin 47/14400
+restricted shift margin 766673/235929600
