@@ -77,3 +77,17 @@ as above and g++ 14.2.0. From the repository root run
 
 No Lean executable was on the path. No new formal verification or
 promotion. The decision remains subject to the stated dependencies.
+
+## Readback at the research revision
+
+Retrieved [a1085cce02442dd6a1d36f10bb84519f1a9d279d](https://github.com/yo4e/PvsNP-Cartography/commit/a1085cce02442dd6a1d36f10bb84519f1a9d279d)
+from main and checked its parent and tree against the intended change.
+All 27 changed files at that revision matched their staged contents,
+Git blob IDs and SHA-256 digests. Ran the commands above for 070
+from the retrieved directory. The transcript matched byte-for-byte,
+including all six rejected mutations. Its SHA-256 was
+
+    a924f891fbd803ae2b3663e77770400cf6b216244526e5e6e8a787933af33d44
+
+Re-read the updated open Issue 40 and its [verification comment](https://github.com/yo4e/PvsNP-Cartography/issues/40#issuecomment-8282219747).
+The replay covers the research revision, prior to this log addition.
