@@ -1,0 +1,9 @@
+matched ordinary and optimized upper 17699859ffe1d842e6feefce1de74a9424d1e7e1f5f77e7b7a15876e18dbeebe
+matched ordinary and optimized geometry 6e26c2494c8febf19a93d62d5f8d22e0996a1a7830b94e432931785826a4073d
+matched ordinary and optimized checks d8add8b8518b26a38777098b17f356cf9d03812001e632ba8dcd25d32c885b82
+rejected upper 65 << j -> 33 << j
+rejected upper NU*e-1 -> NU*e
+rejected geometry if i & ell and not i & m -> if not i & m
+rejected geometry len(survivors) == 368 -> len(survivors) == 32
+rejected checks (20, -1280) -> (20, -2048)
+rejected checks range(256,265,2) -> range(256,267,2)

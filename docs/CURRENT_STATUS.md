@@ -1,4 +1,23 @@
-# Current checkpoint — candidate equality 13 at eleven bits
+# Current checkpoint — candidate degree 17 at thirteen bits
+
+January 1, 2027 JST, evening · [Expedition 070](../expeditions/070-descent/conclusion.md).
+
+At a=4, b=13, s=2, with full nonzero norm-fiber charges, the
+candidate minimum is **17** for the pinned reciprocal and for the
+joint maximum with a zero flag. The [upper check](../expeditions/070-descent/upper.txt)
+charges 2015 of 8191 fibers, with reciprocal degree 17 and flag
+degree 12. The [five-component restriction](../expeditions/070-descent/descent.md)
+forces zero flats, excluded by the [smallest-span](../expeditions/070-descent/hyperplane.md)
+and [two-slice](../expeditions/070-descent/full.md) arguments.
+
+For b=2a+3+s the candidate common minimum a(s+2)+1 covers a≥4
+at s=2 and, with [additional arguments](../expeditions/070-descent/frontier.md),
+a≥8 at even s≥4. Next compare 18 and 19 at (3,13,4), where
+the surviving minimum spans are 10, 11 and 12 with value rank ≤4.
+Internal deductions only. [Attack](../attacks/070-descent-attack-01.md)
+· [Checks](../expeditions/070-descent/log.md) · [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40).
+
+# Previous checkpoint — candidate equality 13 at eleven bits
 
 January 1, 2027 JST · [Expedition 069](../expeditions/069-ten-space/conclusion.md).
 

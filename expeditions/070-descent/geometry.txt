@@ -1,0 +1,7 @@
+cubic top tests 63426 bad-normal histogram [(1, 868), (7, 155)]
+five quadratic tops, 63 bad directions on 6 bits, normal 64 safe on 7
+r 1 bad <= 217 available >= 2047
+r 2 bad <= 465 available >= 4095
+r 3 bad <= 961 available >= 8191
+extra two-cell condition 32 first counterexample 279
+4x4 masks 65536, survivors 368 sizes [(5, 240), (6, 112), (7, 16)]

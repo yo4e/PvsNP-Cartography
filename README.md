@@ -169,6 +169,7 @@ The most valuable file in a research session may be the one explaining why the i
 
 ## Research documents
 
+- [Expedition 070](expeditions/070-descent/conclusion.md) gives a candidate degree 17 at thirteen bits by preserving five independent components under restriction, with a separate higher-precision extension.
 - [Expedition 069](expeditions/069-ten-space/conclusion.md) excludes the last four projected weights at cost 12 and gives a separate quartic rank estimate for larger fields.
 - [Expedition 068](expeditions/068-projections/conclusion.md) uses projection weights and quartic differences to exclude the minimum-span eleven branch and sharpen the ten-space target.
 - [Expedition 067](expeditions/067-two-factors/conclusion.md) reduces cost 12 on eleven bits to two cases, both with 63 nonempty slices, and determines which moment assignments lift linearly.
@@ -253,6 +254,10 @@ The most valuable file in a research session may be the one explaining why the i
 - [Current status](docs/CURRENT_STATUS.md): the earliest unblocked task and exact evidence boundaries.
 
 ## Status
+
+The [January 1 evening checkpoint](docs/CURRENT_STATUS.md) gives an internal candidate for **17 on both objectives** at a=4, b=13, s=2. The direct example charges 2015 of 8191 nonzero norm fibers. The restriction argument covers the quarter-error family for a≥4. Next compare 18 and 19 at (3,13,4). [Decision](expeditions/070-descent/conclusion.md) · [Higher precision](expeditions/070-descent/frontier.md) · [Session](logs/2027-01-01-descent.md) · [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40)
+
+### Previous inverse checkpoint
 
 The [January 1 checkpoint](docs/CURRENT_STATUS.md) gives an internal candidate for **13 on both objectives** at a=3, b=11, s=2 with complete norm-fiber charges. The last ten-space would contain an empty five-flat, contradicting the minimum-span reduction. A direct expansion attains 13. The next test is 16 versus 17 at a=4, b=13, s=2. [Decision](expeditions/069-ten-space/conclusion.md) · [Rank extension](expeditions/069-ten-space/extension.md) · [Session](logs/2027-01-01-ten-space.md) · [Issue 40](https://github.com/yo4e/PvsNP-Cartography/issues/40)
 

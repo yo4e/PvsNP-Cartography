@@ -1,0 +1,13 @@
+length 18 [(0, 1), (6, 102), (8, 153), (10, 153), (12, 102), (18, 1)] signed sum -576
+length 20 [(0, 1), (6, 90), (8, 255), (10, 332), (12, 255), (14, 90), (20, 1)] signed sum -1280
+from dimension 9 [22, 51]
+51 excluded by deficit 504 intersection numerator <= 3056
+from dimension 10 [52, 115, 246, 514]
+from dimension 7 [9, 23, 53, 117, 249, 520]
+from dimension 8 [20, 47, 104, 223]
+scalar coverage 11 [266, 278, 294, 302, 256, 286, 301]
+scalar coverage 12 [561, 583, 615, 631, 543, 606, 639]
+correlation gaps {256: '129221/81920', 258: '2781110417/1830887196', 260: '2999327/2315300', 262: '5225568163/5746120596', 264: '22985/63228'}
+hyperplane cases 546 a 4..24, eight-label control 512 -> 530
+forbidden complementary exponents 5994
+terminal difference margins 15/12544 1106081/78675968
